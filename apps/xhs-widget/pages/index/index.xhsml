@@ -1,0 +1,208 @@
+<scroll-view scroll-y="true" class="screen">
+  <view class="header"><view><text class="brand">智账</text><text class="subtitle">每一笔，都心中有数</text></view><text class="month">{{month}}</text></view>
+  <view xhs:if="{{authMethod && authState !== 'anonymous'}}" class="auth-row">
+    <text>{{authMethod === 'xhs' ? '小红书已登录' : '本地测试账户'}}</text>
+    <button xhs:if="{{authMethod === 'xhs'}}" class="text-button" bindtap="signOut" loading="{{signingOut}}" disabled="{{loading || saving || recognizing || budgetSaving || signingOut || recBusy || importBusy || choosingImage || feedbackBusy}}">退出登录</button>
+  </view>
+  <view xhs:if="{{error}}" class="message error">{{error}}</view>
+  <view xhs:if="{{notice}}" class="message notice">{{notice}}</view>
+  <view xhs:if="{{authState === 'anonymous' || authState === 'authenticating'}}" class="card login-card">
+    <text class="login-title">把每一笔，记在自己的账本里</text>
+    <text class="hint">使用小红书身份登录，记录和查看你的收支。</text>
+    <button class="primary save" bindtap="signIn" loading="{{authState === 'authenticating'}}" disabled="{{loading || signingOut}}">小红书登录</button>
+  </view>
+  <view xhs:if="{{authState === 'unbound'}}" class="card login-card">
+    <text class="login-title">登录成功，账本待开通</text>
+    <text class="hint">请联系管理员开通账本，完成后点击下方刷新。</text>
+    <text class="hint account-id">账户编号：{{userId}}</text>
+    <button class="secondary save" bindtap="load" disabled="{{loading || signingOut}}">刷新账本状态</button>
+  </view>
+  <view xhs:if="{{authState === 'loadFailed'}}" class="card login-card">
+    <text class="login-title">暂时无法加载账本</text>
+    <button class="secondary save" bindtap="load" disabled="{{loading || signingOut}}">重新加载</button>
+  </view>
+  <view xhs:if="{{loading}}" class="empty">{{authState === 'authenticating' ? '正在登录…' : '正在整理你的账本…'}}</view>
+  <view xhs:if="{{authState === 'ready'}}">
+  <view class="hero">
+    <text class="label">本月还能花 · 元</text><text class="balance">{{remaining}}</text>
+    <view class="hero-row"><text>今日支出 ¥{{today}}</text><text>日均可花 {{dailyApprox ? '约 ' : ''}}¥{{dailyAvailable}}</text></view>
+    <text xhs:if="{{remainingDays !== null}}" class="hero-note">含今天还剩 {{remainingDays}} 天{{dailyApprox ? ' · 均摊后余 ¥' + dailyRemainder : ''}}</text>
+  </view>
+  <view class="card">
+    <view class="section-title">一句话，记一笔</view>
+    <view class="ai-row"><input value="{{text}}" placeholder="例如：午饭 32 元" data-field="text" bindinput="input" disabled="{{pending || saving || recognizing}}" maxlength="500"/><button class="small primary" bindtap="recognize" loading="{{recognizing}}" disabled="{{!text || pending || saving || loading}}">识别</button></view>
+    <text class="hint">每次输入一笔。识别会发送本次文字及账户、分类名称，核对后再保存。</text>
+    <view class="receipt-toolbar"><button class="secondary small" bindtap="chooseReceipt" loading="{{choosingImage}}" disabled="{{pending || saving || recognizing || choosingImage || loading}}">拍照／选截图</button><text class="hint">单张票据 · 一次记一笔</text></view>
+    <view xhs:if="{{imagePath}}" class="receipt-preview">
+      <image src="{{imagePath}}" mode="aspectFit" class="receipt-image" />
+      <text class="hint">请使用单笔付款详情或小票，裁去无关内容。图片将发送至模型服务进行识别，核对后才入账。</text>
+      <view class="section-heading"><button class="text-button" bindtap="removeReceipt" disabled="{{recognizing}}">移除图片</button><button class="small primary" bindtap="recognizeReceipt" loading="{{recognizing}}" disabled="{{pending || saving || recognizing || choosingImage}}">识别图片</button></view>
+    </view>
+    <text xhs:if="{{recognizing}}" class="hint">正在识别，结果不会自动入账…</text>
+    <view class="divider"></view>
+    <text xhs:if="{{aiDraft}}" class="hint">识别来源：{{aiSource}}</text>
+    <view class="tabs"><text class="tab {{type === 'expense' ? 'selected' : ''}}" data-type="expense" bindtap="changeType">支出</text><text class="tab {{type === 'income' ? 'selected' : ''}}" data-type="income" bindtap="changeType">收入</text></view>
+    <view class="amount-row"><text>¥</text><input type="digit" value="{{amount}}" placeholder="0.00" data-field="amount" bindinput="input" disabled="{{pending || saving || recognizing}}"/></view>
+    <view class="fields">
+      <picker mode="selector" range="{{categoryNames}}" value="{{categoryIndex}}" bindchange="changeCategory" disabled="{{pending || saving || recognizing}}"><view class="field"><text class="label">分类</text><text>{{categoryNames[categoryIndex] || '请选择'}}</text></view></picker>
+      <picker mode="selector" range="{{accountNames}}" value="{{accountIndex}}" bindchange="changeAccount" disabled="{{pending || saving || recognizing}}"><view class="field"><text class="label">账户</text><text>{{accountNames[accountIndex] || '请选择'}}</text></view></picker>
+      <picker mode="date" value="{{date}}" start="2000-01-01" end="2100-12-31" bindchange="changeDate" disabled="{{pending || saving || recognizing}}"><view class="field"><text class="label">日期</text><text>{{date}}</text></view></picker>
+    </view>
+    <input class="note-input" value="{{note}}" placeholder="备注（选填）" maxlength="255" data-field="note" bindinput="input" disabled="{{pending || saving || recognizing}}"/>
+    <text xhs:if="{{recognitionWarnings}}" class="draft-warning">{{recognitionWarnings}}</text>
+    <button class="primary save" bindtap="save" loading="{{saving}}" disabled="{{loading || recognizing || saving || !accounts.length || !categories.length}}">{{pending ? '核实本次提交结果' : aiDraft ? '确认识别结果并记账' : '确认，记好这一笔'}}</button>
+    <view xhs:if="{{pending}}"><text class="hint">提交结果待确认。请先刷新账单核对。</text><button class="text-button" bindtap="endPending" disabled="{{saving}}">核对后结束本次提交</button></view>
+  </view>
+  <view class="card">
+    <view class="section-heading"><text class="section-title">账单导入</text><button class="text-button" bindtap="toggleImports" disabled="{{importBusy}}">{{importOpen ? '收起' : '展开'}}</button></view>
+    <text xhs:if="{{!importOpen}}" class="hint">微信／支付宝文件、多笔截图，先核对再入账。</text>
+    <view xhs:if="{{importOpen}}">
+      <view class="tabs import-tabs"><text class="tab {{importKind === 'wechat' ? 'selected' : ''}}" data-kind="wechat" bindtap="changeImportKind">微信文件</text><text class="tab {{importKind === 'alipay' ? 'selected' : ''}}" data-kind="alipay" bindtap="changeImportKind">支付宝文件</text><text class="tab {{importKind === 'screenshot' ? 'selected' : ''}}" data-kind="screenshot" bindtap="changeImportKind">多笔截图</text></view>
+      <text class="hint">{{importKind === 'screenshot' ? '选择一张清晰账单列表图，最多 200 笔。图片及账户、分类名称会发送至模型服务，识别结果需逐笔核对。' : '从支付平台导出原始账单，解压后保存到手机「文件」中选择。微信支持 CSV／XLSX，支付宝支持 CSV。文件在服务端解析，不发送给 AI。'}}</text>
+      <text class="hint">单文件不超过 6 MB、200 笔、12 个月；退款、转账、外币和失败交易当前跳过。</text>
+      <view class="receipt-toolbar"><button class="secondary small" bindtap="chooseImportFile" disabled="{{importBusy}}">{{importKind === 'screenshot' ? '选择多笔截图' : '选择账单文件'}}</button><button xhs:if="{{importFile}}" class="small primary" bindtap="parseImportFile" disabled="{{importBusy}}">{{importFile.kind === 'screenshot' ? '识别待核对列表' : '解析待核对列表'}}</button></view>
+      <text xhs:if="{{importFile}}" class="hint">已选择：{{importFile.name}}</text>
+      <image xhs:if="{{importFile && importFile.kind === 'screenshot'}}" class="receipt-image" mode="aspectFit" src="{{importFile.path}}"/>
+      <text xhs:if="{{importBusy}}" class="hint">正在处理，请稍候…</text>
+      <text xhs:if="{{importError}}" class="draft-warning">{{importError}}</text>
+      <view xhs:if="{{importBatch}}" class="import-batch">
+        <view class="section-heading"><text class="report-heading">{{importBatch.submitted ? '导入进度' : '待核对列表'}}</text><button class="text-button" bindtap="openImport" disabled="{{importBusy}}">刷新进度</button></view>
+        <text xhs:if="{{!importBatch.submitted}}" class="hint">共 {{importBatch.counts.total}} 笔。点「核对」修改单笔；未选中的记录不会入账。刷新会恢复服务器草稿。</text>
+        <view xhs:if="{{!importBatch.submitted && !importPending}}">
+          <text class="report-heading">统一设置账户和分类（可选）</text>
+          <picker range="{{accountNames}}" value="{{importAccount}}" data-field="importAccount" bindchange="changeImportDefaults"><view class="field">{{accountNames[importAccount] || '请选择账户'}}</view></picker>
+          <view class="fields recurring-fields"><picker range="{{importExpenseNames}}" value="{{importExpenseCategory}}" data-field="importExpenseCategory" bindchange="changeImportDefaults"><view class="field">{{importExpenseNames[importExpenseCategory] || '支出分类'}}</view></picker><picker range="{{importIncomeNames}}" value="{{importIncomeCategory}}" data-field="importIncomeCategory" bindchange="changeImportDefaults"><view class="field">{{importIncomeNames[importIncomeCategory] || '收入分类'}}</view></picker></view>
+          <view class="section-heading"><button class="text-button" bindtap="applyImportDefaults">应用设置</button><button class="text-button" bindtap="selectImportReady">选中已补齐项</button></view>
+        </view>
+        <text xhs:if="{{importBatch.submitted}}" class="hint">已入账 {{importBatch.counts.done}} · 等待 {{importBatch.counts.queued}} · 失败 {{importBatch.counts.failed}} · 待核对 {{importBatch.counts.uncertain}}</text>
+        <text xhs:if="{{importBatch.counts.uncertain}}" class="draft-warning">部分交易结果待核对，请先查最近账单。系统不会自动重写这些交易。</text>
+        <view xhs:for="{{importVisible}}" xhs:key="index" class="import-row {{item.blocked ? 'import-skipped' : ''}}">
+          <view class="section-heading"><button class="text-button" data-index="{{item.index}}" bindtap="toggleImportRow" disabled="{{importBusy || importPending || importBatch.submitted || item.blocked}}">{{item.selected ? '☑' : '□'}} {{item.type === 'income' ? '收入' : '支出'}} ¥{{item.amount}}</button><text class="hint">{{item.statusText}}</text></view>
+          <text class="import-note">{{item.date}} · {{item.note || item.source}}</text>
+          <text xhs:if="{{!item.blocked}}" class="hint">{{item.accountName}} · {{item.categoryName}}</text>
+          <text xhs:if="{{item.blocked}}" class="hint">{{item.blocked}}</text>
+          <text xhs:if="{{!item.blocked && item.warningText && !importBatch.submitted}}" class="draft-warning">{{item.warningText}}</text>
+          <text xhs:if="{{item.message}}" class="draft-warning">{{item.message}}</text>
+          <button xhs:if="{{!item.blocked && !importBatch.submitted}}" class="text-button" data-index="{{item.index}}" bindtap="editImportRow" disabled="{{importBusy || importPending}}">核对／修改</button>
+        </view>
+        <view class="section-heading"><button class="text-button" data-delta="-1" bindtap="importPageChange" disabled="{{importPage === 0}}">上一页</button><text class="hint">{{importPage + 1}} / {{importPages}}</text><button class="text-button" data-delta="1" bindtap="importPageChange" disabled="{{importPage + 1 >= importPages}}">下一页</button></view>
+        <view xhs:if="{{importEdit}}" class="import-editor">
+          <text class="section-title">核对第 {{importEditing + 1}} 笔</text><text class="hint">{{importEdit.source}}</text>
+          <picker range="{{['支出','收入']}}" value="{{importEdit.type === 'income' ? 1 : 0}}" data-field="type" bindchange="changeImportEdit"><view class="field">{{importEdit.type === 'income' ? '收入' : '支出'}} ▾</view></picker>
+          <view class="amount-row"><text>¥</text><input type="digit" value="{{importEdit.amount}}" data-field="amount" bindinput="changeImportEdit"/></view>
+          <picker mode="date" value="{{importEdit.date}}" start="2000-01-01" end="2100-12-31" data-field="date" bindchange="changeImportEdit"><view class="field">日期 {{importEdit.date || '请选择'}}</view></picker>
+          <view class="fields recurring-fields"><picker range="{{accountNames}}" value="{{importEdit.accountIndex}}" data-field="accountIndex" bindchange="changeImportEdit"><view class="field">{{accountNames[importEdit.accountIndex]}}</view></picker><picker range="{{importEdit.categoryNames}}" value="{{importEdit.categoryIndex}}" data-field="categoryIndex" bindchange="changeImportEdit"><view class="field">{{importEdit.categoryNames[importEdit.categoryIndex]}}</view></picker></view>
+          <input class="note-input" maxlength="255" value="{{importEdit.note}}" data-field="note" bindinput="changeImportEdit" placeholder="备注"/>
+          <button xhs:if="{{importEdit.possibleDuplicate}}" class="text-button draft-warning" bindtap="acceptImportDuplicate">{{importEdit.acceptPossibleDuplicate ? '☑' : '□'}} 已核对同日同额记录，仍导入此笔</button>
+          <view class="section-heading"><button class="text-button" bindtap="closeImportEdit">取消</button><button class="small primary" bindtap="saveImportEdit">保存核对并选中</button></view>
+        </view>
+        <view xhs:if="{{!importBatch.submitted}}"><text class="hint">已选 {{importSelected}} 笔 · 支出 ¥{{importExpense}} · 收入 ¥{{importIncome}}</text><text xhs:if="{{importPending}}" class="draft-warning">上次提交结果待确认；重试沿用同一批内容，或刷新进度核对。</text><button class="primary save" bindtap="confirmImport" loading="{{importBusy}}" disabled="{{importBusy || !importSelected}}">{{importPending ? '核实本次提交' : '确认选中记录并导入'}}</button></view>
+        <button xhs:if="{{importBatch.submitted && importBatch.counts.failed}}" class="secondary save" bindtap="retryImport" disabled="{{importBusy}}">仅重试明确未入账项</button>
+      </view>
+      <view xhs:if="{{importRecent.length}}" class="import-history"><text class="report-heading">最近 5 次导入</text><button xhs:for="{{importRecent}}" xhs:key="id" class="text-button import-history-item" data-id="{{item.id}}" bindtap="openImport" disabled="{{importBusy}}">{{item.label}}</button></view>
+    </view>
+  </view>
+  <view class="card">
+    <view class="section-heading"><text class="section-title">每月固定支出</text><button class="text-button" bindtap="toggleRecurring" disabled="{{recBusy}}">{{recurringOpen ? '收起' : '管理'}}</button></view>
+    <text xhs:if="{{!recurringOpen}}" class="hint">话费、房租等固定金额，每月到期自动记一笔。</text>
+    <view xhs:if="{{recurringOpen}}">
+      <text class="hint">按北京时间到期记账，缺少指定日期则在月末记。仅记录账目，不会扣款或缴费。</text>
+      <view class="section-heading recurring-toolbar"><button class="text-button" bindtap="newRecurring" disabled="{{recBusy || recPending || recurringLoading}}">＋ 新增固定支出</button><button class="text-button" bindtap="loadRecurring" disabled="{{recBusy || recurringLoading}}">刷新状态</button></view>
+      <view xhs:if="{{recurringLoading}}" class="empty">正在加载固定支出…</view>
+      <view xhs:if="{{recurringError}}" class="draft-warning">{{recurringError}}</view>
+      <text xhs:if="{{!recurringLoading && !recurringItems.length}}" class="hint">还没有固定支出，添加一项试试。</text>
+      <view xhs:for="{{recurringItems}}" xhs:key="id" class="recurring-item">
+        <view class="section-heading"><text class="recurring-name">{{item.name}}</text><text class="stat-value recurring-price">¥{{item.amount}}</text></view>
+        <text class="hint">每月 {{item.day}} 日 · {{item.categoryName}} · {{item.accountName}}</text>
+        <text class="hint">{{item.enabled ? '自动记账中' : '已暂停'}} · {{item.statusText}}</text>
+        <text xhs:if="{{item.warningText}}" class="draft-warning">{{item.warningText}}</text>
+        <view class="recurring-actions">
+          <button class="text-button" data-id="{{item.id}}" bindtap="editRecurring" disabled="{{recBusy || recPending}}">修改</button>
+          <button class="text-button" data-id="{{item.id}}" data-action="toggle" bindtap="recurringAction" disabled="{{recBusy || recPending}}">{{item.enabled ? '暂停' : '恢复'}}</button>
+          <button class="text-button" data-id="{{item.id}}" data-action="delete" bindtap="recurringAction" disabled="{{recBusy || recPending}}">删除</button>
+        </view>
+      </view>
+      <view xhs:if="{{recFormOpen}}" class="recurring-form">
+        <text class="section-title">{{recEditingId ? '修改固定支出' : '新增固定支出'}}</text>
+        <input class="note-input" value="{{recName}}" placeholder="名称，例如：话费" maxlength="40" data-field="recName" bindinput="input" disabled="{{recBusy || recPending}}"/>
+        <view class="amount-row"><text>¥</text><input type="digit" value="{{recAmount}}" placeholder="每月金额" data-field="recAmount" bindinput="input" disabled="{{recBusy || recPending}}"/></view>
+        <view class="fields recurring-fields">
+          <picker mode="selector" range="{{recCategoryNames}}" value="{{recCategoryIndex}}" data-field="recCategoryIndex" bindchange="changeRecurring" disabled="{{recBusy || recPending}}"><view class="field"><text class="label">支出分类</text><text>{{recCategoryNames[recCategoryIndex] || '请选择'}}</text></view></picker>
+          <picker mode="selector" range="{{accountNames}}" value="{{recAccountIndex}}" data-field="recAccountIndex" bindchange="changeRecurring" disabled="{{recBusy || recPending}}"><view class="field"><text class="label">记账账户</text><text>{{accountNames[recAccountIndex] || '请选择'}}</text></view></picker>
+        </view>
+        <view class="fields recurring-fields">
+          <picker mode="selector" range="{{recDays}}" value="{{recDayIndex}}" data-field="recDayIndex" bindchange="changeRecurring" disabled="{{recBusy || recPending}}"><view class="field"><text class="label">记账日</text><text>{{recDays[recDayIndex]}}</text></view></picker>
+          <picker mode="date" fields="month" value="{{recStartMonth}}" start="{{month}}" end="{{recNextMonth}}" data-field="recStartMonth" bindchange="changeRecurring" disabled="{{recBusy || recPending || recEditingId}}"><view class="field"><text class="label">开始月份</text><text>{{recStartMonth}}</text></view></picker>
+        </view>
+        <text class="hint">{{recEditingId ? '修改仅影响尚未生成的账单，不改动已有记录。' : '本月已过记账日会立即补记，不想补记可选下月开始。'}}水电费有浮动时，请在下次记账日前修改金额。</text>
+        <text xhs:if="{{recPending}}" class="draft-warning">这次设置的结果待确认。点击重试会沿用同一次提交，不会新建第二项；也可刷新状态核对。</text>
+        <button class="primary save" bindtap="saveRecurring" loading="{{recBusy}}" disabled="{{recBusy || recurringLoading}}">{{recPending ? '重试本次设置' : recEditingId ? '保存修改' : '保存并开启自动记账'}}</button>
+        <button xhs:if="{{!recPending}}" class="text-button" bindtap="cancelRecurring" disabled="{{recBusy}}">取消</button>
+      </view>
+    </view>
+  </view>
+  <view class="card">
+    <view class="section-heading"><text class="section-title">本月账单报告</text><button class="text-button" bindtap="toggleReport">{{reportOpen ? '收起' : '展开报告'}}</button></view>
+    <text xhs:if="{{!reportOpen}}" class="hint">看看钱花在哪，了解自己的消费节奏。</text>
+    <view xhs:if="{{reportOpen}}">
+      <view class="section-heading report-toolbar">
+        <picker mode="date" fields="month" value="{{reportMonth}}" start="2000-01" end="{{month}}" bindchange="changeReportMonth"><view class="report-month">{{reportMonth}} ▾</view></picker>
+        <button class="text-button" bindtap="loadReport" disabled="{{reportLoading}}">刷新报告</button>
+      </view>
+      <view xhs:if="{{reportLoading}}" class="empty">正在整理月度账单…</view>
+      <view xhs:if="{{reportError}}" class="draft-warning">{{reportError}}，请点击刷新报告重试。</view>
+      <view xhs:if="{{report}}">
+        <view class="stats report-totals"><view><text class="label">支出</text><text class="stat-value">¥{{report.expense}}</text></view><view><text class="label">收入</text><text class="stat-value">¥{{report.income}}</text></view><view><text class="label">收支结余</text><text class="stat-value">¥{{report.net}}</text></view></view>
+        <text class="hint">{{report.budgetText}}</text>
+        <view class="report-track"><view class="report-fill {{report.overBudget ? 'over-budget' : ''}}" style="width: {{report.budgetWidth}}%;"></view></view>
+        <view xhs:if="{{report.empty}}" class="empty">这个月还没有收支记录，记下第一笔再来看。</view>
+        <view xhs:if="{{!report.empty}}">
+          <text class="report-heading">钱花在哪</text>
+          <view xhs:if="{{!report.categories.length}}" class="hint">这个月还没有支出。</view>
+          <view xhs:for="{{report.categories}}" xhs:key="id" class="report-category">
+            <view class="section-heading"><text class="report-category-name">{{item.name}}</text><text class="report-category-value">¥{{item.amount}} · {{item.percent}}%</text></view>
+            <view class="report-track"><view class="report-fill" style="width: {{item.percent}}%;"></view></view>
+          </view>
+          <text class="report-heading">{{report.trendLabel}}</text>
+          <view class="report-chart"><view xhs:for="{{report.daily}}" xhs:key="date" class="report-day">
+            <text class="report-day-amount">{{item.amount}}</text>
+            <view class="report-bar-slot"><view class="report-bar" style="height: {{item.height}}%;"></view></view>
+            <text class="report-day-label">{{item.label}}</text>
+          </view></view>
+          <view class="report-summary"><text class="report-heading">月度小结</text>
+            <text class="report-summary-line">支出 {{report.count}} 笔 · 收入 {{report.incomeCount}} 笔</text>
+            <text xhs:if="{{report.topCategory}}" class="report-summary-line">主要消费：{{report.topCategory}}</text>
+            <text xhs:if="{{report.largest}}" class="report-summary-line">最大单笔：{{report.largest}}</text>
+          </view>
+        </view>
+        <text class="hint">仅统计人民币收支，转账不计入消费；结余为收入减支出。预算使用月计划金额。</text>
+      </view>
+    </view>
+  </view>
+  <view class="card">
+    <view class="section-title">本月小计划</view>
+    <view class="stats"><view><text class="label">累计支出</text><text class="stat-value">¥{{expense}}</text></view><view><text class="label">累计收入</text><text class="stat-value">¥{{income}}</text></view><view><text class="label">月预算</text><text class="stat-value">{{budget}}</text></view></view>
+    <view class="budget-row"><input type="digit" value="{{budgetAmount}}" placeholder="设置本月预算" data-field="budgetAmount" bindinput="input" disabled="{{budgetSaving}}"/><button class="small secondary" bindtap="saveBudget" loading="{{budgetSaving}}" disabled="{{loading || budgetSaving}}">更新预算</button></view>
+  </view>
+  <view class="card">
+    <view class="section-heading"><text class="section-title">最近账单</text><button class="text-button" bindtap="load" disabled="{{loading}}">刷新</button></view>
+    <view xhs:if="{{!loading && !transactions.length}}" class="empty">从第一笔开始，慢慢看清钱的去向。</view>
+    <view xhs:for="{{transactions}}" xhs:key="id" class="transaction"><view class="transaction-info"><text>{{item.note || item.categoryName}}</text><text class="hint">{{item.date}} · {{item.categoryName}}</text></view><text class="transaction-amount {{item.type}}">{{item.sign}}{{item.amount}}</text></view>
+  </view>
+  </view>
+  <view xhs:if="{{authState === 'ready' || authState === 'unbound'}}" class="card feedback-card">
+    <view class="section-heading"><text class="section-title">意见反馈箱</text><button class="text-button" bindtap="toggleFeedback" disabled="{{feedbackBusy}}">{{feedbackOpen ? '收起' : '提个建议'}}</button></view>
+    <text xhs:if="{{!feedbackOpen}}" class="hint">哪里不好用，或希望增加什么功能，都可以告诉我们。</text>
+    <view xhs:if="{{feedbackOpen}}">
+      <text class="hint">反馈仅供产品管理员查看，联系方式选填。</text>
+      <textarea class="feedback-textarea" value="{{feedbackContent}}" maxlength="1000" placeholder="说说你的意见或遇到的问题…" data-field="feedbackContent" bindinput="inputFeedback" disabled="{{feedbackBusy || feedbackPending}}"/>
+      <text class="hint feedback-count">{{feedbackContent.length}} / 1000</text>
+      <input class="note-input" value="{{feedbackContact}}" maxlength="100" placeholder="联系方式（选填，如邮箱或微信号）" data-field="feedbackContact" bindinput="inputFeedback" disabled="{{feedbackBusy || feedbackPending}}"/>
+      <text xhs:if="{{feedbackError}}" class="draft-warning">{{feedbackError}}</text>
+      <text xhs:if="{{feedbackPending}}" class="hint">提交结果待确认，重试会核实同一条反馈。</text>
+      <text xhs:if="{{feedbackNotice}}" class="feedback-notice">{{feedbackNotice}}</text>
+      <button class="primary save" bindtap="submitFeedback" loading="{{feedbackBusy}}" disabled="{{feedbackBusy || !feedbackContent}}">{{feedbackPending ? '重试本次反馈' : '提交反馈'}}</button>
+    </view>
+  </view>
+  <view class="footer">智账 · 人民币收支记录</view>
+</scroll-view>

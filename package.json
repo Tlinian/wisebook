@@ -1,0 +1,27 @@
+{
+  "name": "wisebook",
+  "type": "module",
+  "private": true,
+  "workspaces": ["server"],
+  "scripts": {
+    "dev": "npm run dev --workspace @wisebook/server",
+    "setup:local": "node scripts/setup-local.mjs",
+    "check": "npm run check --workspace @wisebook/server && node scripts/check-widget.cjs",
+    "test": "npm test --workspace @wisebook/server",
+    "users": "npm run users --workspace @wisebook/server",
+    "bind": "npm run bind --workspace @wisebook/server --",
+    "widget:dev": "node scripts/configure-widget.mjs dev",
+    "widget:xhs": "node scripts/configure-widget.mjs xhs",
+    "widget:tunnel": "node scripts/configure-widget.mjs tunnel",
+    "xhs:check": "node scripts/xhs-login.ts check",
+    "xhs:configure": "node scripts/xhs-login.ts configure",
+    "ai:configure": "node scripts/configure-ai.mjs",
+    "feedback:configure": "node scripts/configure-feedback.mjs",
+    "smoke:ai": "node scripts/smoke-ai.ts",
+    "smoke:image": "node scripts/smoke-image.ts",
+    "smoke:imports": "node scripts/smoke-imports.ts",
+    "widget:release": "node scripts/configure-widget.mjs release",
+    "smoke:ez": "node scripts/smoke-ez.ts"
+  },
+  "engines": { "node": ">=24.12.0" }
+}

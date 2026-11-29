@@ -1,0 +1,14 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { randomBytes } from 'node:crypto';
+import { parseEnv } from 'node:util';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const target=path.resolve(root,process.argv[2]||'server/.env');
+const text=await readFile(target,'utf8'),env=parseEnv(text);
+const token=env.FEEDBACK_ADMIN_TOKEN||randomBytes(32).toString('hex');
+if(!/^[a-zA-Z0-9_-]{32,128}$/.test(token))throw new Error('FEEDBACK_ADMIN_TOKEN must have 32-128 letters, digits, underscores or hyphens');
+await mkdir(path.join(root,'.local'),{recursive:true});
+await writeFile(target,text.split(/\r?\n/).filter(line=>!/^\s*(?:export\s+)?FEEDBACK_ADMIN_TOKEN\s*=/.test(line)).join('\n').trimEnd()+'\nFEEDBACK_ADMIN_TOKEN='+token+'\n',{mode:0o600});
+await writeFile(path.join(root,'.local/feedback-admin.env'),'# Admin access key for '+target+'; do not put into widget or chat.\nFEEDBACK_ADMIN_TOKEN='+token+'\n',{mode:0o600});
+console.log('Feedback admin access configured. Key saved to ignored .local/feedback-admin.env; no secret printed. Restart the selected server.');

@@ -1,0 +1,152 @@
+[
+  {
+    "full_name": "mayswind/ezbookkeeping",
+    "html_url": "https://github.com/mayswind/ezbookkeeping",
+    "description": "ezBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use.",
+    "archived": false,
+    "pushed_at": "2026-11-27T14:35:10Z",
+    "updated_at": "2026-11-29T03:19:59Z",
+    "stargazers_count": 6167,
+    "language": "Go",
+    "homepage": "https://ezbookkeeping.mayswind.net",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "readme_file": "mayswind__ezbookkeeping.md",
+    "latest_release": {
+      "tag_name": "v2.2.0",
+      "published_at": "2026-11-21T12:38:21Z",
+      "html_url": "https://github.com/mayswind/ezbookkeeping/releases/tag/v2.2.0"
+    }
+  },
+  {
+    "full_name": "actualbudget/actual",
+    "html_url": "https://github.com/actualbudget/actual",
+    "description": "A local-first personal finance app",
+    "archived": false,
+    "pushed_at": "2026-11-28T22:15:46Z",
+    "updated_at": "2026-11-29T05:19:48Z",
+    "stargazers_count": 30526,
+    "language": "TypeScript",
+    "homepage": "https://actualbudget.org",
+    "default_branch": "master",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "readme_file": "actualbudget__actual.md",
+    "latest_release": {
+      "tag_name": "v26.11.0",
+      "published_at": "2026-11-02T01:54:02Z",
+      "html_url": "https://github.com/actualbudget/actual/releases/tag/v26.11.0"
+    }
+  },
+  {
+    "full_name": "firefly-iii/firefly-iii",
+    "html_url": "https://github.com/firefly-iii/firefly-iii",
+    "description": "Firefly III: a personal finances manager",
+    "archived": false,
+    "pushed_at": "2026-11-29T03:54:54Z",
+    "updated_at": "2026-11-29T04:16:32Z",
+    "stargazers_count": 25365,
+    "language": "PHP",
+    "homepage": "https://firefly-iii.org/",
+    "default_branch": "main",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "spdx_id": "AGPL-3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0",
+      "node_id": "MDc6TGljZW5zZTE="
+    },
+    "readme_file": "firefly-iii__firefly-iii.md",
+    "latest_release": {
+      "tag_name": "v6.7.14",
+      "published_at": "2026-11-28T17:36:36Z",
+      "html_url": "https://github.com/firefly-iii/firefly-iii/releases/tag/v6.7.14"
+    }
+  },
+  {
+    "full_name": "jameskokoska/Cashew",
+    "html_url": "https://github.com/jameskokoska/Cashew",
+    "description": "💸 An app created to help users manage a budget and purchases",
+    "archived": false,
+    "pushed_at": "2026-03-09T01:35:16Z",
+    "updated_at": "2026-11-28T23:38:40Z",
+    "stargazers_count": 4846,
+    "language": "Dart",
+    "homepage": "https://cashewapp.web.app/",
+    "default_branch": "main",
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0",
+      "node_id": "MDc6TGljZW5zZTk="
+    },
+    "readme_file": "jameskokoska__Cashew.md",
+    "latest_release": {
+      "tag_name": "5.3.4+396",
+      "published_at": "2024-07-01T14:25:36Z",
+      "html_url": "https://github.com/jameskokoska/Cashew/releases/tag/5.3.4%2B396"
+    }
+  },
+  {
+    "full_name": "maybe-finance/maybe",
+    "html_url": "https://github.com/maybe-finance/maybe",
+    "description": "The personal finance app for everyone",
+    "archived": true,
+    "pushed_at": "2025-07-24T22:20:44Z",
+    "updated_at": "2026-11-29T04:16:21Z",
+    "stargazers_count": 54182,
+    "language": "Ruby",
+    "homepage": "",
+    "default_branch": "main",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "spdx_id": "AGPL-3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0",
+      "node_id": "MDc6TGljZW5zZTE="
+    },
+    "readme_file": "maybe-finance__maybe.md",
+    "latest_release": {
+      "tag_name": "v0.6.0",
+      "published_at": "2025-07-24T22:05:26Z",
+      "html_url": "https://github.com/maybe-finance/maybe/releases/tag/v0.6.0"
+    }
+  },
+  {
+    "full_name": "we-promise/sure",
+    "html_url": "https://github.com/we-promise/sure",
+    "description": "The personal finance app for everyone (by everyone)",
+    "archived": false,
+    "pushed_at": "2026-11-29T00:30:07Z",
+    "updated_at": "2026-11-29T05:38:01Z",
+    "stargazers_count": 18361,
+    "language": "Ruby",
+    "homepage": "https://sure.am",
+    "default_branch": "main",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "spdx_id": "AGPL-3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0",
+      "node_id": "MDc6TGljZW5zZTE="
+    },
+    "readme_file": "we-promise__sure.md",
+    "latest_release": {
+      "tag_name": "v0.7.6-hotfix.2",
+      "published_at": "2026-11-21T03:23:09Z",
+      "html_url": "https://github.com/we-promise/sure/releases/tag/v0.7.6-hotfix.2"
+    }
+  }
+]

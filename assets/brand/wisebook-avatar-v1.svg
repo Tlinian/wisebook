@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">智账头像</title>
+  <desc id="desc">深绿底色，浅色账本与金色勾选，表达每一笔都记得清楚。</desc>
+  <rect width="1024" height="1024" fill="#183F32"/>
+  <rect x="236" y="264" width="398" height="520" rx="66" fill="#82A88D" transform="rotate(-10 435 524)"/>
+  <rect x="324" y="220" width="452" height="584" rx="76" fill="#F7F5EA"/>
+  <path d="M408 270V754" fill="none" stroke="#D9DFD2" stroke-width="14" stroke-linecap="round"/>
+  <path d="M472 356H650M472 442H586" fill="none" stroke="#285B43" stroke-width="34" stroke-linecap="round"/>
+  <path d="M478 596L550 668L690 516" fill="none" stroke="#D8AE60" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

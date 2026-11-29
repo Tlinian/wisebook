@@ -1,0 +1,33 @@
+import { randomBytes } from 'node:crypto';
+import assert from 'node:assert/strict';
+import { readFileSync, writeFileSync } from 'node:fs';
+import ExcelJS from 'exceljs';
+import { EzBookkeeping } from '../server/src/ezbookkeeping.ts';
+import { Store } from '../server/src/store.ts';
+import { Imports, importSelection } from '../server/src/imports.ts';
+import { receiptImage } from '../server/src/image.ts';
+import { chinaDate } from '../server/src/domain.ts';
+const url='http://127.0.0.1:18080',username='import'+randomBytes(6).toString('hex');
+const registration=await (await fetch(url+'/api/register.json',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username,password:randomBytes(24).toString('hex'),nickname:'导入隔离测试',email:username+'@example.com',language:'zh-Hans',defaultCurrency:'CNY',categories:[]})})).json() as any;
+assert.equal(registration.success,true);const token=registration.result.token,ledger=new EzBookkeeping(url);
+const root=await ledger.call<{id:string}>(token,'transaction/categories/add.json',{name:'餐饮',type:2,parentId:'0',icon:'1',color:'339966'});
+const category=await ledger.call<{id:string}>(token,'transaction/categories/add.json',{name:'正餐',type:2,parentId:root.id,icon:'1',color:'339966'});
+await ledger.call(token,'accounts/add.json',{name:'测试现金',type:1,category:1,icon:'1',color:'339966',currency:'CNY',balance:'0',balanceTime:Math.floor(Date.now()/1000)});
+const store=new Store(':memory:',randomBytes(32).toString('hex')),user=store.user('smoke:import');store.bind(user,username,token);
+const imports=new Imports(store,ledger),date=chinaDate(),month=date.slice(0,7);
+const header=['交易时间','交易类型','交易对方','商品','收/支','金额(元)','支付方式','当前状态','交易单号','商户单号','备注'];
+const row=[date+' 12:30:00','正餐','测试店','午饭','支出','23.45','测试现金','支付成功','fixture-order-1','','/'];
+const bytes=Buffer.from('微信支付账单明细\n'+header.join(',')+'\n'+row.join(','));
+try{
+ const b=await imports.prepare(user,token,bytes,'wechat','bill.csv');assert.equal(b.rows[0].draft.amountCents,2345);assert.equal((await ledger.list(token,month)).length,0);
+ await imports.submit(user,token,b.id,importSelection.parse({rows:[{index:0,input:b.rows[0].draft}]}));await imports.run();assert.equal(imports.get(user,b.id).counts.done,1);
+ await imports.run();assert.equal((await ledger.list(token,month)).length,1);
+ const wb=new ExcelJS.Workbook(),ws=wb.addWorksheet('微信账单');ws.addRow(['微信支付账单明细']);ws.addRow(header);ws.addRow(row);
+ const overlap=await imports.prepare(user,token,Buffer.from(await wb.xlsx.writeBuffer()),'wechat','bill.xlsx');assert.ok(overlap.rows[0].blocked);
+ const image=await receiptImage(readFileSync('.local/device-test/multi-receipt-sample.png'));
+ const start=Date.now();const imageBatch=await imports.prepare(user,token,image,'screenshot','multi.jpg');
+ const parsed=imageBatch.rows.filter(r=>!r.blocked).map(r=>r.draft.amountCents).sort((a,b)=>a-b);
+ assert.deepEqual(parsed,[1801,2345]);assert.equal((await ledger.list(token,month)).length,1);
+ const result={passed:true,fileExpenseCents:2345,fileSavedOnce:true,overlapBlocked:true,imageAmountsCents:parsed,imageElapsedMs:Date.now()-start,personalLedgerUntouched:true};
+ writeFileSync('.local/device-test/import-validation-result.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));
+}finally{store.close();}

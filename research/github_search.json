@@ -1,0 +1,14 @@
+[
+  {
+    "query": "AI 记账 in:name,description,readme",
+    "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=AI+%E8%AE%B0%E8%B4%A6+in%3Aname%2Cdescription%2Creadme&sort=stars&per_page=8"
+  },
+  {
+    "query": "记账 小程序 in:name,description",
+    "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=%E8%AE%B0%E8%B4%A6+%E5%B0%8F%E7%A8%8B%E5%BA%8F+in%3Aname%2Cdescription&sort=stars&per_page=8"
+  },
+  {
+    "query": "小红书 小组件 in:name,description,readme",
+    "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=%E5%B0%8F%E7%BA%A2%E4%B9%A6+%E5%B0%8F%E7%BB%84%E4%BB%B6+in%3Aname%2Cdescription%2Creadme&sort=stars&per_page=8"
+  }
+]

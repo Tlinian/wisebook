@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>智账 · 意见反馈箱</title>
+<style>
+:root{font-family:system-ui,"Microsoft YaHei",sans-serif;color:#193c30;background:#f3f6f3}*{box-sizing:border-box}body{margin:0}main{max-width:1000px;margin:40px auto;padding:0 24px}h1{font-size:28px;margin:0}p{color:#68796f;line-height:1.6}.top,.toolbar,.row-head,.pager{display:flex;align-items:center;justify-content:space-between;gap:12px}.top{margin-bottom:28px}.card{background:white;border:1px solid #e1e9e1;border-radius:18px;padding:24px;margin:16px 0}form{max-width:500px}label{display:block;margin:16px 0 8px}input,select,button{font:inherit;border:1px solid #cdd9d0;border-radius:10px;padding:10px 14px}input{width:100%;margin-bottom:16px}button{cursor:pointer;background:#194d39;color:white}button:disabled{opacity:.5;cursor:wait}.secondary{color:#194d39;background:white}.tag{font-size:12px;padding:5px 9px;background:#edf4e9;border-radius:20px;white-space:nowrap}.meta{white-space:pre-line;font-size:12px;color:#68796f;overflow-wrap:anywhere}.content{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;margin:20px 0}.contact{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.toolbar{flex-wrap:wrap}.toolbar label{display:inline;margin:0}.pager{justify-content:center;margin:24px 0}#message{white-space:pre-wrap;color:#9c452a}#summary{font-weight:600}#refresh{margin-left:auto}[hidden]{display:none!important}@media(max-width:600px){main{padding:0 16px;margin:24px auto}.card{padding:18px}.row-head{align-items:flex-start;flex-wrap:wrap}h1{font-size:24px}.top{gap:8px}.toolbar{gap:8px}}
+</style></head>
+<body><main>
+<div class="top"><div><h1>意见反馈箱</h1><p>智账 · 听见用户的声音</p></div><button id="logout" class="secondary" hidden>退出后台</button></div>
+<section id="login" class="card"><h2>管理员查看</h2><p>使用服务器配置的反馈后台访问密钥。仅在当前页面会话中使用，刷新后需重新输入。</p><form id="login-form"><label for="secret">后台访问密钥</label><input id="secret" type="password" autocomplete="off" required maxlength="128"><button id="enter" type="submit">查看反馈</button></form></section>
+<p id="message" role="status" aria-live="polite"></p>
+<section id="inbox" hidden><div class="toolbar"><span id="summary"></span><label for="filter">状态</label><select id="filter"><option value="all">全部</option><option value="new">待处理</option><option value="done">已处理</option></select><button id="refresh" class="secondary">刷新</button></div><div id="items"></div><div class="pager"><button id="previous" class="secondary">上一页</button><span id="page"></span><button id="next" class="secondary">下一页</button></div></section>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);let accessKey='',page=1,busy=false,generation=0;
+const stamp=value=>new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',dateStyle:'medium',timeStyle:'short'}).format(new Date(value));
+function clear(){generation++;accessKey='';$('secret').value='';$('items').replaceChildren();$('summary').textContent='';$('inbox').hidden=true;$('login').hidden=false;$('logout').hidden=true;}
+function lock(value){busy=value;document.querySelectorAll('button,select').forEach(n=>{n.disabled=value;});}
+async function api(path,body){const result=await fetch(path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+accessKey,...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined,cache:'no-store',credentials:'omit'});let data;try{data=await result.json();}catch{throw new Error('后台返回异常，请稍后重试');}if(!result.ok){if(result.status===401)clear();throw new Error(data.error?.message||'操作未完成');}return data;}
+function text(tag,value,className){const n=document.createElement(tag);n.textContent=value;if(className)n.className=className;return n;}
+async function load(){if(busy)return;lock(true);$('message').textContent='';const started=generation;try{const result=await api('/api/admin/feedback?status='+$('filter').value+'&page='+page);if(started!==generation)return;
+$('secret').value='';$('login').hidden=true;$('inbox').hidden=false;$('logout').hidden=false;$('summary').textContent='共 '+result.counts.total+' 条 · 待处理 '+result.counts.pending+' 条';$('items').replaceChildren();
+if(!result.items.length)$('items').append(text('p','当前没有反馈。','card'));
+for(const item of result.items){const card=document.createElement('article');card.className='card';const head=document.createElement('div');head.className='row-head';head.append(text('span',stamp(item.created),'meta'),text('span',item.status==='new'?'待处理':'已处理','tag'));card.append(head,text('div',item.content,'content'));if(item.contact)card.append(text('p','联系方式：'+item.contact,'contact'));card.append(text('p','用户：'+item.userId+'\n编号：'+item.id,'meta'));
+const action=text('button',item.status==='new'?'标记已处理':'恢复待处理','secondary');action.addEventListener('click',async()=>{if(busy)return;lock(true);$('message').textContent='';try{await api('/api/admin/feedback/'+item.id+'/state',{status:item.status==='new'?'done':'new'});}catch(e){$('message').textContent=e.message;lock(false);return;}lock(false);await load();});card.append(action);$('items').append(card);}
+$('page').textContent=page+' / '+Math.max(1,Math.ceil(result.total/result.pageSize));
+lock(false);$('previous').disabled=page<=1;$('next').disabled=page*result.pageSize>=result.total;
+}catch(e){$('message').textContent=e.message;lock(false);}}
+$('login-form').addEventListener('submit',async e=>{e.preventDefault();accessKey=$('secret').value.trim();page=1;await load();});
+$('logout').addEventListener('click',()=>{clear();$('message').textContent='已退出后台';});
+$('refresh').addEventListener('click',load);$('filter').addEventListener('change',()=>{page=1;load();});
+$('previous').addEventListener('click',()=>{if(page>1){page--;load();}});$('next').addEventListener('click',()=>{page++;load();});
+</script></body></html>

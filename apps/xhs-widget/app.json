@@ -1,0 +1,5 @@
+{
+  "pages": ["pages/index/index"],
+  "window": { "backgroundColor": "#f4f7f5", "navigationBarTitleText": "智账" },
+  "networkTimeout": { "request": 80000, "uploadFile": 80000 }
+}

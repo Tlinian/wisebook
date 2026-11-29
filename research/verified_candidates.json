@@ -1,0 +1,2679 @@
+[
+  {
+    "url": "https://ezbookkeeping.mayswind.net/features/",
+    "final_url": "https://ezbookkeeping.mayswind.net/features/",
+    "text": "Feature List | ezBookkeeping - open source, powerful, self-hosted personal finance app that is easy to use\nSkip to content\nezBookkeeping\nSearch\nMain Navigation\nInstallation\nConfiguration\nUsage\nAPI\nMCP\nDemo\nDownload\nRelease Notes\nPackaged Files\nDocker Images\nFAQ\nEnglish\n中文 (简体)\nEnglish\n中文 (简体)\nAppearance\nMenu\nReturn to top\nSidebar Navigation\nInstallation\nGet Started\nSystem Requirements\nRun with Docker\nRun on Kubernetes\nInstall from binary\nInstall with 1Panel (Community Supported)\nReverse proxy configuration\nAdministration\nConfiguration\nExchange Rates\nCommand Line\nTroubleshooting\nUsage\nBasic Usage\nInsights Explorer\nExport & Import\nModel Context Protocol\nAgent Skill\nIntegration with OpenClaw\nAPI\nIntroduction\nToken API\nAccount API\nTransaction Category API\nTransaction Tag API\nTransaction API\nExchange Rates API\nContributing\nDeveloping\nTranslating\nHelp\nFeature List\nFAQ\nOn this page\nFeature List\n​\nezBookkeeping is an open source, cross-platform personal finance app built with Golang and Vue.js. The server program can run on multiple operating systems including Windows, macOS, Linux, and FreeBSD, and supports various hardware architectures such as x86, amd64, and ARM. It has minimal resource usage, requiring only tens of megabytes of disk space and memory for smooth operation, and can start in about one second even on a Raspberry Pi 4. For a comparison with similar software, see\nFeature Comparison\n.\nezBookkeeping uses a lightweight tech stack and an efficient architecture to keep the application minimal, while still providing powerful features. Below is the complete list of features in ezBookkeeping.\nUser Interface\n​\nItem\nSupported Version\nDesktop interface\n≥ 0.4.0\nMobile interface\n≥ 0.1.0\nDark mode\n≥ 0.1.0\nMulti-user support\n≥ 0.1.0\nHTTP API support\n≥ 0.1.0\nCLI support\n≥ 0.1.0\nTransaction Data\n​\nItem\nSupported Version\nDate\n≥ 0.1.0\nTime\n≥ 0.1.0\nTime zone\n≥ 0.1.0\nCategories\n≥ 0.1.0\nTags\n≥ 0.1.0\nGeographic location\n≥ 0.3.0\nImages\n≥ 0.6.0\nNotes / Description\n≥ 0.1.0\nTransaction Capabilities\n​\nItem\nSupported Version\nBatch add transactions\n≥ 2.2.0\nBatch modify transactions\n≥ 1.5.0 (Insights Explorer feature)\nScheduled transactions\n≥ 0.6.0\nTransaction templates\n≥ 0.5.0\nAuto-save transaction drafts\n≥ 0.6.0\nTransaction Category Data\n​\nItem\nSupported Version\nTwo-level categories\n≥ 0.1.0\nExpense categories\n≥ 0.1.0\nIncome categories\n≥ 0.1.0\nTransfer categories\n≥ 0.1.0\nCategory name\n≥ 0.1.0\nCategory icon (built in)\n≥ 0.1.0\nCategory icon (user custom)\n≥ 2.0.0\nCategory color\n≥ 0.1.0\nCategory display order\n≥ 0.1.0\nCategory notes / description\n≥ 0.1.0\nTransaction Tag Data\n​\nItem\nSupported Version\nTag name\n≥ 0.1.0\nTag display order\n≥ 0.1.0\nTag group\n≥ 1.3.0\nAccount Data\n​\nItem\nSupported Version\nAccount name\n≥ 0.1.0\nAccount types\n≥ 0.1.0\nSub-accounts\n≥ 0.1.0\nPreset global currencies\n≥ 0.1.0\nAccount icon (built in)\n≥ 0.1.0\nAccount icon (user custom)\n≥ 2.0.0\nAccount color\n≥ 0.1.0\nCredit card statement date\n≥ 0.7.0\nCredit card credit limit\n≥ 2.0.0\nAccount archiving (hidden accounts)\n≥ 0.1.0\nAccount display order\n≥ 0.1.0\nAccount notes / description\n≥ 0.1.0\nLast reconciled time\n≥ 1.5.0\nTransaction Query Features\n​\nItem\nSupported Version\nTransaction list view\n≥ 0.1.0\nTransaction calendar view\n≥ 0.9.0\nTransaction gallery view\n≥ 1.5.0\nFilter by category\n≥ 0.1.0\nFilter by account\n≥ 0.1.0\nFilter by tags\n≥ 0.5.0\nFilter by amount\n≥ 0.5.0\nFilter by notes / description\n≥ 0.1.0\nSort by date\n≥ 0.1.0\nSort by amount\n≥ 1.3.0 (Insights Explorer feature)\nAdvanced queries\n≥ 1.3.0 (Insights Explorer feature)\nStatistics & Analysis\n​\nItem\nSupported Version\nCategory income / expense proportion charts\n≥ 0.1.0\nAccount income / expense proportion charts\n≥ 0.1.0\nAsset proportion charts\n≥ 0.1.0\nAsset proportion charts (by currency)\n≥ 2.0.0\nCategory income / expense trend charts\n≥ 0.5.0\nAccount income / expense trend charts\n≥ 0.5.0\nAsset trend charts\n≥ 1.2.0\nTrend aggregation by time range\n≥ 0.7.0\nTag charts\n≥ 1.3.0 (Insights Explorer feature)\nCustom charts\n≥ 1.3.0 (Insights Explorer feature)\nExport chart data to CSV, TSV or Markdown\n≥ 0.10.0\nExport chart data to Mermaid\n≥ 1.4.0\nCategory charts (Pie)\n≥ 0.1.0\nCategory charts (Bar / Column)\n≥ 0.1.0\nCategory charts (Radar)\n≥ 1.2.0\nCategory charts (Sankey)\n≥ 1.2.0\nTrend charts (Area / Line)\n≥ 0.5.0\nTrend charts (Bar / Column)\n≥ 0.5.0\nTrend charts (Bubble)\n≥ 1.2.0\nTrend charts display year-over-year and period-over-period comparisons\n≥ 1.4.0\nAccount reconciliation statements\n≥ 1.0.0\nExport account reconciliation statements\n≥ 1.0.0\nAccount balance trend charts (Area / Line)\n≥ 1.0.0\nAccount balance trend charts (Bar)\n≥ 1.0.0\nAccount balance trend charts (Boxplot)\n≥ 1.4.0\nAccount balance trend charts (Candlestick)\n≥ 1.0.0\nAccount balance trend charts display year-over-year and period-over-period comparisons\n≥ 1.5.0\nInsights Explorer\n​\nInsights Explorer is an advanced query and analysis tool that allows users to combine multiple conditions with logical operators. It supports displaying results as tables or various charts, with customizable axis, categories, and values across multiple dimensions, and allows exporting results to CSV, TSV, or Markdown files. For more information about Insights Explorer, please refer to\nInsights Explorer\n.\nItem\nSupported Version\nUse AND or OR to combine multiple filter conditions\n≥ 1.3.0\nSupport sub filter conditions\n≥ 1.4.0\nDisplay statistics for filtered results\n≥ 1.4.0\nCharts with a date based horizontal axis display year-over-year and period-over-period comparisons\n≥ 1.5.0\nExport filtered results\n≥ 1.3.0\nExport chart data\n≥ 1.3.0\nImport and export queries\n≥ 1.6.0\nSupported Charts in Insights Explorer\n​\nItem\nSupported Version\nPie Chart\n≥ 1.3.0\nDonut Chart\n≥ 2.0.0\nNightingale Rose Chart\n≥ 2.0.0\nRadar Chart\n≥ 1.3.0\nColumn Chart (Stacked)\n≥ 1.3.0\nColumn Chart (100% Stacked)\n≥ 1.3.0\nColumn Chart (Grouped)\n≥ 1.3.0\nLine Chart (Grouped)\n≥ 1.3.0\nSmooth Line Chart (Grouped)\n≥ 2.0.0\nArea Chart (Stacked)\n≥ 1.3.0\nArea Chart (100% Stacked)\n≥ 1.3.0\nSmooth Area Chart (Stacked)\n≥ 2.0.0\nSmooth Area Chart (100% Stacked)\n≥ 2.0.0\nBubble Chart (Grouped)\n≥ 1.3.0\nTreemap Chart\n≥ 1.5.0\nSunburst Chart\n≥ 1.5.0\nHeatmap Chart\n≥ 1.5.0\nCalendar Heatmap Chart\n≥ 1.5.0\nCustom Chart (custom script)\n≥ 2.0.0\nSupported Axis / Category / Series in Insights Explorer\n​\nItem\nSupported Version\nQuery\n≥ 1.3.0\nTransaction Time\n≥ 1.3.0\nTransaction Date\n≥ 1.3.0\nTransaction Year-Month\n≥ 1.3.0\nTransaction Year-Quarter\n≥ 1.3.0\nTransaction Year\n≥ 1.3.0\nTransaction Fiscal Year\n≥ 1.3.0\nTransaction Day of Week\n≥ 1.3.0\nTransaction Day of Month\n≥ 1.3.0\nTransaction Month of Year\n≥ 1.3.0\nTransaction Quarter of Year\n≥ 1.3.0\nTransaction Hour of Day\n≥ 1.4.0\nTransaction Timezone\n≥ 1.4.0\nTransaction Type\n≥ 1.3.0\nSource Account\n≥ 1.3.0\nSource Account Category\n≥ 1.3.0\nSource Account Currency\n≥ 1.3.0\nDestination Account\n≥ 1.3.0\nDestination Account Category\n≥ 1.3.0\nDestination Account Currency\n≥ 1.3.0\nPrimary Category\n≥ 1.3.0\nSecondary Category\n≥ 1.3.0\nAmount\n≥ 1.3.0\nTransfer In Amount\n≥ 1.3.0\nAmount Range (Equal Frequency)\n≥ 1.5.0\nAmount Range (Equal Width)\n≥ 1.5.0\nAmount Range (Log Scale)\n≥ 1.5.0\nAmount Range (Standard Deviation)\n≥ 1.5.0\nAmount Range (Natural Breaks)\n≥ 1.5.0\nTransfer In Amount Range (Equal Frequency)\n≥ 1.5.0\nTransfer In Amount Range (Equal Width)\n≥ 1.5.0\nTransfer In Amount Range (Log Scale)\n≥ 1.5.0\nTransfer In Amount Range (Standard Deviation)\n≥ 1.5.0\nTransfer In Amount Range (Natural Breaks)\n≥ 1.5.0\nSupported Value Metric in Insights Explorer\n​\nItem\nSupported Version\nTransaction Count\n≥ 1.3.0\nActive Transaction Days\n≥ 1.5.0\nTransactions per Active Day\n≥ 1.5.0\nAverage Amount per Active Day\n≥ 2.0.0\nTotal Amount\n≥ 1.3.0\nTotal Income\n≥ 1.5.0\nTotal Expense\n≥ 1.5.0\nNet Income\n≥ 1.5.0\nExpense / Income Ratio\n≥ 1.5.0\nSavings Rate\n≥ 1.5.0\nAverage Amount\n≥ 1.3.0\nMedian Amount\n≥ 1.3.0\nMinimum Amount\n≥ 1.3.0\nMaximum Amount\n≥ 1.3.0\nQ1 Amount (First Quartile)\n≥ 1.5.0\nQ3 Amount (Third Quartile)\n≥ 1.5.0\n10th Percentile Amount\n≥ 1.5.0\n90th Percentile Amount\n≥ 1.4.0\n95th Percentile Amount\n≥ 1.5.0\n99th Percentile Amount\n≥ 1.5.0\nRange (Max - Min)\n≥ 1.4.0\nInterquartile Range (Q3 - Q1)\n≥ 1.4.0\nMean Absolute Deviation\n≥ 1.5.0\nMedian Absolute Deviation\n≥ 1.5.0\nMedian-to-Mean Ratio\n≥ 1.6.0\nMaximum Amount Share\n≥ 1.5.0\nTop 5 Amount Sum\n≥ 1.5.0\nTop 5 Amount Share\n≥ 1.5.0\nTransactions for 80% of Amount\n≥ 1.5.0\nOutlier Count\n≥ 1.6.0\nOutlier Ratio\n≥ 1.6.0\nVariance\n≥ 1.4.0\nStandard Deviation\n≥ 1.4.0\nCoefficient of Variation\n≥ 1.4.0\nSkewness\n≥ 1.5.0\nKurtosis\n≥ 1.5.0\nGini Coefficient\n≥ 1.6.0\nHerfindahl-Hirschman Index\n≥ 1.6.0\nImport Features\n​\nFor details on the data types that can be imported for each file, please refer to\nImport Transactions\n.\nItem\nSupported Version\nCSV\n≥ 0.6.0\nExcel (.xls or .xlsx)\n≥ 1.4.0\nCSV / Excel column-mapping import\n≥ 0.8.0\nCSV / Excel custom script import\n≥ 1.1.0\nAutomatic CSV file encoding detection\n≥ 1.3.0\nAutomatically detect common column names and transaction types in CSV files\n≥ 1.4.0\nMap imported data using custom rules\n≥ 1.0.0\nAI Text Content Recognition\n≥ 1.6.0\nAI Batch Image Recognition\n≥ 1.6.0\nOFX\n≥ 0.6.0\nQFX\n≥ 0.6.0\nQIF\n≥ 0.6.0\nIIF\n≥ 0.6.0\nCamt.052\n≥ 1.3.2\nCamt.053\n≥ 0.10.0\nMT940\n≥ 0.10.0\nGnuCash\n≥ 0.6.0\nFirefly III\n≥ 0.6.0\nBeancount\n≥ 0.9.0\nFeidee MyMoney\n≥ 0.6.0\nAlipay statement file\n≥ 0.6.0\nWeChat Pay statement file\n≥ 0.6.0\nJD.com Finance statement file\n≥ 1.1.0\nUser custom import presets\n≥ 2.2.0\nExport Features\n​\nItem\nSupported Version\nCSV\n≥ 0.1.0\nExport based on filters\n≥ 0.10.0\nData Management\n​\nItem\nSupported Version\nClear account transactions\n≥ 1.1.0\nClear all data\n≥ 0.1.0\nSecurity\n​\nItem\nSupported Version\nTwo-factor authentication (2FA)\n≥ 0.1.0\nOIDC login\n≥ 1.2.0\nNextcloud login\n≥ 1.2.0\nGitea login\n≥ 1.2.0\nGitHub login\n≥ 1.2.0\nApp lock (PIN)\n≥ 0.1.0\nApp lock (WebAuthn)\n≥ 0.1.0\nEmail verification\n≥ 0.4.0\nPassword recovery via email\n≥ 0.4.0\nSession management\n≥ 0.1.0\nLogin rate limiting\n≥ 0.8.0\nUser feature restrictions\n≥ 0.7.0\nAPI token IP allowlist\n≥ 1.4.0\nArtificial Intelligence\n​\nFor more information about MCP, please refer to\nMCP (Model Context Protocol)\n.\nItem\nSupported Version\nModel Context Protocol (MCP)\n≥ 0.10.0\nQuery all account names via MCP\n≥ 0.10.0\nQuery all account balances via MCP\n≥ 1.2.0\nQuery all transaction category names via MCP\n≥ 0.10.0\nQuery all transaction tag names via MCP\n≥ 0.10.0\nQuery latest exchange rates via MCP\n≥ 0.10.0\nQuery transactions via MCP\n≥ 0.10.0\nAdd transaction via MCP\n≥ 0.10.0\nDelete transaction via MCP\n≥ 2.2.0\nMCP access IP whitelist\n≥ 0.10.0\nMCP token restrictions for allowed Tools\n≥ 2.2.0\nAI clipboard text recognition\n≥ 1.6.0\nAI image recognition\n≥ 1.1.0\nAI image recognition via Web Share Target API Level 2\n≥ 1.4.0\nAI custom chart code generation\n≥ 2.1.0\nAgent Skill\n≥ 1.4.0\nLarge Language Model Provider\n​\nItem\nSupported Version\nOpenAI\n≥ 1.1.0\nOpenAI Compatible API\n≥ 1.1.0\nOpenAI Responses Compatible API\n≥ 2.0.0\nOpenRouter\n≥ 1.1.0\nAnthropic\n≥ 1.4.0\nAnthropic Compatible API\n≥ 1.4.0\nOllama\n≥ 1.1.0\nLM Studio\n≥ 1.4.0\nGoogle AI\n≥ 1.1.0\nObject Storage Provider\n​\nItem\nSupported Version\nLocal File System\n≥ 0.5.0\nS3\n≥ 2.0.0\nMinIO (S3-compatible)\n≥ 0.5.0\nWebDAV\n≥ 1.0.0\nMap Provider\n​\nItem\nSupported Version\nOpenStreetMap\n≥ 0.3.0\nOpenStreetMap(Humanitarian)\n≥ 0.4.0\nOpenTopoMap\n≥ 0.4.0\nOPNVKarte\n≥ 0.4.0\nCyclOSM\n≥ 0.4.0\nCartoDB\n≥ 0.5.0\nTomTom\n≥ 0.4.0\nTianDiTu\n≥ 0.5.0\nGoogle Maps\n≥ 0.4.0\nBaidu Map\n≥ 0.4.0\nAMap\n≥ 0.4.0\nUser custom tile data sources\n≥ 0.5.0\nExchange Rates Data Source\n​\nFor more information about exchange rate data sources, please refer to\nExchange Rates\n.\nItem\nSupported Version\nCentral Bank of Argentina\n≥ 1.6.0\nNational Bank of the Republic of Belarus\n≥ 2.1.0\nBank of Canada\n≥ 0.1.0\nCzech National Bank\n≥ 0.1.0\nDanmarks Nationalbank\n≥ 0.7.0\nEuropean Central Bank\n≥ 0.1.0\nNational Bank of Georgia\n≥ 0.7.0\nCentral Bank of Hungary\n≥ 0.7.0\nBank of Israel\n≥ 0.7.0\nBank of Italy\n≥ 2.1.0\nNational Bank of Kazakhstan\n≥ 1.5.0\nCentral Bank of Malaysia\n≥ 2.1.0\nCentral Bank of Myanmar\n≥ 0.7.0\nNorges Bank\n≥ 0.7.0\nNational Bank of Poland\n≥ 0.1.0\nNational Bank of Romania\n≥ 0.7.0\nBank of Russia\n≥ 0.7.0\nSwiss National Bank\n≥ 0.7.0\nNational Bank of Ukraine\n≥ 0.9.0\nCentral Bank of the Republic of Uzbekistan\n≥ 0.7.0\nManual exchange rate input\n≥ 1.1.0\nPersonalization\n​\nItem\nSupported Version\nFont size settings\n≥ 0.4.0\nUser avatars\n≥ 0.5.0\nCustomizable overview page layout\n≥ 2.0.0\nMulti-device settings sync\n≥ 0.10.0\nSupported languages\n​\nItem\nSupported Version\nGerman\n≥ 0.8.0\nGreek\n≥ 2.0.0\nEnglish\n≥ 0.1.0\nSpanish\n≥ 0.8.0\nFrench\n≥ 1.1.0\nHindi\n≥ 2.2.0\nIndonesian\n≥ 2.3.0\nItalian\n≥ 0.9.0\nJapanese\n≥ 0.8.0\nKannada\n≥ 1.3.0\nKorean\n≥ 1.2.0\nDutch\n≥ 1.0.0\nPolish\n≥ 2.1.0\nPortuguese (Brazil)\n≥ 0.10.0\nRomanian\n≥ 1.6.0\nRussian\n≥ 0.8.0\nSlovak\n≥ 2.2.0\nSlovenian\n≥ 1.3.0\nTamil\n≥ 1.3.1\nThai\n≥ 1.1.0\nTurkish\n≥ 1.3.0\nUkrainian\n≥ 0.9.0\nVietnamese\n≥ 0.7.0\nChinese (Simplified)\n≥ 0.1.0\nChinese (Traditional)\n≥ 0.9.0\nInternationalization & Localization\n​\nItem\nSupported Version\nRTL language support\n≥ 1.0.0\nLocalized date formats\n≥ 0.3.0\nLocalized time formats\n≥ 0.3.0\nCustom time zone\n≥ 0.1.0\nCustom first day of week\n≥ 0.1.0\nCustom fiscal year start\n≥ 0.10.0\nLocalized digit grouping symbols\n≥ 0.5.0\nLocalized digit grouping formats\n≥ 0.5.0\nLocalized decimal separators\n≥ 0.5.0\nCurrency display format\n≥ 0.1.0\nMultiple calendar support\n≥ 1.0.0\nLocalized numerals\n≥ 1.0.0\nCustom expense / income colors\n≥ 0.5.0\nEdit this page\nLast updated:\nPager\nPrevious page\nTranslating\nNext page\nFAQ\nReleased under the\nMIT License\n.\nCopyright © 2020-2026 MaysWind.",
+    "links": [
+      {
+        "text": "",
+        "href": "#VPContent"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "/installation/"
+      },
+      {
+        "text": "",
+        "href": "/configuration/"
+      },
+      {
+        "text": "",
+        "href": "/basic_usage/"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/"
+      },
+      {
+        "text": "",
+        "href": "/mcp/"
+      },
+      {
+        "text": "",
+        "href": "https://ezbookkeeping-demo.mayswind.net/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping/releases"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping/releases"
+      },
+      {
+        "text": "",
+        "href": "https://hub.docker.com/r/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "/faq/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/features/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/features/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "/installation/"
+      },
+      {
+        "text": "",
+        "href": "/installation/system_requirements"
+      },
+      {
+        "text": "",
+        "href": "/installation/installation-docker"
+      },
+      {
+        "text": "",
+        "href": "/installation/installation-kubernetes"
+      },
+      {
+        "text": "",
+        "href": "/installation/installation-binary"
+      },
+      {
+        "text": "",
+        "href": "/installation/installation-1panel"
+      },
+      {
+        "text": "",
+        "href": "/installation/reverse-proxy-configuration"
+      },
+      {
+        "text": "",
+        "href": "/configuration/"
+      },
+      {
+        "text": "",
+        "href": "/exchange_rates/"
+      },
+      {
+        "text": "",
+        "href": "/command_line/"
+      },
+      {
+        "text": "",
+        "href": "/troubleshooting/"
+      },
+      {
+        "text": "",
+        "href": "/basic_usage/"
+      },
+      {
+        "text": "",
+        "href": "/insights_explorer/"
+      },
+      {
+        "text": "",
+        "href": "/export_and_import/"
+      },
+      {
+        "text": "",
+        "href": "/mcp/"
+      },
+      {
+        "text": "",
+        "href": "/agent/skill"
+      },
+      {
+        "text": "",
+        "href": "/agent/openclaw"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/token_api"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/account_api"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/transaction_category_api"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/transaction_tag_api"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/transaction_api"
+      },
+      {
+        "text": "",
+        "href": "/httpapi/exchange_rate_api"
+      },
+      {
+        "text": "",
+        "href": "/developing/"
+      },
+      {
+        "text": "",
+        "href": "/translating/"
+      },
+      {
+        "text": "",
+        "href": "/features/"
+      },
+      {
+        "text": "",
+        "href": "/faq/"
+      },
+      {
+        "text": "",
+        "href": "#feature-list"
+      },
+      {
+        "text": "",
+        "href": "/comparison/"
+      },
+      {
+        "text": "",
+        "href": "#user-interface"
+      },
+      {
+        "text": "",
+        "href": "#transaction-data"
+      },
+      {
+        "text": "",
+        "href": "#transaction-capabilities"
+      },
+      {
+        "text": "",
+        "href": "#transaction-category-data"
+      },
+      {
+        "text": "",
+        "href": "#transaction-tag-data"
+      },
+      {
+        "text": "",
+        "href": "#account-data"
+      },
+      {
+        "text": "",
+        "href": "#transaction-query-features"
+      },
+      {
+        "text": "",
+        "href": "#statistics-analysis"
+      },
+      {
+        "text": "",
+        "href": "#insights-explorer"
+      },
+      {
+        "text": "",
+        "href": "/insights_explorer/"
+      },
+      {
+        "text": "",
+        "href": "#supported-charts-in-insights-explorer"
+      },
+      {
+        "text": "",
+        "href": "#supported-axis-category-series-in-insights-explorer"
+      },
+      {
+        "text": "",
+        "href": "#supported-value-metric-in-insights-explorer"
+      },
+      {
+        "text": "",
+        "href": "#import-features"
+      },
+      {
+        "text": "",
+        "href": "/export_and_import/#import-transactions-from-desktop-user-interface"
+      },
+      {
+        "text": "",
+        "href": "#export-features"
+      },
+      {
+        "text": "",
+        "href": "#data-management"
+      },
+      {
+        "text": "",
+        "href": "#security"
+      },
+      {
+        "text": "",
+        "href": "#artificial-intelligence"
+      },
+      {
+        "text": "",
+        "href": "/mcp/"
+      },
+      {
+        "text": "",
+        "href": "#large-language-model-provider"
+      },
+      {
+        "text": "",
+        "href": "#object-storage-provider"
+      },
+      {
+        "text": "",
+        "href": "#map-provider"
+      },
+      {
+        "text": "",
+        "href": "#exchange-rates-data-source"
+      },
+      {
+        "text": "",
+        "href": "/exchange_rates/"
+      },
+      {
+        "text": "",
+        "href": "#personalization"
+      },
+      {
+        "text": "",
+        "href": "#supported-languages"
+      },
+      {
+        "text": "",
+        "href": "#internationalization-localization"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezBookkeeping-Website/edit/main/docs/features/index.md"
+      },
+      {
+        "text": "",
+        "href": "/translating/"
+      },
+      {
+        "text": "",
+        "href": "/faq/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezBookkeeping/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "url": "https://ezbookkeeping.mayswind.net/zh_Hans/",
+    "final_url": "https://ezbookkeeping.mayswind.net/zh_Hans/",
+    "text": "ezBookkeeping - 开源、强大、易用的自托管 (self-hosted) 个人记账应用\nSkip to content\nezBookkeeping\n搜索文档\nMain Navigation\n安装\n配置\n使用\nAPI\nMCP\n演示\n下载\n更新日志\n打包文件\nDocker 镜像\n常见问题\n中文 (简体)\nEnglish\n中文 (简体)\nEnglish\n主题\nezBookkeeping\n开源、强大、易用的自托管 (self-hosted) 个人记账应用\n快速开始\n在 GitHub 上查看\n在线演示\n🛠️\n开源 & 自托管\n专为隐私与数据自主而设计\n⚡\n轻量 & 快速\n资源占用极少，适合家庭服务器、NAS 以及树莓派 (Raspberry Pi)\n📦\n安装简单\n支持 Docker\n支持 SQLite、MySQL、PostgreSQL 多种数据库\n跨平台运行 (Windows, macOS, Linux, FreeBSD)\n支持 x86, amd64, ARM 架构\n🎨\n友好的用户界面\n针对手机与桌面优化的 UI\n支持 PWA，带来接近原生 App 的使用体验\n自定义首页布局\n深色模式\n🤖\nAI 驱动的功能\n文字、收据图片识别\nAI 自定义图表生成\nMCP (Model Context Protocol) 用于 AI 集成\nAgent Skill 和 API 命令行脚本工具用于 AI 集成\n📘\n强大的记账功能\n两级账户与两级分类\n支持交易图片附件\n记录交易地理位置并在地图上展示\n支持定时交易\n高级筛选、搜索、数据可视化与分析功能\n🌍\n本地化与国际化\n多语言与多币种支持\n多汇率数据源及汇率自动更新\n多时区支持\n自定义日期、数字与货币格式\n🔐\n安全可靠\n两步认证 (2FA)\nOIDC 外部认证\n登录频次限制\n应用锁 (PIN 码 / WebAuthn)\n📑\n数据导入 & 导出\n导入 CSV、Excel、OFX、QFX、QIF、IIF、Camt.052、Camt.053、MT940、GnuCash、Firefly III、Beancount、随手记，以及支付宝、微信支付及京东金融的对账单 等多种格式\nCSV、Excel 导入支持自定义列映射、规则以及脚本代码\n文档\n安装指南\n基础使用\n导出 & 导入\n与 OpenClaw 集成\n资源\n功能列表\n更新日志\nDocker 仓库\n帮助\n常见问题\n功能对比\nGitHub 讨论区\nReleased under the\nMIT License\n.\nCopyright © 2020-2026 MaysWind.",
+    "links": [
+      {
+        "text": "",
+        "href": "#VPContent"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/installation/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/configuration/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/basic_usage/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/httpapi/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/mcp/"
+      },
+      {
+        "text": "",
+        "href": "https://ezbookkeeping-demo.mayswind.net/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping/releases"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping/releases"
+      },
+      {
+        "text": "",
+        "href": "https://hub.docker.com/r/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/faq/"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/installation"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "https://ezbookkeeping-demo.mayswind.net"
+      },
+      {
+        "text": "",
+        "href": "/images/zh_Hans/desktop_screenshot_light.png"
+      },
+      {
+        "text": "",
+        "href": "/images/zh_Hans/mobile_screenshot_light.png"
+      },
+      {
+        "text": "",
+        "href": "/images/zh_Hans/desktop_screenshot_dark.png"
+      },
+      {
+        "text": "",
+        "href": "/images/zh_Hans/mobile_screenshot_dark.png"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/installation/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/basic_usage/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/export_and_import/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/agent/openclaw"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/features/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping/releases"
+      },
+      {
+        "text": "",
+        "href": "https://hub.docker.com/r/mayswind/ezbookkeeping"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/faq/"
+      },
+      {
+        "text": "",
+        "href": "/zh_Hans/comparison/"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezbookkeeping/discussions"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/mayswind/ezBookkeeping/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mayswind/ezbookkeeping/main/LICENSE",
+    "final_url": "https://raw.githubusercontent.com/mayswind/ezbookkeeping/main/LICENSE",
+    "text": "MIT License\n\nCopyright (c) 2020-2026 MaysWind (i@mayswind.net)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "links": []
+  },
+  {
+    "url": "https://actualbudget.org/docs/api/",
+    "final_url": "https://actualbudget.org/docs/api/",
+    "text": "Using the API | Actual Budget\nSkip to main content\nActual Budget\nFeatures\nTour\nDocs\nBlog\nCommunity\nDownload\nDonate\nDiscord\nGitHub\nIntroduction\nGetting Started\nRoadmap for New Users\nInstalling Actual\nStarting Fresh\nEnvelope Budgeting\nTracking Budget\nSwitching from Another App\nTips & Tricks\nUsing Actual\nSync & Data Safety\nSelf-Hosting Your Server\nFor Developers\nAPI\nAPI Reference\nCLI\nActualQL\nHelp & Support\nFor Developers\nAPI\nOn this page\nUsing the API\nwarning\nMany people mistake the term \"API\" for a HTTP and/or REST-full API. Actual\ndoes not\nexpose HTTP endpoints that can be called. We do, however, offer a NPM package - API - that allows interacting with the product programmatically.\nThe API gives you full programmatic access to your data. It allows to run the UI in\nheadless\nmode thus interacting with it as-if it was a user clicking around in it. If you are a developer, you can use this to import transactions from a custom source, export data to another app like Excel, or write anything you want on top of Actual.\nOne thing to keep in mind: Actual is not like most other apps. While your data is stored on a server, the server does not have the functionality for analyzing details of or modifying your budget. As a result, the API client contains all the code necessary to query your data and will work on a local copy. Right now, the primary use case is custom importers and exporters.\nGetting Started\n​\nWe provide an official Node.js client in the\n@actual-app/api\npackage. Other languages are not supported at this point.\nThe client is\nopen-source on GitHub\nalong with the rest of Actual if you want to see the code.\nInstall it with either\nnpm\nor\nyarn\n:\nnpm install --save @actual-app/api\nyarn add @actual-app/api\nTypeScript\n​\n@actual-app/api\nships TypeScript declarations. To consume them, your\ntsconfig.json\nmust use a modern\nmoduleResolution\n:\n{\n\"compilerOptions\"\n:\n{\n\"moduleResolution\"\n:\n\"bundler\"\n// or \"nodenext\" / \"node16\"\n}\n}\nLegacy\n\"node\"\n/\n\"node10\"\n/\n\"classic\"\nresolution is not supported in strict TypeScript mode. The published declarations rely on package.json\nexports\nconditions, which older resolvers don't honor.\nConnecting to a Remote Server\n​\nNext, you'll need connect to your running server version of Actual to access your budget files.\nlet\napi\n=\nrequire\n(\n'@actual-app/api'\n)\n;\n(\nasync\n(\n)\n=>\n{\nawait\napi\n.\ninit\n(\n{\n// Budget data will be cached locally here, in subdirectories for each file.\ndataDir\n:\n'/some/path'\n,\n// This is the URL of your running server\nserverURL\n:\n'http://localhost:5006'\n,\n// This is the password you use to log into the server\npassword\n:\n'hunter2'\n,\n}\n)\n;\n// This is the ID from Settings → Show advanced settings → Sync ID\nawait\napi\n.\ndownloadBudget\n(\n'1cfdbb80-6274-49bf-b0c2-737235a4c81f'\n)\n;\n// or, if you have end-to-end encryption enabled:\nawait\napi\n.\ndownloadBudget\n(\n'1cfdbb80-6274-49bf-b0c2-737235a4c81f'\n,\n{\npassword\n:\n'password1'\n,\n}\n)\n;\nlet\nbudget\n=\nawait\napi\n.\ngetBudgetMonth\n(\n'2019-10'\n)\n;\nconsole\n.\nlog\n(\nbudget\n)\n;\nawait\napi\n.\nshutdown\n(\n)\n;\n}\n)\n(\n)\n;\nHeads up! You probably don't want to hard-code the passwords like that, especially if you'll be using Git to track your code. You can use environment variables to store the passwords instead, or read them in from a file, or request them interactively when running the script instead.\nAPI Keys\n​\nFor even more security, you can generate budget-scoped API keys rather than providing your password.\nIn your budget, go to\nSettings → General → Security → API keys\nand select\nAdd key\n.\nEnter a name for your API key and configure any additional permissions, then select\nCreate key\n.\nCopy the generated key (it will not be displayed again).\nThe key will appear in the\nAPI keys\nsection in case you need to revoke it later.\nPass the key as\nsessionToken\nwhen connecting:\nawait\napi\n.\ninit\n(\n{\ndataDir\n:\n'/some/path'\n,\nserverURL\n:\n'https://actual.example.com'\n,\nsessionToken\n:\nprocess\n.\nenv\n.\nACTUAL_API_KEY\n,\n}\n)\n;\nSelf-Signed Https Certificates\n​\nIf the serverURL is using\nself-signed or custom CA certificates\n, additional Node.js configuration will be needed for the connections to succeed.\nThe API communicates with the server using Node's built-in\nfetch\n. There are a few ways to get Node.js to trust the self-signed certificate.\nOption 1: Point environment variable\nNODE_EXTRA_CA_CERTS\nto the path of a file containing the public certificate.\nOption 2: Set environment variable\nNODE_TLS_REJECT_UNAUTHORIZED\nto\n0\n. Not recommended if your program reaches out to any other endpoints other than the Actual server.\nOptions 3: Use OpenSSL CA certificates configuration for Node and add your certificate to the OpenSSL SSL_CERT_DIR. What this requires depends on your build of Node.js, and the configuration details are beyond the scope of this documentation. See the\nNode.js OpenSSL Strategy\npage for a starting point.\nUsing the API in a Browser\n​\nwarning\nThis is an\nexperimental feature\n. That means we're still working on finishing it. There may be bugs, missing functionality or incomplete documentation, and we may decide to remove the feature in a future release. If you have any feedback, please\nopen an issue\n.\nThe package also ships a browser build. When you bundle your web app with a modern bundler (for example Vite), the package's\nbrowser\nentry is picked up automatically and you use the same methods as in Node.js:\nimport\n*\nas\napi\nfrom\n'@actual-app/api'\n;\nawait\napi\n.\ninit\n(\n{\nserverURL\n:\n'https://your-server.example.com'\n,\npassword\n:\n'hunter2'\n,\n}\n)\n;\nawait\napi\n.\ndownloadBudget\n(\n'1cfdbb80-6274-49bf-b0c2-737235a4c81f'\n)\n;\nconsole\n.\nlog\n(\nawait\napi\n.\ngetAccounts\n(\n)\n)\n;\nawait\napi\n.\nshutdown\n(\n)\n;\nBehind the scenes,\ninit\nstarts a Web Worker running the same budget engine the Actual web app uses, backed by SQLite compiled to WebAssembly. Your budget data is stored in the browser's origin private file system, or in IndexedDB in browsers without it, and stays on the device. Budgets stored by earlier versions of the package are moved over the first time they are opened.\nIn the browser,\ndataDir\nis a path inside the worker's virtual file system rather than a folder on disk. It is optional: it defaults to\n/documents\n, and if you pass a custom path it is created automatically and persisted just the same.\nThe browser build is fully self-contained: the Web Worker and its WebAssembly and data files are inlined into the package. There are no extra files to copy or serve, and no bundler configuration is required (no\noptimizeDeps\ntweaks, no worker or asset plugins). Importing the package and calling\ninit()\nis all that's needed.\nNo special headers\nThe browser build does not use\nSharedArrayBuffer\n, so the page running it does not need to be cross-origin isolated. Serve it over HTTPS (or from\nlocalhost\n) like any other page that stores data.\nA budget can be open in one tab at a time. Opening the same budget from a second tab fails until the first one closes it.\nHandling Errors\n​\nWhen an API method fails, the rejected error usually carries a human-readable\nmessage\nin English. For the most common connection and download failures, the error also carries a stable, machine-readable\ncode\n. Use\ncode\nwhen your app needs to react to a specific kind of failure (for example, to show its own translated message) — matching on the text of\nmessage\nis fragile because the wording can change between releases.\ntry\n{\nawait\napi\n.\ninit\n(\n{\ndataDir\n:\n'/some/path'\n,\nserverURL\n:\n'http://localhost:5006'\n,\npassword\n:\n'hunter2'\n,\n}\n)\n;\nawait\napi\n.\ndownloadBudget\n(\n'1cfdbb80-6274-49bf-b0c2-737235a4c81f'\n)\n;\n}\ncatch\n(\nerror\n)\n{\nswitch\n(\nerror\n.\ncode\n)\n{\ncase\n'network-failure'\n:\ncase\n'network'\n:\n// The server could not be reached. Check the serverURL.\nbreak\n;\ncase\n'invalid-password'\n:\n// The server password is wrong.\nbreak\n;\ncase\n'budget-not-found'\n:\n// No budget file matches the given sync ID.\nbreak\n;\ndefault\n:\n// Fall back to the message text.\nconsole\n.\nerror\n(\nerror\n.\nmessage\n)\n;\n}\n}\nThese are the codes for the common failures:\nCode\nMeaning\nnetwork-failure\nThe server could not be reached — the\nserverURL\nis wrong, or the server is offline or unreachable.\nnetwork\nSame as\nnetwork-failure\n, reported by the download and encryption-key checks.\ninvalid-password\nThe server password given to\ninit\nis wrong.\ntoken-expired\nThe session token given to\ninit\nis invalid or has expired.\nunauthorized\nThe client is not logged in to the server.\nbudget-not-found\nNo budget file matches the given sync ID.\nmissing-key\nThe budget file is end-to-end encrypted, and no encryption password was given.\ndecrypt-failure\nThe budget file could not be decrypted — the encryption password is wrong.\nold-key-style\nThe budget file uses an old, unsupported encryption key style.\nout-of-sync-migrations\nThe budget file is damaged or from a version too old to open. Files from a newer Actual open fine.\nnote\ncode\nis present for the common connection and download failures listed above. Other errors may only carry a\nmessage\n, so always keep a fallback.\nWriting Data Importers\n​\nIf you are using another app, like YNAB or Mint, you might want to migrate your data into Actual. Right now, Actual officially supports\nimporting YNAB4 data\nand\nimporting nYNAB data\n(and it works very well). But if you want to import all of your data into Actual, you can write a custom importer.\nNote that this is not about importing transactions. If all you want to do is add transactions from a custom source (like your bank's API), use\nimportTransactions\n. In this context, a custom importer is something that takes\nall\nof your data (budgets, transactions, payees, etc) and dumps them all into a new file in Actual.\nThe API has a special mode for bulk importing data. In this mode, a new file is always created (you can't bulk import into an existing file), and it will run much faster than if you did it normally.\nTo write a custom importer, use\nrunImport\n. It takes the\nname\nof the file you want to create and runs a function. Here is an example importer:\nlet\napi\n=\nrequire\n(\n'@actual-app/api'\n)\n;\nlet\ndata\n=\nrequire\n(\n'my-data.json'\n)\n;\nasync\nfunction\nrun\n(\n)\n{\nfor\n(\nlet\naccount\nof\ndata\n.\naccounts\n)\n{\nlet\nacctId\n=\nawait\napi\n.\ncreateAccount\n(\nconvertAccount\n(\naccount\n)\n)\n;\nawait\napi\n.\naddTransactions\n(\nacctId\n,\ndata\n.\ntransactions\n.\nfilter\n(\nt\n=>\nt\n.\nacctId\n===\nacctId\n)\n.\nmap\n(\nconvertTransaction\n)\n,\n)\n;\n}\n}\napi\n.\nrunImport\n(\n'My-Budget'\n,\nrun\n)\n;\nThis is very simple, but it takes some data in\nmy-data.json\nand creates all the accounts and transactions from it. Functions used to convert items (like\nconvertAccount\n) are not included here. Use the\nreference docs\nto learn the shape of objects that Actual expects.\nNote:\nit's important that\naddTransactions\nis used here. You want to use it instead of\nimportTransactions\nwhen dumping raw data into Actual. The former will not run the reconciliation process (which deduplicates transactions), and won't create the other side of transfer transactions, and more. If you use\nimportTransactions\nit may adjust your data in ways that don't match the data you're importing.\nCheck out the\nYNAB4\nand\nYNAB5\nimporters to see how a real importer works.\nMethods\n​\nThese are the public methods that you can use. The API also exports low-level functions like\ninit\n,\nsend\n,\ndisconnect\n, and\nloadBudget\nif you want to manually manage the connection. You can\nread the source\nto learn about those methods (search for\nexport const lib\n).\ninit\n​\ninit\n(\n{\nstring\ndataDir\n,\nstring\nserverURL\n,\nstring\npassword\n,\nboolean\nverbose\n}\n)\n→\nPromise<void>\nCall this before attempting to use any of the API methods. This will connect to the server using the provided password and load the budget data.\ndataDir\ndefaults to the current working directory in Node.js, and to\n/documents\nin the\nbrowser build\n.\nIf no\nserverURL\nis provided, no network connections will be made, and you'll only be able to access budget files already downloaded locally.\nYou can find your budget id in the \"Advanced\" section of the settings page.\nIn the\nbrowser build\n,\ninit\nfails while the API is already running. Call\nshutdown\nfirst.\nshutdown\n​\nshutdown\n(\n)\n→\nPromise<void>\nClose the current budget file, and stop any other ongoing processes. It's recommended to call this before exiting your script.\nIn the\nbrowser build\n,\nshutdown\nfails when the last changes could not be saved to the browser's storage, for example because the storage is full. Nothing is shut down when that happens, so the changes are not lost. Make room in the storage and call\nshutdown\nagain.\nutils.amountToInteger\n​\nutils.amountToInteger\n(\nnumber\namount\n)\n→\nnumber\nConvert a currency amount (such as\n123.45\n) represented as a floating point number to the integer format Actual uses internally (i.e.\n12345\n).\nutils.integerToAmount\n​\nutils.integerToAmount\n(\nnumber\namount\n)\n→\nnumber\nConvert an integer amount as used internally by Actual (such as\n12345\n) to the traditional floating point (i.e.\n123.45\n).\nEdit this page\nPrevious\nAuthenticating with HTTP Headers\nNext\nAPI Reference\nGetting Started\nTypeScript\nConnecting to a Remote Server\nAPI Keys\nSelf-Signed Https Certificates\nUsing the API in a Browser\nHandling Errors\nWriting Data Importers\nMethods\nDiscord\n·\nGitHub\n·\nDonate\n·\nWebsite Source\n·\nPrivacy Policy\n·\nRSS Feed\nCopyright © 2026 Actual Budget. Built with Docusaurus.",
+    "links": [
+      {
+        "text": "",
+        "href": "#__docusaurus_skipToContent_fallback"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "/#features"
+      },
+      {
+        "text": "",
+        "href": "/docs/tour/"
+      },
+      {
+        "text": "",
+        "href": "/docs/"
+      },
+      {
+        "text": "",
+        "href": "/blog"
+      },
+      {
+        "text": "",
+        "href": "/docs/community/"
+      },
+      {
+        "text": "",
+        "href": "/download"
+      },
+      {
+        "text": "",
+        "href": "https://opencollective.com/actual"
+      },
+      {
+        "text": "",
+        "href": "https://discord.gg/8JfAXSgfRf"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual"
+      },
+      {
+        "text": "",
+        "href": "/docs/"
+      },
+      {
+        "text": "",
+        "href": "/docs/getting-started/roadmap-for-new-users"
+      },
+      {
+        "text": "",
+        "href": "/docs/getting-started/roadmap-for-new-users"
+      },
+      {
+        "text": "",
+        "href": "/docs/install/"
+      },
+      {
+        "text": "",
+        "href": "/docs/getting-started/starting-fresh"
+      },
+      {
+        "text": "",
+        "href": "/docs/getting-started/envelope-budgeting"
+      },
+      {
+        "text": "",
+        "href": "/docs/getting-started/tracking-budget"
+      },
+      {
+        "text": "",
+        "href": "/docs/migration/"
+      },
+      {
+        "text": "",
+        "href": "/docs/getting-started/tips-tricks"
+      },
+      {
+        "text": "",
+        "href": "/docs/budgeting/"
+      },
+      {
+        "text": "",
+        "href": "/docs/getting-started/sync"
+      },
+      {
+        "text": "",
+        "href": "/docs/config/"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/reference"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/cli"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/actual-ql/"
+      },
+      {
+        "text": "",
+        "href": "/docs/faq"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Direct link to Getting Started",
+        "href": "#getting-started"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual/tree/master/packages/api"
+      },
+      {
+        "text": "Direct link to TypeScript",
+        "href": "#typescript"
+      },
+      {
+        "text": "Direct link to Connecting to a Remote Server",
+        "href": "#connecting-to-a-remote-server"
+      },
+      {
+        "text": "Direct link to API Keys",
+        "href": "#api-keys"
+      },
+      {
+        "text": "Direct link to Self-Signed Https Certificates",
+        "href": "#self-signed-https-certificates"
+      },
+      {
+        "text": "",
+        "href": "/docs/config/https"
+      },
+      {
+        "text": "",
+        "href": "https://nodejs.org/api/cli.html#node_extra_ca_certsfile"
+      },
+      {
+        "text": "",
+        "href": "https://nodejs.org/api/cli.html#node_tls_reject_unauthorizedvalue"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/nodejs/TSC/blob/main/OpenSSL-Strategy.md"
+      },
+      {
+        "text": "Direct link to Using the API in a Browser",
+        "href": "#using-the-api-in-a-browser"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual/issues"
+      },
+      {
+        "text": "Direct link to Handling Errors",
+        "href": "#handling-errors"
+      },
+      {
+        "text": "Direct link to Writing Data Importers",
+        "href": "#writing-data-importers"
+      },
+      {
+        "text": "",
+        "href": "/docs/migration/ynab4"
+      },
+      {
+        "text": "",
+        "href": "/docs/migration/nynab"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/reference#importtransactions"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/reference"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/reference#addtransactions"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/reference#importtransactions"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual/blob/master/packages/loot-core/src/server/importers/ynab4.ts"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual/blob/master/packages/loot-core/src/server/importers/ynab5.ts"
+      },
+      {
+        "text": "Direct link to Methods",
+        "href": "#methods"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual/blob/master/packages/loot-core/src/server/main.ts"
+      },
+      {
+        "text": "Direct link to init",
+        "href": "#init"
+      },
+      {
+        "text": "",
+        "href": "#using-the-api-in-a-browser"
+      },
+      {
+        "text": "",
+        "href": "#using-the-api-in-a-browser"
+      },
+      {
+        "text": "Direct link to shutdown",
+        "href": "#shutdown"
+      },
+      {
+        "text": "",
+        "href": "#using-the-api-in-a-browser"
+      },
+      {
+        "text": "Direct link to utilsamounttointeger",
+        "href": "#utilsamounttointeger"
+      },
+      {
+        "text": "Direct link to utilsintegertoamount",
+        "href": "#utilsintegertoamount"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual/tree/master/packages/docs/docs/api/index.md"
+      },
+      {
+        "text": "",
+        "href": "/docs/advanced/http-header-auth"
+      },
+      {
+        "text": "",
+        "href": "/docs/api/reference"
+      },
+      {
+        "text": "",
+        "href": "#getting-started"
+      },
+      {
+        "text": "",
+        "href": "#typescript"
+      },
+      {
+        "text": "",
+        "href": "#connecting-to-a-remote-server"
+      },
+      {
+        "text": "",
+        "href": "#api-keys"
+      },
+      {
+        "text": "",
+        "href": "#self-signed-https-certificates"
+      },
+      {
+        "text": "",
+        "href": "#using-the-api-in-a-browser"
+      },
+      {
+        "text": "",
+        "href": "#handling-errors"
+      },
+      {
+        "text": "",
+        "href": "#writing-data-importers"
+      },
+      {
+        "text": "",
+        "href": "#methods"
+      },
+      {
+        "text": "",
+        "href": "https://discord.gg/8JfAXSgfRf"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual"
+      },
+      {
+        "text": "",
+        "href": "https://opencollective.com/actual"
+      },
+      {
+        "text": "",
+        "href": "https://github.com/actualbudget/actual/tree/master/packages/docs"
+      },
+      {
+        "text": "",
+        "href": "/docs/privacy-policy"
+      },
+      {
+        "text": "",
+        "href": "https://actualbudget.org/blog/rss.xml"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.firefly-iii.org/",
+    "error": "403 Client Error: Forbidden for url: https://docs.firefly-iii.org/"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/clients.md",
+    "final_url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/clients.md",
+    "text": "# Sure Clients\n\nSure is centered on a Rails server. Every client connects to that server and\nuses the same accounts, users, authentication rules, and financial data. A\nclient can be a browser, a native app, a mobile app, an automation script, or an\nLLM agent using Sure's MCP endpoint.\n\nUse this guide to choose the right entry point for a person, device, or\nintegration.\n\n## Client overview\n\n| Client | Best for | Status | Entry point |\n| --- | --- | --- | --- |\n| Web app | Full everyday use, administration, and self-hosted access from any modern browser. | Primary client | Run the Rails app and visit the server URL. For local development, use `bin/dev` and open `http://localhost:3000`. |\n| macOS desktop app | People who want Sure in a native Mac window with system app chrome and deep-link handling. | Native shell around the web app | See [Sure Desktop](../desktop/README.md). |\n| Mobile app | Basic mobile access on iOS and Android, currently focused on login and account balances. | Flutter companion app | See [Sure Mobile](../mobile/README.md). |\n| LLM agents and assistants | Claude Desktop, GPT agents, local agents, or custom tools that need structured access to Sure data. | MCP endpoint for external AI clients | See [MCP Server for External AI Assistants](hosting/mcp.md). |\n| Custom API clients | Scripts, services, importer experiments, dashboards, or other integrations. | HTTP API | See the OpenAPI spec at [docs/api/openapi.yaml](api/openapi.yaml) and endpoint guides such as [docs/api/transactions.md](api/transactions.md). |\n\n## Web app\n\nThe web app is the complete Sure experience. It is the right default when a\nperson wants to use Sure directly, manage settings, connect providers, review\ntransactions, or work with features that may not yet be available in native\nclients.\n\nFor self-hosting, start with the [Docker hosting guide](hosting/docker.md). For\nlocal development, run the Rails app and visit the local server URL:\n\n```sh\nbin/dev\n```\n\n```text\nhttp://localhost:3000\n```\n\nThe web app also serves as the surface rendered by the macOS desktop app.\n\n## macOS desktop app\n\nThe macOS desktop app is a Tauri 2 shell that renders the full Sure web app in a\nnative Mac window. On first launch, it asks for the Sure server URL, checks the\nserver health endpoint, and then loads the normal sign-in flow.\n\nUse it when someone wants a desktop app experience without a separate desktop\ndata model. It uses the same server, authentication, MFA, and permissions as the\nbrowser.\n\nSee [desktop/README.md](../desktop/README.md) for development, release, unsigned\ninstall, deep link, and notarization notes.\n\n## Mobile app\n\nThe mobile app is a Flutter companion app for iOS and Android. It connects to a\nSure server through the API and currently focuses on core mobile flows such as\nauthentication and viewing account balances.\n\nUse it when someone needs phone access and the feature set they need is\navailable in the mobile client. For the full application surface, use the web\napp.\n\nSee [mobile/README.md](../mobile/README.md) for setup and\n[mobile/docs/TECHNICAL_GUIDE.md](../mobile/docs/TECHNICAL_GUIDE.md) for deeper\nimplementation notes.\n\n## LLM agents and MCP clients\n\nLLM agents are clients too. Sure exposes a Model Context Protocol endpoint for\nexternal assistants and agent runtimes that need structured access to financial\ndata.\n\nUse MCP when a person wants an assistant such as Claude Desktop, a GPT agent, or\na custom local agent to query Sure directly instead of copying data into a chat\nwindow. MCP access is configured server-side with a bearer token and a specific\nSure user email.\n\nBecause this gives the assistant read access to that user's family data, treat\nthe MCP token like a production secret and only connect assistants and providers\nthe user trusts.\n\nSee [docs/hosting/mcp.md](hosting/mcp.md) for setup and protocol details.\n\n## Custom API clients\n\nCustom clients can call Sure's HTTP API directly. This is the right path for\nscripts, services, import experiments, dashboards, and integrations that do not\nneed an MCP-compatible agent interface.\n\nAPI requests can authenticate with a user-generated `X-Api-Key` header, or with\nOAuth2 bearer tokens from Sure's Doorkeeper authorization server for registered\napp clients.\n\nStart with the OpenAPI spec at [docs/api/openapi.yaml](api/openapi.yaml) and\nendpoint guides such as [docs/api/transactions.md](api/transactions.md).\n\nNative clients can acknowledge a proactive insight with\n[`PATCH /api/v1/insights/:id/acknowledge`](api/insights.md). This requires\n`read_write` credentials and preview-feature access; a successful response is\n`204 No Content`.\n\n## Choosing a client\n\n- Start with the web app when a person needs the complete Sure experience.\n- Use the macOS desktop app when they want the web app wrapped in a native Mac\n  application.\n- Use the mobile app for iOS or Android access to supported mobile flows.\n- Use MCP for LLM agents and assistant runtimes.\n- Use the HTTP API for custom software integrations.\n\nAll clients should connect to a Sure server the user controls or trusts. Native,\nmobile, API, and MCP clients do not replace the server; they are different ways\nto access it.\n\n## Native reporting and device continuity\n\nRead monthly server-calculated totals and the daily spending comparison using\n[`GET /api/v1/cash_flow`](api/openapi.yaml). Native clients should\nuse these values instead of rebuilding Sure's reporting rules from transactions.\n\nStructural node `name` values are fallback labels; clients should localize\n`cash_flow`, `surplus`, `deficit`, and `invested` by `kind` at the presentation boundary.\n\n`include` and `view` are mutually exclusive; combining them returns `422 invalid_view`.\n\nRequest `include=sankey` to append category nodes and links to the monthly\nsummary. For arbitrary date filters, request\n`view=sankey&start_date=YYYY-MM-DD&end_date=YYYY-MM-DD` to receive only the graph\nand its currency, time zone, as-of date, and inclusive period. This avoids building\na daily series for long date ranges. The default monthly response is unchanged.\n\nGraph values are decimal strings in family currency, with stable node IDs and\nzero-based link indices. Refunds are netted within each category; parent direct\namounts exclude children before each direction is grouped. Graph income and\nspending can therefore differ from the gross monthly figures, while net savings\nagrees. Surplus and deficit nodes balance the central flow. Clients own layout,\nformatting, and structural colors; all financial aggregation stays on Sure.\n\nThe public endpoint uses the standard OAuth/API-key authentication and does not\naccept browser sessions. Responses are private and not HTTP-cacheable; native\nclients retain their own authenticated, identity-scoped offline cache.\n\nThe Turbo dashboard fetches `/dashboard/cash_flow` through a normal web controller,\nwith session authentication, onboarding checks, and the current user's preview\ngate. It honors the impersonated browser identity and finance-account scope. Both\nendpoints use `IncomeStatement::CashFlowGraph` and `IncomeStatement::Sankey`, sharing\nthe graph representation and aggregation without sharing authentication paths.\n\nThe web dashboard keeps its original Sankey unchanged and renders the new\nserver-calculated chart directly below it only for users with preview features\nenabled. See\n[Preview surveys and event capture](hosting/preview-feedback.md) for deployment\nconfiguration, survey behavior, and event definitions. Sankey is the first\nimplementation of this feedback pattern.\n\nPush registration accepts an optional `device_key`: 32 securely random bytes\nencoded as 64 lowercase hex characters, generated independently per server and\nstored only in secure device storage. Preserve it across user logout. The server\nstores only its SHA-256 digest. If the APNs token already belongs to another user,\na matching key allows atomic replacement with a **new subscription ID**, making\nold queued deliveries and deletes harmless. A missing or wrong proof returns 422.\nAn existing registration without a digest must first be enrolled by its original\nowner or removed by that owner; knowing the APNs token alone never authorizes transfer.\n\n## FinanceKit device publisher\n\nThe native Apple client can enroll as a FinanceKit device publisher, map explicitly selected Wallet accounts, and upload an ordered local outbox during foreground or iOS-granted background execution. Setup and repair use normal Sure authentication; uploads use a revocable one-purpose credential that cannot read Sure data. Stable server-issued account lineages preserve identity across publisher replacement. See the [OpenAPI reference](api/openapi.yaml) and [operator guide](providers/financekit.md).",
+    "links": []
+  },
+  {
+    "url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/hosting/docker.md",
+    "final_url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/hosting/docker.md",
+    "text": "# Self Hosting Sure with Docker\n\nThis guide will help you setup, update, and maintain your self-hosted Sure application with Docker Compose. Docker Compose is the most popular and recommended way to self-host the Sure app.\n\n## Setup Guide\n\nFollow the guide below to get your app running.\n\n### Step 1: Install Docker\n\nComplete the following steps:\n\n1. Install Docker Engine by following [the official guide](https://docs.docker.com/engine/install/)\n2. Start the Docker service on your machine\n3. Verify that Docker is installed correctly and is running by opening up a terminal and running the following command:\n\n```bash\n# If Docker is setup correctly, this command will succeed\ndocker run hello-world\n```\n\n### Step 2: Configure your Docker Compose file and environment\n\n#### Create a directory for your app to run\n\nOpen your terminal and create a directory where your app will run. Below is an example command with a recommended directory:\n\n```bash\n# Create a directory on your computer for Docker files (name it whatever you like)\nmkdir -p ~/docker-apps/sure\n\n# Once created, navigate your current working directory to the new folder\ncd ~/docker-apps/sure\n```\n\n#### Copy our sample Docker Compose file\n\nMake sure you are in the directory you just created and run the following command:\n\n```bash\n# Download the sample compose.yml file from the GitHub repository\ncurl --fail --location --silent --show-error --output compose.yml https://raw.githubusercontent.com/we-promise/sure/main/compose.example.yml\n```\n\nThis command will do the following:\n\n1. Fetch the sample docker compose file from our public Github repository\n2. Creates a file in your current directory called `compose.yml` with the contents of the example file\n\nAt this point, you should have `compose.yml` in your directory. It includes an optional `backup` service; see [Backups, upgrades and rollbacks](#backups-upgrades-and-rollbacks).\n\n### Step 3 (required): Configure your environment\n\n`compose.yml` requires a `SECRET_KEY_BASE` you provide yourself — there is no built-in default. This isn't just a Rails formality: `SECRET_KEY_BASE` also seeds the automatic generation of your Active Record encryption keys (used to encrypt provider API tokens/keys and other sensitive data at rest) when you don't set `ACTIVE_RECORD_ENCRYPTION_*` explicitly. A shared or guessable value would mean session cookies can be forged **and** your encryption keys can be computed by anyone. Follow the steps below before starting the app.\n\n> **Upgrading an existing install?** Keep the `SECRET_KEY_BASE` it already runs with; generating a new one makes already-encrypted data unreadable. See [Upgrading an install that is already running](#upgrading-an-install-that-is-already-running-keep-your-secret_key_base).\n\n#### Create your environment file\n\nIn order to configure the app, you will need to create a file called `.env`, which is where Docker will read environment variables from.\n\nTo do this, you should get our .env.example as a starting point:\n\n```bash\ncurl --fail --location --silent --show-error --output .env https://raw.githubusercontent.com/we-promise/sure/main/.env.example\n```\n\nOptional linked-account balance anchoring is documented separately; see [Linked-account balance anchoring](balance-anchors.md) before enabling `BALANCE_REUSE_EXPLAINED_ANCHOR`.\n\n#### Generate the app secret key\n\nThe app requires an environment variable called `SECRET_KEY_BASE` to run.\n\nWe will first need to generate this in the terminal. If you have `openssl` installed on your computer, you can generate it with the following command:\n\n```bash\nopenssl rand -hex 64\n```\n\n_Alternatively_, you can generate a key without openssl or any external dependencies by pasting the following bash command in your terminal and running it:\n\n```bash\nhead -c 64 /dev/urandom | od -An -tx1 | tr -d ' \\n' && echo\n```\n\nOnce you have generated a key, save it and move on to the next step.\n\n#### Fill in your environment file\n\nOpen the file named `.env` that we created in a prior step using your favorite text editor.\n\nFill in this file with the following variables:\n\n```txt\nSECRET_KEY_BASE=\"replacemewiththegeneratedstringfromthepriorstep\"\nPOSTGRES_PASSWORD=\"replacemewithyourdesireddatabasepassword\"\n```\n\nTo encrypt sensitive data such as bank credentials with your own keys, set them now, before the first start; see [Encrypting sensitive data](#encrypting-sensitive-data).\n\n#### Restricting who can reach your instance\n\nThese optional variables tighten things once your instance is reachable from\nthe internet. All are unset by default, and leaving them unset keeps the app\nanswering to any `Host`. Cross-origin browser requests are refused unless an\norigin is listed.\n\n| Variable | Purpose |\n|---|---|\n| `ALLOWED_ORIGINS` | Comma-separated list of browser origins allowed to call the app cross-origin, including the scheme, for example `https://app.example.com,https://staging.example.com`. Without it the app answers cross-origin requests the way any site does by default: it does not. Native mobile clients are unaffected, since they send no `Origin` header. |\n| `APP_DOMAIN` | The single host your instance is served on. Used as the fallback for `ALLOWED_ORIGINS`, and added to the `Host` allow-list once `ALLOWED_HOSTS` is set. On its own it does not turn the `Host` check on. |\n| `ALLOWED_HOSTS` | Comma-separated hostnames the app answers to. Setting it turns the `Host` check on, with `APP_DOMAIN` added to the list. One host per entry: a leading dot is refused rather than read as a wildcard, and IPv6 goes in brackets, `[::1]`. |\n\nPrefer `ALLOWED_ORIGINS` when a reverse proxy terminates TLS for you. The\n`APP_DOMAIN` fallback has to guess the scheme from `RAILS_FORCE_SSL` and\n`RAILS_ASSUME_SSL`, so with both off, a common setting behind Traefik, NGINX or\na Cloudflare Tunnel, it builds an `http://` origin while the browser sends\n`https://` and the request is refused.\n\nSetting `ALLOWED_HOSTS` turns on DNS-rebinding protection: any request whose\n`Host` header is neither in `ALLOWED_HOSTS` nor `APP_DOMAIN` is refused with a\n403. List every name you reach the app by, such as a LAN address, a Tailscale\nname or `localhost`, or those requests stop working. The `/up` health endpoint\nis always exempt, so container probes keep passing. With\n`compose.example.ai.yml`, Pipelock forwards MCP requests to the app with the\n`Host` header `web:3000`, so add `web` to `ALLOWED_HOSTS` or every MCP call\nthrough it is refused.\n\nWithout `ALLOWED_HOSTS`, the app answers to any `Host`, whether or not\n`APP_DOMAIN` is set, and logs a `[SECURITY]` warning when the web server\nstarts.\n\nLike the SMTP settings below, these reach the app only when `compose.yml` lists\nthem in the `x-rails-env` anchor, for example `ALLOWED_HOSTS: ${ALLOWED_HOSTS}`.\nSetting them in `.env` alone does nothing; see **Passing the settings to the\ncontainers** under [Sending email (SMTP)](#sending-email-smtp).\n\n#### Using HTTPS\n\nAssuming you want to access your instance from the internet, you should have secured your URL address with an SSL certificate.  \nThe Docker instance runs in plain HTTP and you need to tell it that you are redirecting your HTTPS stream to the HTTP one.  \nTo do this, edit the `compose.yml` file and find the line stating:  \n\n```yaml\nRAILS_ASSUME_SSL: \"false\"\n```\n\nand change it to `true`\n\n```yaml\nRAILS_ASSUME_SSL: \"true\"\n```\n\n#### Sending email (SMTP)\n\nSure sends email through an SMTP server that you provide. Email is sent by the background worker (the `worker` service), not by `web`, so the worker must have these settings.\n\nOn a self-hosted instance, Sure sends these emails:\n\n- Password reset links, when password sign-in is enabled.\n- A confirmation link when a user changes their email address, but only when **Require email confirmation** is on under Settings > Self-Hosting. When it is off, the new address is saved straight away and nothing is sent.\n- Rule notifications, from rules with a \"Send email notification\" action.\n- The follow-up email after a PDF import is processed.\n- A daily summary to every super admin after the demo family is refreshed, but only when **Enable daily demo family refresh** is on under Settings > Self-Hosting and a demo family has been selected for it. It is off by default.\n\nInvitations are never emailed on a self-hosted instance, even with SMTP set up. After you add a member, copy the invitation link from Settings > Profile Info and send it to them yourself.\n\n| Variable | What it does | Default when not set |\n|----------|--------------|----------------------|\n| `SMTP_ADDRESS` | Host name of your SMTP server, for example `smtp.example.com`. | None. Required to send email. |\n| `SMTP_PORT` | Port of your SMTP server. | `25` |\n| `SMTP_USERNAME` | User name for logging in to the SMTP server. | None (no login) |\n| `SMTP_PASSWORD` | Password for logging in to the SMTP server. | None |\n| `SMTP_TLS_ENABLED` | `true` uses TLS from the start of the connection (SMTPS, usually port 465). Any other value connects in plain text and switches to TLS with STARTTLS when the server offers it (usually port 587). | Off |\n| `SMTP_TLS_SKIP_VERIFY` | `true` turns off verification of the SMTP server's certificate. | Off (the certificate is verified) |\n| `SSL_CA_FILE` | Path inside the container to a CA certificate (PEM) for verifying a server with a self-signed or internal certificate. The file must be mounted into the containers; see **Using a custom CA certificate** below. | None |\n| `EMAIL_SENDER` | Address that emails are sent from, for example `sure@example.com`. | `sender@sure.local` |\n| `APP_DOMAIN` | Host name your instance is reached at, for example `sure.example.com`. Used to build links in emails. It does not restrict which `Host` the app answers to unless `ALLOWED_HOSTS` is also set; see [Restricting who can reach your instance](#restricting-who-can-reach-your-instance). | None |\n\nA few things to watch:\n\n- `SMTP_TLS_ENABLED` and `SMTP_TLS_SKIP_VERIFY` are on only when the value is exactly the string `true`. `True`, `1` or `yes` all count as off.\n- If `EMAIL_SENDER` is not set, email goes out from `sender@sure.local`, which many mail servers reject. Set it to an address your SMTP server is allowed to send from.\n\n**Passing the settings to the containers**\n\nDocker Compose uses `.env` to fill in the `${...}` values in `compose.yml`. It does not pass `.env` to the containers as a whole. A variable set only in `.env` does not reach the app unless `compose.yml` lists it.\n\nBoth `web` and `worker` merge the shared `x-rails-env` anchor, so add the keys there once and both services get them. If you run the AI setup from `compose.ai.yml` (see [Using the AI compose file](#using-the-ai-compose-file) below), that file has its own `x-rails-env` anchor with no SMTP keys, so add the same keys there instead:\n\n```yaml\nx-rails-env: &rails_env\n  # ...existing keys...\n  APP_DOMAIN: ${APP_DOMAIN}\n  EMAIL_SENDER: ${EMAIL_SENDER}\n  SMTP_ADDRESS: ${SMTP_ADDRESS}\n  SMTP_PORT: ${SMTP_PORT:-465}\n  SMTP_USERNAME: ${SMTP_USERNAME}\n  SMTP_PASSWORD: ${SMTP_PASSWORD}\n  SMTP_TLS_ENABLED: ${SMTP_TLS_ENABLED:-true}\n+  # Only when an otherwise valid certificate uses an untrusted CA:\n  # SMTP_TLS_SKIP_VERIFY: ${SMTP_TLS_SKIP_VERIFY:-false}\n```\n\nAny other variable from the table reaches the app only if you add it to the anchor the same way. `SMTP_TLS_SKIP_VERIFY` is shown commented out because turning off certificate checks is a last resort; prefer `SSL_CA_FILE` (see **Using a custom CA certificate** below).\n\nThe table above lists the app's own defaults. This snippet sets different ones for Compose: port 465 with TLS from the start of the connection (SMTPS), the same values `.env.example` ships with. For a server that uses STARTTLS on port 587, set `SMTP_PORT` and `SMTP_TLS_ENABLED` in `.env` as shown below.\n\nThen set the values in `.env`:\n\n```txt\nAPP_DOMAIN=\"sure.example.com\"\nEMAIL_SENDER=\"sure@example.com\"\nSMTP_ADDRESS=\"smtp.example.com\"\nSMTP_USERNAME=\"replacemewithyoursmtpusername\"\nSMTP_PASSWORD=\"replacemewithyoursmtppassword\"\n# For STARTTLS on port 587 instead of SMTPS on 465:\n# SMTP_PORT=\"587\"\n# SMTP_TLS_ENABLED=\"false\"\n```\n\n+Set each key you list in the anchor that has no default in the plain `${VAR}` form. Docker Compose passes such a key that has no value in `.env` as an empty value, not as unset. An empty `EMAIL_SENDER` replaces the `sender@sure.local` fallback with an empty address, and an empty `SMTP_USERNAME` still makes the app try to log in. If your server needs no login, leave the `SMTP_USERNAME` and `SMTP_PASSWORD` lines out of the anchor. Keys written as `${VAR:-default}`, such as `SMTP_PORT` and `SMTP_TLS_ENABLED` above, are different: Compose uses the default when the `.env` value is unset or empty.\n\n**Using a custom CA certificate**\n\nIf your SMTP server's certificate is signed by an internal CA or is self-signed, mount the CA certificate into the containers and point `SSL_CA_FILE` at it. Add `SSL_CA_FILE` to the anchor, and the volume to both `web` and `worker`, since both merge the anchor:\n\n```yaml\nx-rails-env: &rails_env\n  # ...existing keys...\n  SSL_CA_FILE: /certs/my-ca.crt\n\nservices:\n  web:\n    volumes:\n      - app-storage:/rails/storage\n      - ./my-ca.crt:/certs/my-ca.crt:ro\n  worker:\n    volumes:\n      - app-storage:/rails/storage\n      - ./my-ca.crt:/certs/my-ca.crt:ro\n```\n\nThe worker is the service that sends email, so it is the one that must have the file. The same setting is also used for other outbound HTTPS connections; see [Self-signed certificate support](oidc.md#self-signed-certificate-support) for the certificate format and troubleshooting.\n\nPull request [#2811](https://github.com/we-promise/sure/pull/2811), which is still open, would pass `.env` to both services directly. If it is merged, listing the keys in the anchor is no longer needed.\n\n**Applying changes**\n\nRun `docker compose up -d` after changing `compose.yml` or `.env`. It recreates the containers whose settings changed. `docker compose restart` keeps the old environment, so new settings do not take effect.\n\nTo check what the worker sees, without printing the password:\n\n```bash\ndocker compose exec worker bin/rails runner 'p ActionMailer::Base.smtp_settings.slice(:address, :port, :user_name, :tls)'\ndocker compose exec worker printenv EMAIL_SENDER APP_DOMAIN\n```\n\n#### WebAuthn MFA (passkeys and security keys)\n\nIf you enable passkeys, Touch ID, Windows Hello, or hardware security keys as MFA credentials, pin the WebAuthn relying party settings in your `.env` file:\n\n```txt\nWEBAUTHN_RP_ID=\"example.com\"\nWEBAUTHN_ALLOWED_ORIGINS=\"https://sure.example.com\"\n```\n\n`WEBAUTHN_RP_ID` should usually be your registrable domain, not a full URL. See [WebAuthn MFA Configuration](webauthn.md) before changing hostnames or reverse proxy settings for an instance with registered passkeys.\n\n#### Privacy policy and terms links (optional)\n\nTo link your own privacy policy and terms of service from the login, signup and onboarding pages, set their full URLs in your `.env` file:\n\n```txt\nLEGAL_PRIVACY_URL=\"https://example.com/privacy\"\nLEGAL_TERMS_URL=\"https://example.com/terms\"\n```\n\n`compose.example.yml` passes both to the app through its `x-rails-env` anchor. If your `compose.yml` was copied before they were added, add them there yourself:\n\n```yaml\nx-rails-env: &rails_env\n  # ...existing keys...\n  LEGAL_PRIVACY_URL: ${LEGAL_PRIVACY_URL:-}\n  LEGAL_TERMS_URL: ${LEGAL_TERMS_URL:-}\n```\n\n`/privacy` and `/terms` then redirect to these URLs. Each footer link appears only when its URL is set, so an instance without them shows neither link. Restart the app after changing them; the redirects are read at boot.\n\n#### Binding to IPv6 (optional)\n\nBy default Sure listens on `0.0.0.0:3000` (IPv4 wildcard) inside the container and Docker publishes the port on the host's IPv4 interface only. If you want the app reachable over IPv6 as well, two things need to change:\n\n1. **Tell the app to bind to `[::]`** by setting `BINDING=::` in the container environment. `BINDING` is Rails' native env var for the server bind address. On any kernel with `net.ipv6.bindv6only=0` (the default on Linux and macOS) a single `[::]` bind is **dual-stack**: it accepts both IPv6 and IPv4 clients from the same socket. You do not need two binds and you do not need two ports.\n2. **Tell Docker to publish the host port on IPv6** by adding a bracketed-host `ports:` entry alongside the existing IPv4 one.\n\nIn `compose.yml`:\n\n```yaml\nservices:\n  web:\n    ports:\n      - ${PORT:-3000}:3000\n      - \"[::]:${PORT:-3000}:3000\"\n    environment:\n<\n<\n: *rails_env\n      BINDING: \"::\"\n```\n\nWith both changes in place, `http://127.0.0.1:3000/` and `http://[::1]:3000/` both work against the same container.\n\n**Note:** Docker's default userland proxy already bridges host-side IPv6 publishes to the container's internal IPv4 address, so in many setups just adding the `[::]:` port entry is enough. Setting `BINDING=::` inside the container only becomes load-bearing when the Docker daemon has `\"ipv6\": true` + `\"ip6tables\": true` configured (uncommon for self-hosters) and forwards raw IPv6 packets into the container via netfilter instead of the proxy. Setting both is harmless and future-proof.\n\nIf you are running behind a reverse proxy that terminates TLS, nothing else changes — `proxy_pass http://[::1]:3000` and `proxy_pass http://127.0.0.1:3000` both work because the `[::]` bind is dual-stack.\n\n#### Local development bind\n\nFor `bin/dev` on your own machine, the server now defaults to Rails' native `localhost` bind (`127.0.0.1` + `[::1]`) — only reachable from the same machine. If you need external access (phone on the same WiFi, devcontainer port forwarding, LAN testing), set the Rails-native env var:\n\n```bash\nBINDING=0.0.0.0 bin/dev   # reachable from LAN\nBINDING=::       bin/dev  # IPv6 dual-stack\n```\n\nThe bundled devcontainer at `.devcontainer/docker-compose.yml` already pins `BINDING: \"0.0.0.0\"` so Docker port forwarding reaches the app — no manual override needed when using the devcontainer.\n\n### Step 4: Run the app\n\nYou are now ready to run the app. Start with the following command to make sure everything is working:\n\n```bash\ndocker compose up\n```\n\nThis will pull our official Docker image and start the app. You will see logs in your terminal.\n\nOpen your browser, and navigate to `http://localhost:3000`.\n\nIf everything is working, you will see the Sure login screen.\n\n### Step 5: Create your account\n\nThe first time you run the app, you will need to register a new account by hitting \"create your account\" on the login page.\n\n1. Enter your email\n2. Enter a password\n\n### Step 5a: Restrict future signups (optional)\n\nAfter creating your initial admin account, you can control how other people join your self-hosted instance from **Settings > Self-Hosting > Onboarding**.\n\n- **Open**: Anyone can create an account from the registration page.\n- **Invite-only**: New account creation stays enabled. Signups require a valid invite code unless you configure a default family for invite-only onboarding.\n- **Closed**: The registration page is disabled for new signups.\n\nIf you do not want additional self-service registrations, switch the instance to **Closed** after the initial setup.\n\n### Step 6: Run the app in the background\n\nMost self-hosting users will want the Sure app to run in the background on their computer so they can access it at all times. To do this, hit `Ctrl+C` to stop the running process, and then run the following command:\n\n```bash\ndocker compose up -d\n```\n\nThe `-d` flag will run Docker Compose in \"detached\" mode. To verify it is running, you can run the following command:\n\n```\ndocker compose ls\n```\n\n### Step 7: Enjoy!\n\nYour app is now set up. You can visit it at `http://localhost:3000` in your browser.\n\nIf you find bugs or have a feature request, be sure to read through our [contributing guide here](https://github.com/we-promise/sure/wiki/How-to-Contribute-Effectively-to-Sure).\n\n## AI features, external assistant, and Pipelock\n\nSure ships with a separate compose file for AI-related features: `compose.example.ai.yml`. It adds:\n\n- **Pipelock** (always on): AI agent security proxy for outbound tunnel controls and inbound MCP scanning\n- **Ollama + Open WebUI** (optional `--profile local-ai`): local LLM inference\n\n### Using the AI compose file\n\n```bash\n# Download both compose files\ncurl --fail --location --silent --show-error --output compose.yml https://raw.githubusercontent.com/we-promise/sure/main/compose.example.yml\ncurl --fail --location --silent --show-error --output compose.ai.yml https://raw.githubusercontent.com/we-promise/sure/main/compose.example.ai.yml\ncurl --fail --location --silent --show-error --output pipelock.example.yaml https://raw.githubusercontent.com/we-promise/sure/main/pipelock.example.yaml\n\n# Run with Pipelock (no local LLM)\ndocker compose -f compose.ai.yml up -d\n\n# Run with Pipelock + Ollama\ndocker compose -f compose.ai.yml --profile local-ai up -d\n```\n\n### Setting up the external AI assistant\n\nThe external assistant delegates chat to a remote AI agent instead of calling LLMs directly. The agent calls back to Sure's `/mcp` endpoint for financial data (accounts, transactions, balance sheet).\n\n1. Set the MCP endpoint credentials in your `.env`:\n   ```bash\n   MCP_API_TOKEN=generate-a-random-token-here\n   MCP_USER_EMAIL=your@email.com   # must match an existing Sure user\n   ```\n\n2. Set the external assistant connection:\n   ```bash\n   EXTERNAL_ASSISTANT_URL=https://your-agent/v1/chat/completions\n   EXTERNAL_ASSISTANT_TOKEN=your-agent-api-token\n   ```\n\n3. Choose how to activate:\n   - **Per-family (UI):** Go to Settings > Self-Hosting > AI Assistant, select \"External\"\n   - **Global (env):** Set `ASSISTANT_TYPE=external` to force all families to use external\n\nTo use the bundled OpenClaw service instead of a separately hosted agent, start the `external-assistant` profile. This profile starts OpenClaw without the local Ollama or Open WebUI services:\n\n```bash\ndocker compose -f compose.ai.yml --profile external-assistant up -d\n```\n\nSee [docs/hosting/ai.md](ai.md) for full configuration details including agent ID, session keys, and email allowlisting.\n\n### Pipelock security proxy\n\nPipelock sits between Sure and external services. The default Compose file provides:\n\n- MCP request and response scanning for DLP, prompt injection, and tool poisoning\n- HTTPS tunnel controls for destination, SSRF, rate, budget, CONNECT headers, and optional signed receipts\n\nThe example doesn't enable TLS interception, so Pipelock can't read encrypted HTTPS request or response bodies. Docker Compose also doesn't prevent a client from bypassing the proxy.\n\nWhen using `compose.example.ai.yml`, Pipelock is always running. External AI agents should connect to port 8889 (MCP reverse proxy) instead of directly to Sure's `/mcp` on port 3000.\n\nFor full Pipelock configuration, see [docs/hosting/pipelock.md](pipelock.md).\n\n## Running Sure on small (512 MB) hosts\n\nSure runs comfortably on hosts or containers limited to 512 MB of RAM, which makes it a good fit for the smallest tiers on platforms like Render, Fly.io, or a cheap VPS. This section summarizes what fits, what does not, and how to handle the jobs that do not.\n\n### What fits in 512 MB\n\nMeasured on a production deploy of the official image with the tuning below:\n\n- Boot, first-run onboarding, and everyday use (dashboard, transactions, budgets, reports)\n- Small bank syncs and CSV imports\n- Scheduled (cron) jobs such as exchange-rate refreshes\n\nSteady-state memory sits around **352 MB**, leaving comfortable headroom under a 512 MB limit.\n\n### What does not fit in 512 MB\n\n- **The demo-data generator** (\"Load sample/demo data\"): this is the one operation that deterministically exceeds 512 MB. On a 512 MB container it climbs to the limit and gets OOM-killed mid-generation (observed flat at ~680 MB on a 2 GB container, ~5 minutes). Because the generation runs in the worker, the symptom is a sample-data load that never completes, sometimes with all rows silently rolled back.\n- **Very large first-time imports or historical syncs** (tens of thousands of rows) can also exceed the limit. Import your history in smaller batches, or temporarily raise the memory limit for the initial import and lower it afterwards.\n- **AI features**: the assistant flavors need extra headroom. If you enable AI, run at least 1 GB.\n\n### Tuning already in the image\n\nThe official image ships with the memory tuning that makes 512 MB viable, so no extra configuration is needed:\n\n- **jemalloc** preloaded to reduce memory fragmentation\n- **YJIT** (Ruby's JIT) enabled\n- **Puma constrained to 1 worker x 3 threads** (`WEB_CONCURRENCY=1`, `RAILS_MAX_THREADS=3`)\n\nIf you run your own process supervisor instead of the official image, set those same values.\n\nThe worker splits `RAILS_MAX_THREADS` between its default and AI lanes (`RAILS_AI_MAX_THREADS`, default `1`), so keep the worker's value at `2` or more; see [Where AI jobs run](ai.md#where-ai-jobs-run-sidekiq-lanes).\n\n### Operational note for the sample-data button\n\nIf you want to load sample/demo data on a small host:\n\n1. Raise the **worker's** memory limit (the generator runs in the worker process, not the web process). On Render, bump the worker service's plan; on Docker Compose, raise the worker container's memory limit.\n2. Apply the change with a **fresh deploy/restart of the worker**. Note for Render specifically: plan changes only take effect on the next deploy - they do **not** apply on a plain restart.\n3. Load the sample data, then optionally drop the worker back to the small plan with another fresh deploy.\n\n## Daily market data import\n\nSure imports security prices once a day, Monday to Friday. By default the import runs at 22:00 UTC, about an hour after the New York close. To change the time or turn the import off, open **Settings > Self-Hosting** and use the market data import options under the sync settings. The time you save there is interpreted in your browser's timezone.\n\nYou can also set the defaults in your `.env` file. A value saved on the settings page always takes precedence over these variables:\n\n```txt\nMARKET_DATA_SYNC_ENABLED=1        # 1 = on, anything else = off\nMARKET_DATA_SYNC_TIME=22:00       # HH:MM, 24-hour clock\nMARKET_DATA_SYNC_TIMEZONE=UTC     # IANA name such as Europe/Berlin; unknown names fall back to UTC\n```\n\n**Upgrading from an earlier version:** the import used to be a fixed entry in `config/schedule.yml`. It is now created by the worker when it starts, from the settings above. Without any change on your side it keeps running at 22:00 UTC, Monday to Friday. If prices stop updating after an upgrade, open `/sidekiq` (see [Inspecting background jobs](#inspecting-background-jobs-sidekiq)), check that the **Cron** tab lists `import_market_data`, and look for `[MarketDataScheduler]` lines in the worker log (`docker compose logs worker`). Saving the import time once on the settings page recreates the job.\n\n### Hosts that sleep (laptops, NAS)\n\nScheduled jobs such as the daily account sync and the market data import only run if the worker is awake within 10 minutes of their scheduled time. A run missed by more than that is skipped until the next day. If your host sleeps overnight, either schedule the jobs for a time it is awake, or let missed runs catch up by raising the grace period in your `.env` file:\n\n```txt\nSIDEKIQ_CRON_GRACE_PERIOD_SECONDS=86400   # default 600 (10 minutes)\n```\n\nWhen the worker wakes, each job then runs once for its most recent missed time, but only if that time is within the grace period; otherwise it waits for its next scheduled time (older missed runs are not replayed). For example, a Friday 22:00 import missed until Monday morning needs `259200` (3 days) to catch up; with `86400` it waits until Monday 22:00.\n\nThe value only reaches the worker if your compose file passes it: the current `compose.example.yml` and `compose.example.ai.yml` forward it in the `x-rails-env` block. If your `compose.yml` was copied from an older example, add `SIDEKIQ_CRON_GRACE_PERIOD_SECONDS: ${SIDEKIQ_CRON_GRACE_PERIOD_SECONDS:-}` under `x-rails-env`. After changing it, run `docker compose up -d worker` (`docker compose -f compose.ai.yml up -d worker` for the AI compose file) to recreate the worker; `docker compose restart` keeps the old value.\n\n## How to update your app\n\nThe mechanism that updates your self-hosted Sure app is the GHCR (Github Container Registry) Docker image that you see in the `compose.yml` file:\n\n```yml\nimage: ghcr.io/we-promise/sure:${SURE_IMAGE_TAG:-stable}\n```\n\nWe recommend using one of the following images, but you can pin your app to whatever version you'd like (see [packages](https://github.com/we-promise/sure/pkgs/container/sure)):\n\n- `ghcr.io/we-promise/sure:latest` (latest `alpha`)\n- `ghcr.io/we-promise/sure:stable` (latest release)\n\nRelease candidates require an explicit version tag such as `2026.11.30-rc.1`;\nthey do not update either `latest` or `stable`.\n\nBy default, your app _will NOT_ automatically update. Take a backup first (see below), then run:\n\n```bash\ncd ~/docker-apps/sure # Navigate to whatever directory you configured the app in\ndocker compose run --rm backup create # Back up the current version (optional, recommended)\ndocker compose pull web worker # Pull the newest image for your tag\ndocker compose up -d # Restart on the new version; database migrations run automatically\n```\n\n### Upgrading an install that is already running: keep your `SECRET_KEY_BASE`\n\nOlder example compose files shipped a built-in `SECRET_KEY_BASE` default. Current ones don't, so after refreshing `compose.yml` from the example, `docker compose up` stops with \"Set SECRET_KEY_BASE in your .env file\". **Do not generate a new value for an existing install.** Put the value your install already runs with into `.env` first (if you never set one, it is the `SECRET_KEY_BASE` default in your previous `compose.yml`).\n\nWhy: unless `ACTIVE_RECORD_ENCRYPTION_*` are set explicitly, your encryption keys are derived from `SECRET_KEY_BASE`. Changing it makes everything already encrypted under the old keys (provider tokens, API keys in settings, user emails and other encrypted fields) impossible to decrypt, which breaks logins and syncs. It also signs everyone out.\n\nIf the value you have been running with is that old public default, the app logs a `[SECURITY]` warning at boot.\n\nIf your `.env` already sets `ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY`, `ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY` and `ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT`, your data is encrypted with those keys, not with keys derived from `SECRET_KEY_BASE`. Keep them unchanged and skip steps 1 and 2: change `SECRET_KEY_BASE` and re-encrypt the settings as described below. To rotate explicit keys as well, follow [Encryption key rotation](encryption.md), which keeps the replaced keys readable as a `previous` scheme.\n\nOtherwise, move your data to new encryption keys first, with a backup taken and the app stopped:\n\n1. Generate new keys with `docker compose run --rm web bin/rails db:encryption:init` and put the three values into `.env` as `ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY`, `ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY` and `ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT`. Keep `SECRET_KEY_BASE` unchanged for now.\n2. Stop the app and re-encrypt everything under the new keys. `ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE` holds the `SECRET_KEY_BASE` your data was encrypted with; it makes the keys derived from it a `previous` scheme ([key rotation](https://guides.rubyonrails.org/active_record_encryption.html#key-rotation)), so existing data still decrypts:\n\n```bash\ndocker compose stop web worker\nread -rs ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE && export ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE   # paste the SECRET_KEY_BASE the data was encrypted with\ndocker compose run --rm -e ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE web bin/rails \"security:backfill_encryption[100,1]\"  # dry run\n```\n\nContinue only if the dry run lists every table with `\"failed_count\":0`. Then write the changes:\n\n```bash\ndocker compose run --rm -e ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE web bin/rails \"security:backfill_encryption[100,0]\"  # writes\nunset ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE\n```\n\nStart the app only if the JSON report on the last line of the write shows `\"ok\":true` and `\"failed_count\":0`; otherwise keep it stopped, restore the backup or fix the listed rows and run the write again:\n\n```bash\ndocker compose up -d\n```\n\nPass the variable only to these commands, never put it into `.env` or `compose.yml`: while it is set, Rails writes deterministically encrypted values (emails, tokens, API keys) with the old key. Only after that is it safe to change `SECRET_KEY_BASE`. Generating a fresh value right away is only safe for a new install.\n\nIf you already changed `SECRET_KEY_BASE` and logins or syncs broke, run step 2 with the old value in `ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE`, then re-encrypt the settings as described next.\n\nChanging `SECRET_KEY_BASE` also affects settings. API keys and tokens saved on the self-hosting settings page (OpenAI and Anthropic tokens, market data and property valuation keys, and similar) are encrypted with a key derived from `SECRET_KEY_BASE` itself, not with the Active Record keys above, so the `previous` scheme does not cover them. Right after the change those settings no longer decrypt: the app does not show an error, it sends the stored ciphertext as the key and the provider rejects it. Re-encrypt them once, with the old value in `OLD_SECRET_KEY_BASE`:\n\n```bash\nread -rs OLD_SECRET_KEY_BASE && export OLD_SECRET_KEY_BASE   # paste the previous value; keeps it out of your shell history\ndocker compose run --rm -e OLD_SECRET_KEY_BASE web bin/rails \"security:rotate_setting_secrets[1]\"   # dry run: lists what would change\ndocker compose run --rm -e OLD_SECRET_KEY_BASE web bin/rails \"security:rotate_setting_secrets[0]\"   # writes\nunset OLD_SECRET_KEY_BASE\n```\n\nCheck that the dry run's report shows `\"dry_run\":true`. It marks fields it would move as `would_reencrypt`; after the second command they read `reencrypted`. If nothing decrypts with the value you gave, the task stops with `old_secret_key_base_did_not_match`: check the value. Anything listed under `not_decryptable` was saved under neither value (or as plaintext before settings encryption existed); re-enter those keys on the settings page. If you prefer not to run the task, note the keys before the change and re-enter them afterwards.\n\n### Re-encrypting data after an encryption-related update\n\nIf a release note mentions a fix to Active Record encryption configuration, data written before you updated may still be stored as plaintext. Convert it as described in [Encrypting data stored without encryption](#encrypting-data-stored-without-encryption).\n\n`web` and `worker` read whether the conversion has finished only when they start. The procedure stops both before converting and starts them again afterwards, so they pick up the result.\n\n### Upgrade note: instance-wide settings need a super admin\n\nProvider credentials (such as Plaid), the shared AI connection settings (LLM provider, endpoints, API keys and models), sync settings, and the external assistant connection are stored once for the whole instance and apply to every family. On an instance with more than one family, only a `super_admin` can change them. When there is a single family, its admins keep access. Family-scoped choices, such as which assistant a family uses, stay with that family's admins.\n\nInstalls created before the first user was automatically made `super_admin` may have no super admin at all. If your instance has more than one family (for example, because someone else signed up), these instance-wide settings are hidden after the update and saving them returns \"not authorized\". Promote your own user once:\n\n```bash\ndocker compose exec web bin/rails runner 'User.find_by!(email: \"you@example.com\").update!(role: :super_admin)'\n```\n\nAfter that, you can promote other users at `/admin/users`. See section 3.5 of the [OIDC guide](oidc.md) for the console variant.\n\n## How to change which updates your app receives\n\nSet `SURE_IMAGE_TAG` in your `.env` file to a channel (`stable`, `latest`) or a specific version (for example `0.7.4`):\n\n```bash\nSURE_IMAGE_TAG=0.7.4\n```\n\nAfter doing this, pull and restart the app:\n\n```bash\ndocker compose pull web worker\ndocker compose up -d\n```\n\n## Backups, upgrades and rollbacks\n\nThe `backup` service in `compose.example.yml` takes full backups of your instance. It runs the same Sure image as `web` and `worker`, so there is nothing to install or download. Run these commands from the directory that holds `compose.yml`.\n\n**Take a backup now** (do this before every upgrade):\n\n```bash\ndocker compose run --rm backup create\n```\n\n**Take a backup every day** at 02:00 UTC, keeping the last 7 days of daily backups:\n\n```bash\ndocker compose --profile backup up -d backup\n```\n\n**See your backups:**\n\n```bash\ndocker compose run --rm backup list\n```\n\n### What a backup contains\n\nEach backup is a folder under `backups/\n/\n-\n/` with everything needed to bring the same version back up, on this machine or a new one:\n\n| File | Contents |\n|---|---|\n| `db.dump` | The whole database: accounts, transactions, budgets, rules, users and settings |\n| `storage.tar.gz` | Uploaded files: transaction attachments, account statements and documents, imports and exports, profile pictures and account logos |\n| `config/.env`, `config/compose.yml` | Your configuration, including `SECRET_KEY_BASE` |\n| `manifest.json` | Sure version and image, database schema version, when it was taken |\n| `restore.sh` | Restores the backup into a new folder (see below) |\n| `SHA256SUMS` | Checksums, verified before every restore |\n\n`db.dump` is written with the PostgreSQL tools in the Sure image (version 17), which older tools can't read. Restore it with `sure-backup` (`restore`, `recover` or `restore.sh`), not with `pg_restore` from the `db` container.\n\nUploaded files are backed up from the `app-storage` volume. If you store them in S3, Cloudflare R2, Google Cloud Storage or another bucket (`ACTIVE_STORAGE_SERVICE`), they are not in the backup; use your provider's versioning or replication for those.\n\nThe version comes from the running app: every time `web` starts it records its version, and a backup is refused if the database schema no longer matches it.\n\n> [!WARNING]\n> `config/.env` contains `SECRET_KEY_BASE`, your API keys and, if you set them, your [encryption keys](#encrypting-sensitive-data). Without them, encrypted data in the database cannot be read. Keep the backup folder private, and encrypt off-site copies (for example with [rclone crypt](https://rclone.org/crypt/)).\n\n### Settings\n\nSet these in `.env`:\n\n| Variable | Default | Meaning |\n|---|---|---|\n| `BACKUP_DIR` | `./backups` | Host folder for backups |\n| `BACKUP_SCHEDULE` | `0 2 * * *` | Daily time for scheduled backups, as `minute hour * * *` in UTC |\n| `BACKUP_KEEP_DAYS` | `7` | Scheduled backups older than this are deleted; backups you take with `create` are kept |\n\n### Off-site copies\n\nThe optional `backup-offsite` service copies the backup folder to any [rclone](https://rclone.org/) remote (S3, Cloudflare R2, Backblaze B2, SFTP, Google Drive, ...) every hour, under `\n/\n/`, and removes scheduled backups there after `BACKUP_KEEP_DAYS`. Set `BACKUP_DESTINATION` and the `RCLONE_CONFIG_*` variables in `.env` (see `.env.example`), then:\n\n```bash\ndocker compose --profile backup-offsite up -d backup-offsite\n```\n\n### Roll back an upgrade\n\n```bash\ndocker compose stop web worker\ndocker compose run --rm backup restore 0.7.4/2026-10-01_080524-manual   # or \"latest\"\n# Set SURE_IMAGE_TAG=0.7.4 in .env\ndocker compose up -d\n```\n\n`restore` replaces the database and all uploaded files. It refuses while other clients are connected to the database, and asks you to type `restore` to confirm (pass `--yes` to skip in scripts).\n\n### Restore into a new folder or onto a new machine\n\nEvery backup contains `restore.sh`, so all you need is the backup folder and Docker:\n\n```bash\nsh 2026-10-01_080524-manual/restore.sh\n```\n\nIt verifies the backup and asks for a folder for the restored instance (new or empty; its name becomes the Compose project name). Then it:\n\n- refuses if Docker already has containers or volumes for that project name, or if the copied compose files use storage outside the new folder (external volumes or networks, absolute host paths), so it can't overwrite another instance;\n- warns if other Sure instances are running on the machine, and offers to start the restored one without its `worker` (see below);\n- picks the next free port if the backup's `PORT` is taken;\n- stops with a list of files to copy over if your compose files mount local files that are not part of the backup (custom certificates, for example);\n- copies the configuration and the backup in, pins `web` and `worker` to the backed-up version in `compose.restore.yml`, and sets `COMPOSE_FILE` in `.env` so plain `docker compose` commands use it;\n- restores the database and files, starts the app and prints its address.\n\nFor scripts, pass the answers as options: `sh restore.sh --target ~/sure-restored --port 3001 --without-worker --yes`. Add `--no-start` to only prepare the folder.\n\n> [!WARNING]\n> Don't run a restored copy with its `worker` while the original instance is still running. Both would sync the same bank connections (some providers rotate access tokens on every sync, so the copy can disconnect the original) and run scheduled jobs such as recurring transactions and emails twice. Signing in to both on `localhost` also signs you out of the other, because browsers share cookies across ports.\n\n### Without the backup service (any version, including 0.7.5 and older)\n\nYou can also run backups with the script on its own, without the `backup` service and without editing `compose.yml`. That's the way to back up and restore Sure 0.7.5 and older, whose images don't include the script, and it suits anyone who prefers to keep the script outside the image. Download it once next to `compose.yml`:\n\n```bash\ncurl --fail --location --silent --show-error --output sure-backup https://raw.githubusercontent.com/we-promise/sure/main/bin/sure-backup\n```\n\nThen, from that folder:\n\n```bash\nsh sure-backup create                   # Take a backup now\nsh sure-backup list                     # List backups\nsh sure-backup restore latest           # Roll back in place (stop web and worker first)\nsh sure-backup recover backups/\n/\n# Restore into a new folder\n```\n\nThe script finds your `web` container and runs itself once in a container from that exact image, with your uploaded-files volume, network and database settings. It reads the version from the image and checks it against the database, so no `--version` is needed. Backups go to `./backups`, or `BACKUP_DIR` from `.env`. `restore` refuses while `web` or `worker` is running.\n\nTo take a backup every day without the service, add a cron job on the host, for example `0 2 * * * cd /opt/sure && sh sure-backup scheduled`. That takes a backup and removes scheduled backups older than `BACKUP_KEEP_DAYS`.\n\n### Upgrading from the database-only backup service (v0.7.5)\n\nSure v0.7.5 shipped a `backup` service that ran `bin/db-backup.sh` and uploaded database dumps with rclone. It keeps working until you change it, but it does not back up uploaded files or configuration and cannot restore. To switch:\n\n1. Replace the `backup` service in your `compose.yml` with the `backup` and `backup-offsite` services from the current [`compose.example.yml`](https://github.com/we-promise/sure/blob/main/compose.example.yml).\n2. In `.env`, remove `BACKUP_OVERWRITE`; backups are now kept per version and date. `BACKUP_SCHEDULE` must be a daily time (`minute hour * * *`). `BACKUP_DESTINATION`, `INSTANCE_ID` and the `RCLONE_CONFIG_*` variables now belong to `backup-offsite`.\n3. Start them: `docker compose --profile backup --profile backup-offsite up -d backup backup-offsite`.\n\nOff-site backups now go to `\n/\n/\n/\n-\n/` and include `.env`, so use an encrypted remote. Earlier `backup_*.sql.gz` files are left in place and are no longer pruned; delete them once you no longer need them. To restore one of them, stop `web` and `worker` and load it with `gunzip -c backup_\n.sql.gz | docker compose exec -T db psql -U\n-d\n` into an empty database.\n\nIf you download the new `bin/db-backup.sh` without updating the compose file, the backup service stops with an error that points here.\n\n## Encrypting sensitive data\n\nSure encrypts sensitive fields in the database, such as bank and provider credentials, MFA secrets, email addresses and names. A self-hosted instance takes the keys from one of two places:\n\n- Your own keys, set with the three `ACTIVE_RECORD_ENCRYPTION_*` variables. Set all three or none: the app refuses to start when only some of them are set.\n- Otherwise, keys that Sure derives from `SECRET_KEY_BASE`. Changing `SECRET_KEY_BASE` then changes the keys as well.\n\n> [!WARNING]\n> Encrypted data can only be read with the keys it was encrypted with. On an instance with data, don't change the three keys or `SECRET_KEY_BASE` except as described below, and keep `config/.env` (which backups include) private.\n\nYour own keys are recommended, because they don't depend on `SECRET_KEY_BASE`. If the boot log warns that `SECRET_KEY_BASE` is a publicly known value, the derived keys are public; see [Encryption key rotation](encryption.md).\n\n### Generate the keys\n\nRun this three times and keep the three values:\n\n```bash\nopenssl rand -hex 32\n```\n\nCompose files from before this section existed don't pass the keys to the containers. If the `x-rails-env` block of your `compose.yml` has no `ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY` line, copy the three `ACTIVE_RECORD_ENCRYPTION_*` lines from [`compose.example.yml`](../../compose.example.yml) into it. Until you do, keys in `.env` have no effect.\n\n> [!IMPORTANT]\n> If `.env` already holds the keys but your `compose.yml` didn't pass them on, they were never active. Passing them on changes the keys of your instance, so remove the three lines from `.env` before you update `compose.yml`, and add them back only as described in [Switching an existing instance to your own keys](#switching-an-existing-instance-to-your-own-keys).\n\n### On a new instance\n\nAdd the keys to `.env` before the first `docker compose up`:\n\n```txt\nACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY=\"first value\"\nACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY=\"second value\"\nACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT=\"third value\"\n```\n\n### Encrypting data stored without encryption\n\nOlder versions of Sure stored this data unencrypted when no keys were set. After an update, Sure still reads those rows and encrypts whatever it writes, but rows it hasn't written since stay unencrypted until you convert them. The conversion uses the keys the instance already has and doesn't change them.\n\nUpdate Sure to a version that includes this guide first and let it start once, so its database migrations have run. Older versions convert only some of the tables. Then:\n\n1. Take a backup and note the folder name it prints (for example `0.7.6/2026-10-27_111135-manual`):\n\n   ```bash\n   docker compose run --rm backup create\n   ```\n\n2. Stop the app, so nothing is written while the data is converted:\n\n   ```bash\n   docker compose stop web worker\n   ```\n\n3. Preview the conversion. The `1` makes it a dry run that changes nothing. Its report must show `\"dry_run\":true`, list every table with `\"failed_count\":0` and include a `session_ip_digests` entry:\n\n   ```bash\n   docker compose run --rm web bin/rails \"security:backfill_encryption[100,1]\"\n   ```\n\n   If rows fail, they hold data encrypted with keys the instance no longer has, for example after `SECRET_KEY_BASE` was changed. Don't convert: run `docker compose up -d`, and put the keys or `SECRET_KEY_BASE` that data was encrypted with back in place first.\n\n4. Convert the data:\n\n   ```bash\n   docker compose run --rm web bin/rails \"security:backfill_encryption[100,0]\"\n   ```\n\n   The command must finish without an error, and the JSON report on its last line must show `\"ok\":true` and `\"failed_count\":0`. If it doesn't, run the command again; it is safe to repeat. The per-table `failed_samples` name rows that keep failing.\n\n5. Start the app with `docker compose up -d`, sign in, and open **Settings > Bank Sync** to check that your connections load.\n\n### Switching an existing instance to your own keys\n\nData an instance has already encrypted with the derived keys can't be read with new keys. The steps below first check whether the instance holds any such data. If it doesn't, for example because it was updated straight from a version that stored everything unencrypted, they convert it to your keys directly. If it does, step 4 moves it to your keys with the derived keys as previous keys.\n\n> [!NOTE]\n> Already added the keys without these steps? Data encrypted with the old keys then reads back as unreadable text, and provider syncs fail. Remove the three lines from `.env` and run `docker compose up -d`. Keep the three values and use the same ones when you switch: anything the app wrote while they were active is encrypted with them.\n\nUpdate Sure to a version that includes this guide first and let it start once, so its database migrations have run. Don't combine the switch with a version update. Then:\n\n1. Take a backup and note the folder name it prints (for example `0.7.6/2026-10-27_111135-manual`):\n\n   ```bash\n   docker compose run --rm backup create\n   ```\n\n2. Stop the app:\n\n   ```bash\n   docker compose stop web worker\n   ```\n\n3. Add the three keys to `.env` (and the three lines to `compose.yml` if they are missing; see above).\n\n4. Preview the conversion with the new keys. The `1` makes it a dry run that changes nothing; its report must show `\"dry_run\":true`:\n\n   ```bash\n   docker compose run --rm web bin/rails \"security:backfill_encryption[100,1]\"\n   ```\n\n   Continue only if it lists every table with `\"failed_count\":0` and includes a `session_ip_digests` entry. Failed rows hold data encrypted with the derived keys. Then preview again with the keys derived from your `SECRET_KEY_BASE` as previous keys:\n\n   ```bash\n   read -rs ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE && export ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE   # paste the SECRET_KEY_BASE from .env\n   docker compose run --rm -e ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE web bin/rails \"security:backfill_encryption[100,1]\"\n   ```\n\n   If every table now shows `\"failed_count\":0`, add the same `-e ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE` to the command in step 5, and run `unset ACTIVE_RECORD_ENCRYPTION_PREVIOUS_SECRET_KEY_BASE` after it. Pass the variable only to these commands, never put it into `.env` or `compose.yml`: while it is set, Rails writes deterministically encrypted values (emails, tokens, API keys) with the old keys. If rows still fail, remove the three lines from `.env` again and run `docker compose up -d`. The instance keeps working with the derived keys.\n\n5. Convert the data:\n\n   ```bash\n   docker compose run --rm web bin/rails \"security:backfill_encryption[100,0]\"\n   ```\n\n   The command must finish without an error, and the JSON report on its last line must show `\"ok\":true` and `\"failed_count\":0`. If it doesn't, run the command again; it is safe to repeat. If rows keep failing (the per-table `failed_samples` name them), don't start the app: undo the change as described below.\n\n6. Start the app with `docker compose up -d`, sign in, and open **Settings > Bank Sync** to check that your connections load.\n\nTo undo the switch, stop `web` and `worker`, restore the backup from step 1 by its name (not `latest`, which may be a newer scheduled backup taken with the keys), remove the three `ACTIVE_RECORD_ENCRYPTION_*` lines from `.env`, and run `docker compose up -d`:\n\n```bash\ndocker compose stop web worker\ndocker compose run --rm backup restore 0.7.6/2026-10-27_111135-manual\n```\n\n## Troubleshooting\n\n### ActiveRecord::DatabaseConnectionError\n\nIf you are trying to get Sure started for the **first time** and run into database connection issues, it is likely because Docker has already initialized the Postgres database with a _different_ default role (usually from a previous attempt to start the app).\n\nIf you run into this issue, you can optionally **reset the database**.\n\n**PLEASE NOTE: this will delete any existing data that you have in your Sure database, so proceed with caution.**  For first-time users of the app just trying to get started, you're generally safe to run the commands below.\n\nBy running the commands below, you will delete your existing Sure database and \"reset\" it.\n\n```\ndocker compose down\ndocker volume rm sure_postgres-data # this is the name of the volume the DB is mounted to\ndocker compose up\ndocker compose exec db psql -U sure_user -d sure_development -c \"SELECT 1;\" # This will verify that the issue is fixed\n```\n\n### Slow `.csv` import (processing rows taking longer than expected)\n\nImporting comma-separated-value file(s) requires the `sure-worker` container to communicate with Redis. Check your worker logs for any unexpected errors, such as connection timeouts or Redis communication failures.\n\n### Inspecting background jobs (`/sidekiq`)\n\nSure ships the Sidekiq Web dashboard at `/sidekiq`. The route only exists for a signed-in **super admin** — the first user created on your instance. Anyone else (including logged-out visitors) gets a 404, so there is nothing to configure to keep it safe. If you want a second layer of protection anyway, set both `SIDEKIQ_WEB_USERNAME` and `SIDEKIQ_WEB_PASSWORD` in your environment file to additionally require basic-auth credentials; there are no default credentials.\n\nFor day-to-day triage of stuck syncs, imports, and exports, prefer **Settings → Background jobs** — it maps queue state onto the actual records and offers safe recovery actions. The Sidekiq dashboard is a break-glass tool; two warnings when using it directly:\n\n- Never manually retry `SimplefinConnectionUpdateJob` — it consumes a single-use setup token, and a retry permanently breaks that connection attempt.\n- Deleting or retrying jobs does **not** update the corresponding Sure record (a deleted `ImportJob` leaves its import stuck in `importing`) — use Settings → Background jobs for record-level recovery.",
+    "links": []
+  },
+  {
+    "url": "https://apps.apple.com/cn/app/id1572969723",
+    "final_url": "https://apps.apple.com/cn/app/%E4%B8%80%E6%9C%A8%E8%AE%B0%E8%B4%A6-%E6%99%BA%E8%83%BD%E8%AF%AD%E9%9F%B3%E8%AE%B0%E8%B4%A6/id1572969723",
+    "text": "‎一木记账-智能语音记账 App - App Store\n搜索\nToday\n游戏\nApp\n平台\niPhone\niPad\nMac\nVision\nWatch\n一木记账-智能语音记账\n专注效率无广告记账软件\n免费 · App 内购买 · 专为 iPad 设计。未针对 macOS 验证。\n分享\n7748个评分\n4.8\n年龄分级\n4+\n岁\n类别\n财务\n开发者\n泽天 胡\n语言\nZH\n简体中文\n大小\n77.9\nMB\niPhone、iPad\n一木记账——专注效率的智能记账软件。\n不插广告，不推理财产品，只做记账这一件事。\n\n【记一笔，最快只要一句话】\n· 语音记账：说「午饭 32」，金额、分类、账户、时间自动填好，确认即入账\n· 一句话文字记账：不方便说话就打一行字，同样能识别\n· 语音快捷指令：通过快捷指令说一句话记账，全程不用打开 App\n· 自动记账：把账单截图交给快捷指令，自动识别并填好这笔账\n· 导入 AI 识别账单：让你常用的 AI 助手读图，识别结果一键导入，单笔与批量都支持\n· 手动记账：自定义键盘，常用分类与账户一屏可达\n\n【小组件，不打开 App 也能记和看】\n· 锁屏组件：圆形、矩形、行内三种样式，抬手即见预算与余额\n· 桌面组件：预算、周趋势、日历热力图、金价等 20 余款\n· 自定义组件：自己挑数据和样式，搭一个只属于你的组件\n\n【强大的资产管理】\n· 信贷账户与消费分期：出账、还款一笔不漏\n· 还款提醒：信用卡、房贷、到期本地通知，提醒时间可自定义\n· 多类资产统一管理：借贷、定期、股票、贵金属、多币种\n· 报销与退款：标记待报销，支持多次退款关联\n· 资产走势与分布桑基图，钱的流向一眼看清\n\n【全面的账单统计】\n· 月、年、自定义周期的收支统计\n· 分类统计、标签统计、预算统计\n· 年度热力图：一年的记账习惯一屏看完\n\n【高效的日历查阅】\n每日收支与还款提醒，尽在日历视图一目了然。\n\n【独有的导入导出】\n· 第三方平台账单截图一键导入，自动识别\n· 支持多个第三方平台的 Excel 账单导入\n· 高度自由的账单导出，可导 Excel\n\n【多人账本】\n扫码加入同一个账本，家庭、情侣、室友共同记账。\n\n【举重若轻的功能】\n标签、周期记账、愿望清单、账单拆分、批量编辑、WebDAV 备份、iCloud 与云端备份、多主题、自定义 App 图标、自由的个性化设置。\n\n【干净纯粹】\n不带任何广告，不带任何理财信息，只为记账而生。\n更多\n评分及评论\n4.8\n满分 5 分\n7748 个评分\n意见\n2022/02/20\ningridcui\n今天开始正式换到一木记账啦，主要看中截图和语音功能，但是发现在统计图页面无法看到当周的收支分类，例如当周的餐饮甚至是二级分支的总数字。另外也只能看到当周的，不能设定某一周的，比如我上一周的财务总结忘写了，这一周就没办法看上周表格分析了。这一点我觉得随手记做的很好，建议可以参考～\n意见\n2022/02/20\ningridcui\n今天开始正式换到一木记账啦，主要看中截图和语音功能，但是发现在统计图页面无法看到当周的收支分类，例如当周的餐饮甚至是二级分支的总数字。另外也只能看到当周的，不能设定某一周的，比如我上一周的财务总结忘写了，这一周就没办法看上周表格分析了。这一点我觉得随手记做的很好，建议可以参考～\n软件内建议与反馈的邮箱拒收邮件…\n2023/01/12\n41412\n如题，本来是想直接反馈的，结果反馈邮件“ 你的邮件未送达，因为收件人的邮件提供程序拒绝了它。” Fine我是去年从别的记账软件转移过来的。因为记账很多年了，数据量非常大。刚开始导入的时候标签顺序正常，突然有一天打开之后记账时选择标签全变成倒序了，常用的都到了最底下，平时选择非常非常不方便。如果通过手动输入来选择的话无法同时输入大于一个标签，只能输入一个选择好，再输入下一个，本来打字对随手记一笔账来说就不太方便了，这样的话便利性显得更差了…同时在标签管理页面，移动标签顺序时不会自动翻页，只能在当前屏幕页面范围内移动，只能拖到一个位置松手→上下滑动翻页一点点→继续拖动。因为记账很久很久了，使用的标签分类非常多，如此反复，非常非常麻烦，甚至说几乎不可能。我重复十几次都还不能把一个标签移到最上，更不要说是诸多被倒序之后挤到最后去的常用标签。建议起码特意新增标签“移动至最上”之类的。以上\n软件内建议与反馈的邮箱拒收邮件…\n2023/01/12\n41412\n如题，本来是想直接反馈的，结果反馈邮件“ 你的邮件未送达，因为收件人的邮件提供程序拒绝了它。” Fine我是去年从别的记账软件转移过来的。因为记账很多年了，数据量非常大。刚开始导入的时候标签顺序正常，突然有一天打开之后记账时选择标签全变成倒序了，常用的都到了最底下，平时选择非常非常不方便。如果通过手动输入来选择的话无法同时输入大于一个标签，只能输入一个选择好，再输入下一个，本来打字对随手记一笔账来说就不太方便了，这样的话便利性显得更差了…同时在标签管理页面，移动标签顺序时不会自动翻页，只能在当前屏幕页面范围内移动，只能拖到一个位置松手→上下滑动翻页一点点→继续拖动。因为记账很久很久了，使用的标签分类非常多，如此反复，非常非常麻烦，甚至说几乎不可能。我重复十几次都还不能把一个标签移到最上，更不要说是诸多被倒序之后挤到最后去的常用标签。建议起码特意新增标签“移动至最上”之类的。以上\n值得付费，足够简洁\n2022/09/03\nJohn.HEr\n不是很喜欢频繁换记账软件，五年前用过的随手记彻底停服了。因为我当初没有钱给他们付费，其实我很喜欢随手记的一句话记账，我几乎也只用这个功能。现在我终于找到这个还不错的产品，已经付费了，希望作者能持续做下去。希望能把更多智能分词融入到软件中，目前唯一美中不足的就是智能识别还不够灵敏。\n值得付费，足够简洁\n2022/09/03\nJohn.HEr\n不是很喜欢频繁换记账软件，五年前用过的随手记彻底停服了。因为我当初没有钱给他们付费，其实我很喜欢随手记的一句话记账，我几乎也只用这个功能。现在我终于找到这个还不错的产品，已经付费了，希望作者能持续做下去。希望能把更多智能分词融入到软件中，目前唯一美中不足的就是智能识别还不够灵敏。\n很好的软件\n2022/02/13\n国网商城111\n基本上记账类网红软件我都用过，最后还是觉得你这个最好，但是有一个功能希望开发博主尽快退出，就是苹果端的共同记账功能，现在我爱人一直因为没开通这个功能而拒绝记账，很是烦恼\n开发者回复\n您好，感谢您的支持。共通记账功能iOS已经上线了，您可以更新一下版本！\n很好的软件\n2022/02/13\n国网商城111\n基本上记账类网红软件我都用过，最后还是觉得你这个最好，但是有一个功能希望开发博主尽快退出，就是苹果端的共同记账功能，现在我爱人一直因为没开通这个功能而拒绝记账，很是烦恼\n开发者回复\n2022/02/16\n您好，感谢您的支持。共通记账功能iOS已经上线了，您可以更新一下版本！\n新功能\n版本历史记录\n1.「我的」新增实用工具，含分账群组（AA分账）、汇率、金价、油价、房贷、个税、提前退休等 19 个工具；\n2.快捷指令豆包、千问「导入AI识别账单」支持记还款、转账、退款（需下载更换新的快捷指令）；\n3.Mac （ipad端）新增本地 MCP，AI 助手可以直接查账、记账；\n4.报销差额、退款差额、余额补齐生成前可以预览，并修改分类、备注、账本、标签；\n5.统计「更多信息」里的转账、借贷、报销、退款、优惠可以点开看明细；\n6.周期记账支持复制周期；\n7.新建账户新增数字人民币、借呗、余额宝等预设类型；\n8.修复一些已知bug；\n2.6.3\n5天前\n1.预算支持周预算、年预算，可以设置起始日和自动沿用\n2.新的计算器金额键盘，支持连续计算，各类金额输入都能用，iPad 上不会再弹不出键盘\n3.日历显示借贷待还，带「还 / 收」角标\n4.信用卡详情页可以直接修改总额度、出账日、还款日\n5.收款、借入还款编辑时可以更换账户\n6.周期账单、转账、理财新增「法定工作日（除周末）」周期\n7.智能标签新增账单金额、账单地点条件\n8.转账选择账户时可以只显示当前账本的账户\n9.账单 Excel 导出新增退款明细、报销明细，导入兼容更多表头\n10.其他设备修改密码后，本机自动退出登录\n11. 理财支持截图导入持仓\n12.修复一些已知bug\n2.6.2\n11月4日\n1.记账页备注输入优化\n2.自动记账部分场景优化\n3.报销日期恢复显示时分\n4.修复一些已知bug\n2.6.1\n10月27日\n1.统计标签新增结余展示与排序\n2.自动记账部分场景优化\n3.定期账户：金额统一显示千分位和两位小数\n4.修复一些已知问题\n2.6.0\n10月13日\n1.修复部分用户打开 App 时卡顿的问题\n2.Mac 上改为手机扫码登录（手机端首页「更多」-「扫一扫」）\n3.优化统计页分类进度条显示，不再遮挡右侧涨跌\n4.修复 iPad 上添加账户后弹窗没有关闭的问题\n2.5.9\n10月9日\n1. iPad 支持硬件键盘快捷键、触控板悬停和倒置竖屏，左右分栏可拖动调宽。\n2. 记账备注改为多行；转账、还款、收款、退款备注同样支持多行。\n3. 优化智能语音、快速记账。\n4. 统计页顶栏、日历顶栏优化。\n5. 修复一些已知bug。\n2.5.8\n10月7日\n1.全面适配 iPad，支持全屏、横屏与左右分栏\n2.账单支持侧滑删除\n3.新增日均预算计算方式偏好设置\n4.优化统计中的标签账单的统计\n5.优化长按账单统计的交互；\n6.优化部分页面显示\n7.修复部分已知的问题\n2.5.7\n9月25日\n1.全面适配 iPad，支持全屏、横屏与左右分栏\n2.账单支持侧滑删除\n3.新增日均预算计算方式偏好设置\n4.优化统计中的标签账单的统计\n5.优化长按账单统计的交互；\n6.优化部分页面显示\n7.修复部分已知的问题\n2.5.6\n9月25日\n1.首页右上角新增按月显示账单\n2.新增一木记物联动，可直接将物品金额计入总资产（一木记物需要更新到最新版）\n3.资产页中的报销、理财、债务卡片支持长按排序\n4.新增分类中的内置图标支持搜索\n5.首页添加记账按钮支持放到小卡片下方\n6.折线图支持左右滑卡尺 \n7.优化部分页面UI显示\n8.修复一些已知bug\n2.5.5\n9月16日\n1.新增理财统计\n2.年统计新增“所有”\n3.优化分期账单退款逻辑\n4.房贷支持自定义某一期金额为0\n5.信贷账户页新增每期账单显示模式\n6.批量编辑模式下新增一键全选当日账单\n7.新增桑基图桌面小部件\n8.点击资产页顶部金额，可查看各个资产组成信息\n9.账单详情页右上角新增将账单转为模板\n10.搜索支持转账、借贷、理财类账单，筛选的其他条件改为多选\n11.大量页面显示和交互优化\n12.修复部分已知的问题\n2.5.4\n9月5日\n1.新增账户收支饼图与预算占比饼图\n2.新增自定义背景功能\n3.修复一些已知bug\n2.5.3\n8月20日\n1.优化分类统计和标签统计\n2.新增资产分布桑基图\n3.新增还款提醒:信用卡/房贷/到期本地通知,可自定义提醒时间\n4.自动记账部分场景优化\n5.预算管理页UI改版\n6.修复一些已知bug\n2.5.2\n8月4日\n1.首页账单新增详细模式\n2.新增「收支对比」桑基图，直观展示收入来源与支出去向的资金流向。\n3.统计「支出/收入数据」新增环比、同比、同期对比，支持详细/简洁一键切换。\n4.新增锁屏小组件\n5.修复一些已知bug\n2.5.1\n7月10日\n1.手动记账标签选择交互优化\n2.附件多图滑动预览\n3.自动记账识别优化\n2.5.0\n6月16日\n1.手动记账标签选择交互优化\n2.附件多图滑动预览\n3.自动记账识别优化\n2.4.9\n6月15日\n1.自动记账弹窗深色模式适配\n2.修复一些已知bug\n2.4.8\n6月2日\n1.自动记账、语音记账快捷指令改版\n2.理财页面新增搜索\n3.修复一些已知问题\n2.4.7\n5月28日\n1.适配支付宝新的导出格式\n2.修复一些已知bug\n2.4.6\n5月20日\n1.优化智能记账识别词\n2.修复一些已知bug\n2.4.5\n5月7日\n1.新增快捷指令语音记账\n2.智能记账、截图导入等的识别算法优化\n3.修复一些已知bug\n2.4.4\n4月22日\n1.账户页右上角更多新增账户搜索功能\n2.账户页右上角更多新增定期存款汇总页\n3.统计饼图支持横屏全屏查看\n4.饼图全屏页支持点击扇区直接查看对应账单明细\n5.部分页面交互优化\n6.修复一些已知bug\n2.4.3\n4月5日\n1.新增预算小组件（小/中尺寸）\n2.统计页交互优化\n3.理财账户页面显示重构\n4.优化WebDAV、iCloud 备份\n5.优化稳定性，修复闪退问题\n2.4.2\n3月30日\n1.导出新增zip导出方式\n2.新增黄金走势小卡片\n3.分类管理新增快捷删除分类\n4.月/年统计右上角新增消费分析\n5.修复一些已知bug\n2.4.1\n3月19日\n1.首页右上角新增AI截图识别 \n2.新增周收支桌面小组件 \n3.修复一些已知bug\n2.4.0\n3月5日\n1.新增消费排行、资产走势数据小卡片\n2.分类、账户等图标支持在线搜索\n3.自动记账部分场景识别优化\n4.修复一些已知bug\n2.3.9\n2月4日\n1.「我的」新增实用工具，含分账群组（AA分账）、汇率、金价、油价、房贷、个税、提前退休等 19 个工具；\n2.快捷指令豆包、千问「导入AI识别账单」支持记还款、转账、退款（需下载更换新的快捷指令）；\n3.Mac （ipad端）新增本地 MCP，AI 助手可以直接查账、记账；\n4.报销差额、退款差额、余额补齐生成前可以预览，并修改分类、备注、账本、标签；\n5.统计「更多信息」里的转账、借贷、报销、退款、优惠可以点开看明细；\n6.周期记账支持复制周期；\n7.新建账户新增数字人民币、借呗、余额宝等预设类型；\n8.修复一些已知bug；\n更多\n版本 2.6.3\n5天前\nApp 隐私\nApp 隐私\n开发者“\n泽天 胡\n”已表明该 App 的隐私规范可能包括下述数据处理方式。此信息未经 Apple 验证。更多相关信息，请参阅\n开发者隐私政策\n。\n为帮助你进一步理解开发者的回应，请参阅\n隐私定义和示例\n。\n隐私规范可能因你使用的功能或你的年龄等因素而异。\n进一步了解\n与你关联的数据\n开发者可能会收集以下与你的身份关联的数据，并用于以下目的：\nApp 功能\n联系信息\n电子邮件地址\n未与你关联的数据\n开发者可能会收集以下不会与你的身份关联的数据，并用于以下目的：\nApp 功能\n诊断\n崩溃数据\n其他目的\n位置\n精确位置\n开发者“\n泽天 胡\n”已表明该 App 的隐私规范可能包括下述数据处理方式。更多相关信息，请参阅\n开发者隐私政策\n。\n与你关联的数据\n开发者可能会收集以下数据，且数据与你的身份关联：\n联系信息\n未与你关联的数据\n开发者可能会收集以下数据，但数据不会关联你的身份：\n位置\n诊断\n隐私规范可能因你使用的功能或你的年龄等因素而异。\n进一步了解\n辅助功能\n开发者尚未表明此 App 支持哪些辅助功能。\n进一步了解\n信息\n提供者\n泽天 胡\n大小\n77.9 MB\n类别\n财务\n兼容性\n设备需装有 iOS 15.0 或更高版本。\niPhone\n设备需装有 iOS 15.0 或更高版本。\niPad\n设备需装有 iPadOS 15.0 或更高版本。\niPod touch\n设备需装有 iOS 15.0 或更高版本。\nMac\n需要 macOS 12.0 或更高版本以及装有 Apple M1 或更高版本芯片的 Mac。\nApple Vision\n设备需装有 visionOS 1.0 或更高版本。\n语言\n简体中文\n年龄分级\n4+\n4+\n了解更多\nApp内购买\n是\n一木记账月费高级会员\n¥9.90\n一木永久高级会员\n¥116.00\n一木年费高级会员\n¥53.00\n进一步了解\n版权\n© 2021 huztetian\n隐私政策\n更多来自\"泽天 胡\"的 App\n查看\n一木笔记\n轻如便签，强如文档，连成知识库\n查看\n一木记物-物品管理记录收纳清单保质期过期提醒\n保修期·会员到期·日均成本·二手估值·资产统计·库存\n查看\n一木宝宝-宝宝喂养记录与育儿日记\n喂奶睡眠尿布记录·生长曲线·疫苗接种·亲友共享\n查看\n一木百宝箱\n高效实用工具箱\n你可能还喜欢\n查看\n钱迹记账-无广告 AI 自动记账 & 预算 & 资产管理\n简洁纯粹，随手记账，多人记账，存钱计划\n查看\n木木记账-AI自动记账超方便\n为记账而生，让钱、物与资产管理自由又简单\n查看\n小青账记账-无广告存钱记账本购物清单\n记账-无广告财务自由的第一步-存钱记账软件攒钱\n查看\nCookie 记账\n智能自动记账，轻松记录支出与收入。\n查看\nEMMO小账本 - 超宝藏安全的记账存金方式\n记账，攒金，精致又简单\n查看\niCost记账-快速简洁好用的记账理财助手&记账软件\n随手记账，让您越记越有钱\n查看\n青子记账 - AI 记账, 快速语音记一笔\nAI 智能记账，记账更快更简单\n查看\n懒猫存钱 - 智能语音自动记账真便捷\n简洁可爱，富有的生活从存钱记账开始\n查看\n薄荷记账 - 自动记账\n自动记账，共同记账，投资记账\n查看\n图图记账-简洁优雅的随手记账工具\n纯净无广告，助你轻松养成记账好习惯丨自动记账、存钱计划、预算\n选择国家或地区\n非洲、中东和印度\n查看全部\nAlgeria\nAngola\nArmenia\nAzerbaijan\nBahrain\nBenin\nBotswana\nBurkina Faso\nCameroun\nCape Verde\nChad\nCôte d’Ivoire\nCongo, The Democratic Republic Of The\nEgypt\nEswatini\nGabon\nGambia\nGhana\nGuinea-Bissau\nIndia\nIraq\nIsrael\nJordan\nKenya\nKuwait\nLebanon\nLiberia\nLibya\nMadagascar\nMalawi\nMali\nMauritania\nMauritius\nMorocco\nMozambique\nNamibia\nNiger (English)\nNigeria\nOman\nQatar\nCongo, Republic of\nRwanda\nSão Tomé and Príncipe\nSaudi Arabia\nSenegal\nSeychelles\nSierra Leone\nSouth Africa\nSri Lanka\nTajikistan\nTanzania, United Republic Of\nTunisia\nTurkmenistan\nUnited Arab Emirates\nUganda\nYemen\nZambia\nZimbabwe\n亚太地区\n查看全部\nAfghanistan\nAustralia\nBhutan\nBrunei Darussalam\nCambodia\n中国大陆\nFiji\n香港\nIndonesia (English)\n日本\nKazakhstan\n대한민국\nKyrgyzstan\nLao People's Democratic Republic\n澳門\nMalaysia (English)\nMaldives\nMicronesia, Federated States of\nMongolia\nMyanmar\nNauru\nNepal\nNew Zealand\nPakistan\nPalau\nPapua New Guinea\nPhilippines\nSingapore\nSolomon Islands\n台灣\nThailand\nTonga\nTurkmenistan\nUzbekistan\nVanuatu\nVietnam\n欧洲\n查看全部\nAlbania\nArmenia\nÖsterreich\nBelarus\nBelgium\nBosnia and Herzegovina\nBulgaria\nCroatia\nCyprus\nCzechia\nDenmark\nEstonia\nFinland\nFrance (Français)\nGeorgia\nDeutschland\nGreece\nHungary\nIceland\nIreland\nItalia\nKosovo\nLatvia\nLithuania\nLuxembourg (English)\nMalta\nMoldova, Republic Of\nMontenegro\nNederland\nNorth Macedonia\nNorway\nPoland\nPortugal (Português)\nRomania\nРоссия\nSerbia\nSlovakia\nSlovenia\nEspaña\nSverige\nSchweiz\nTürkiye (English)\nUkraine\nUnited Kingdom\n拉丁美洲和加勒比海地区\n查看全部\nAnguilla\nAntigua and Barbuda\nArgentina (Español)\nBahamas\nBarbados\nBelize\nBermuda\nBolivia (Español)\nBrasil\nVirgin Islands, British\nCayman Islands\nChile (Español)\nColombia (Español)\nCosta Rica (Español)\nDominica\nRepública Dominicana\nEcuador (Español)\nEl Salvador (Español)\nGrenada\nGuatemala (Español)\nGuyana\nHonduras (Español)\nJamaica\nMéxico\nMontserrat\nNicaragua (Español)\nPanamá\nParaguay (Español)\nPerú\nSt. Kitts and Nevis\nSaint Lucia\nSt. Vincent and The Grenadines\nSuriname\nTrinidad and Tobago\nTurks and Caicos\nUruguay (English)\nVenezuela (Español)\n美国和加拿大\n查看全部\nCanada (English)\nCanada (Français)\nUnited States\nEstados Unidos (Español México)\nالولايات المتحدة\nСША\n美国 (简体中文)\nÉtats-Unis (Français France)\n미국\nEstados Unidos (Português Brasil)\nHoa Kỳ\n美國 (繁體中文台灣)\nCopyright © 2026\nApple Inc.\n保留所有权利。\n互联网服务条款\nApp Store 与隐私\nCookie 警告\n支持",
+    "links": [
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/games"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/apps"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/ipad/today"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/mac/discover"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/vision/apps-and-games"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/watch/apps-and-games"
+      },
+      {
+        "text": "",
+        "href": "#productRatings"
+      },
+      {
+        "text": "",
+        "href": "#information"
+      },
+      {
+        "text": "",
+        "href": "#information"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/developer/%E6%B3%BD%E5%A4%A9-%E8%83%A1/id1572962963?platform=iphone"
+      },
+      {
+        "text": "",
+        "href": "#information"
+      },
+      {
+        "text": "",
+        "href": "#information"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/1572969723?see-all=reviews&platform=iphone"
+      },
+      {
+        "text": "",
+        "href": "#"
+      },
+      {
+        "text": "",
+        "href": "http://www.yimuapp.com/policy.html"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1539235847"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1538632801"
+      },
+      {
+        "text": "",
+        "href": "http://www.yimuapp.com/policy.html"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1538632801"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/story/id1814164299"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1825160725"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1436214772"
+      },
+      {
+        "text": "",
+        "href": "http://www.yimuapp.com/policy.html"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/developer/%E6%B3%BD%E5%A4%A9-%E8%83%A1/id1572962963"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E4%B8%80%E6%9C%A8%E7%AC%94%E8%AE%B0/id6806590347"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E4%B8%80%E6%9C%A8%E8%AE%B0%E7%89%A9-%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86%E8%AE%B0%E5%BD%95%E6%94%B6%E7%BA%B3%E6%B8%85%E5%8D%95%E4%BF%9D%E8%B4%A8%E6%9C%9F%E8%BF%87%E6%9C%9F%E6%8F%90%E9%86%92/id6747106968"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E4%B8%80%E6%9C%A8%E5%AE%9D%E5%AE%9D-%E5%AE%9D%E5%AE%9D%E5%96%82%E5%85%BB%E8%AE%B0%E5%BD%95%E4%B8%8E%E8%82%B2%E5%84%BF%E6%97%A5%E8%AE%B0/id6760517412"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E4%B8%80%E6%9C%A8%E7%99%BE%E5%AE%9D%E7%AE%B1/id6761983084"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/1572969723?see-all=customers-also-bought-apps&platform=iphone"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E9%92%B1%E8%BF%B9%E8%AE%B0%E8%B4%A6-%E6%97%A0%E5%B9%BF%E5%91%8A-ai-%E8%87%AA%E5%8A%A8%E8%AE%B0%E8%B4%A6-%E9%A2%84%E7%AE%97-%E8%B5%84%E4%BA%A7%E7%AE%A1%E7%90%86/id1473785373"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E6%9C%A8%E6%9C%A8%E8%AE%B0%E8%B4%A6-ai%E8%87%AA%E5%8A%A8%E8%AE%B0%E8%B4%A6%E8%B6%85%E6%96%B9%E4%BE%BF/id1575499823"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E5%B0%8F%E9%9D%92%E8%B4%A6%E8%AE%B0%E8%B4%A6-%E6%97%A0%E5%B9%BF%E5%91%8A%E5%AD%98%E9%92%B1%E8%AE%B0%E8%B4%A6%E6%9C%AC%E8%B4%AD%E7%89%A9%E6%B8%85%E5%8D%95/id1565700187"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/cookie-%E8%AE%B0%E8%B4%A6/id1559943673"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/emmo%E5%B0%8F%E8%B4%A6%E6%9C%AC-%E8%B6%85%E5%AE%9D%E8%97%8F%E5%AE%89%E5%85%A8%E7%9A%84%E8%AE%B0%E8%B4%A6%E5%AD%98%E9%87%91%E6%96%B9%E5%BC%8F/id1572051209"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/icost%E8%AE%B0%E8%B4%A6-%E5%BF%AB%E9%80%9F%E7%AE%80%E6%B4%81%E5%A5%BD%E7%94%A8%E7%9A%84%E8%AE%B0%E8%B4%A6%E7%90%86%E8%B4%A2%E5%8A%A9%E6%89%8B-%E8%AE%B0%E8%B4%A6%E8%BD%AF%E4%BB%B6/id1484262528"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E9%9D%92%E5%AD%90%E8%AE%B0%E8%B4%A6-ai-%E8%AE%B0%E8%B4%A6-%E5%BF%AB%E9%80%9F%E8%AF%AD%E9%9F%B3%E8%AE%B0%E4%B8%80%E7%AC%94/id1498299276"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E6%87%92%E7%8C%AB%E5%AD%98%E9%92%B1-%E6%99%BA%E8%83%BD%E8%AF%AD%E9%9F%B3%E8%87%AA%E5%8A%A8%E8%AE%B0%E8%B4%A6%E7%9C%9F%E4%BE%BF%E6%8D%B7/id1521979672"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E8%96%84%E8%8D%B7%E8%AE%B0%E8%B4%A6-%E8%87%AA%E5%8A%A8%E8%AE%B0%E8%B4%A6/id1613127475"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E5%9B%BE%E5%9B%BE%E8%AE%B0%E8%B4%A6-%E7%AE%80%E6%B4%81%E4%BC%98%E9%9B%85%E7%9A%84%E9%9A%8F%E6%89%8B%E8%AE%B0%E8%B4%A6%E5%B7%A5%E5%85%B7/id1546356856"
+      },
+      {
+        "text": "",
+        "href": "/dz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ao/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/am/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/az/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bh/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bj/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bf/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/td/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ci/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cd/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/eg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ga/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gh/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/in/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/iq/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/il/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/jo/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ke/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ly/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ml/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ma/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/na/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ne/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ng/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/om/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/qa/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/rw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/st/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sa/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/za/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tj/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ae/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ug/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ye/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/zm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/zw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/af/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/au/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kh/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fj/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/id/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/jp/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/la/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mo/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/my/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/nr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/np/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/nz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ph/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/th/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/to/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/uz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/al/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/am/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/at/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/by/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/be/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ba/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cy/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/dk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ee/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fi/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ge/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/de/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/is/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ie/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/it/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/xk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/md/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/me/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/nl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/no/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ro/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ru/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/rs/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/si/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/es/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/se/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ch/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ua/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ai/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ag/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ar/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bs/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bo/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/br/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ky/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/co/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/dm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/do/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ec/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gd/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gy/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/jm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mx/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ms/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ni/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pa/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/py/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pe/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/uy/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ve/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ca/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ca/iphone/today?l=fr-CA"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=es-MX"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=ar"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=ru"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=zh-Hans-CN"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=fr-FR"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=ko"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=pt-BR"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=vi"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=zh-Hant-TW"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com.cn"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com.cn/legal/internet-services/"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com/legal/privacy/data/zh-cn/app-store/"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com/legal/privacy/szh/cookies/"
+      },
+      {
+        "text": "",
+        "href": "https://support.apple.com/zh-cn/billing"
+      }
+    ]
+  },
+  {
+    "url": "https://apps.apple.com/cn/app/id1484262528",
+    "final_url": "https://apps.apple.com/cn/app/icost%E8%AE%B0%E8%B4%A6-%E5%BF%AB%E9%80%9F%E7%AE%80%E6%B4%81%E5%A5%BD%E7%94%A8%E7%9A%84%E8%AE%B0%E8%B4%A6%E7%90%86%E8%B4%A2%E5%8A%A9%E6%89%8B-%E8%AE%B0%E8%B4%A6%E8%BD%AF%E4%BB%B6/id1484262528",
+    "text": "‎iCost记账-快速简洁好用的记账理财助手&记账软件 App - App Store\n搜索\nToday\n游戏\nApp\n平台\niPhone\niPad\nMac\nVision\nWatch\niCost记账-快速简洁好用的记账理财助手&记账软件\n随手记账，让您越记越有钱\n免费 · App 内购买\n分享\n12万个评分\n4.9\n年龄分级\n4+\n岁\n排行榜\n#41\n财务\n开发者\nGuangzhou Quji Technology Co., Ltd.\n语言\nZH\n+ 2 种语言\n大小\n104.6\nMB\niPhone、iPad、Mac、Apple Watch\n# AppStore 编辑推荐\n# AppStore 热搜推荐\n\n感谢您的喜欢，如果您认同我们的方向，又或者认可我们的努力，请帮助我们将 iCost 推广出去。感激不尽。  \n如果使用过程中出现任何问题，可以发送邮件到 feedback@quji.tech 进行反馈，您的每一个建议都会得到慎重的考虑。\n\n【简介】\n\niCost 是一款简洁高效的记账软件。旨在提高您日常生活中记账的效率，帮助您更轻松的管理财务状况和养成健康的消费习惯。\n我们承诺不会使用您的数据。\n\n【功能介绍】\n\n- 快速记账：极简的操作流程，可高效完成每一笔记账操作；\n- 分类管理：支持二级分类，可自定义添加和修改记账分类，丰富多样；\n- 资产管理：提供多种资产类型，支持资产添加/隐藏/归档/排序，方便您轻松掌握财务状况；\n- 图表分析：支持多种维度的账单统计，各类趋势了如指掌；\n- 数据备份：全自动 iCloud 云端备份，保护您记账数据的安全；\n- 账单导出：支持导出记账数据，便于 Excel 编辑；\n- 账单导入：支持 30+ 记账平台的数据导入，方便您迁移数据；\n- 截图导入：支持导入支付宝/微信/云闪付的账单列表页截屏进行记账，快速方便；\n- 主题模式：支持深色模式；\n- 小组件：支持多种样式的锁屏小组件和桌面小组件；\n- 收支日历：支持快速查看每天的收支数据，一目了然；\n- 预算管理：支持按周/按月/按年设置总预算和分类预算，合理规划消费场景；\n- 隐私保护：支持 FaceID/TouchID/数字密码解锁，保护记账安全；\n- 秒开模式：开启程序时，支持同时打开记账页面；\n- URL Scheme API 扩展：支持短链创建账单进行记账；\n- 模板快捷记账：支持将常用账单创建为模板，记账时可使用模板快速进行记账；\n- 退款关联：对消费账单进行退款记录，支持多次退款关联；\n- 报销管理：记账时支持将账单标记为待报销，方便每月报销；\n- 多账本：针对不同场景可创建多个账本进行记账，支持账本修改/复制/归档；\n- 多币种：记账时支持 50+ 币种；\n- 记账图片：记账时支持添加账单图片；\n- 记账位置：记账时支持添加位置信息；\n- 周期入账：对重复性账单，支持自动定期记账；\n- 消费分期：购买商品后，支持对消费账单进行分期管理；\n- 账单分期：信用账户出账后，支持对账单金额进行分期管理；\n- 资产对账：记账完成后，资产详情里这笔账单支持显示对应的账户余额，方便对账；\n- 存钱功能：支持灵活存钱/定额存钱等打卡记账功能；\n- 记账标签：记账时支持设置多个标签，方便管理和筛选账单；\n- 组合付款：支持选择多个账户组合付款，灵活记账；\n- 智能记账：借助快捷指令进行智能记账，支持截屏/文本/语音的记账模式，高效便捷；\n- 批量操作：支持账单批量修改账本/账户/分类/备注等记账属性；\n- 账单搜索：支持多个条件搜索账单，可按时间/金额/账本/账户/标签等方式筛选账单；\n\n【用户协议/隐私政策】\n\n用户协议：https://help.icostapp.com/guide/law/term.html\n隐私政策：https://help.icostapp.com/guide/law/privacy.html\n更多\n评分及评论\n4.9\n满分 5 分\n12万 个评分\n界面简洁，使用感很好\n2021/01/29\n妮妮的小宠物\n很喜欢你们这个轻量感的产品，没有冗余功能和花哨的界面，想继续体验下去。但是我我有个疑问是否能支持微信账号登录？担心换手机后数据不能同步，尤其是保持记账习惯以后数据不能迁移和跟随，望解答谢谢\n开发者回复\n您好，感谢您的使用。因为我们是将用户的记账数据都保存在用户自己的iCloud里，为了隐私安全，我们不会使用微信登陆这种方式。您可以保持iCloud登陆，并开启备份和通知功能，应用就会自动备份。换手机或者重装都可以恢复数据。\n界面简洁，使用感很好\n2021/01/29\n妮妮的小宠物\n很喜欢你们这个轻量感的产品，没有冗余功能和花哨的界面，想继续体验下去。但是我我有个疑问是否能支持微信账号登录？担心换手机后数据不能同步，尤其是保持记账习惯以后数据不能迁移和跟随，望解答谢谢\n开发者回复\n2021/01/31\n您好，感谢您的使用。因为我们是将用户的记账数据都保存在用户自己的iCloud里，为了隐私安全，我们不会使用微信登陆这种方式。您可以保持iCloud登陆，并开启备份和通知功能，应用就会自动备份。换手机或者重装都可以恢复数据。\n软件很棒！一点小建议\n2021/02/05\n林时余\n希望可以在添加收入支出后总资产自动变更这样的话我会更清楚我还有多少钱这个功能的更新可以采纳一下吗翻了评论发现有的用户与我有同样的需求如果为了避免问题的话可不可以对这个新功能选择性实施 即需要这个功能的用户选择采用 这样会不会解决你们的顾虑～希望可以采纳 谢谢🙏\n开发者回复\n感谢您的支持！现在操作支出收入转账，对应的账户余额都能实现自动更新。账户里的修改余额是类似重置的操作，如果支出或收入选择的时间在修改余额操作前，将不影响账户余额。建议您先操作账单的记录，再修改账户余额（如果有需要的话）。任何问题都可以发送邮件给我们，我们的邮箱是gostraight_tech@outlook.com。\n软件很棒！一点小建议\n2021/02/05\n林时余\n希望可以在添加收入支出后总资产自动变更这样的话我会更清楚我还有多少钱这个功能的更新可以采纳一下吗翻了评论发现有的用户与我有同样的需求如果为了避免问题的话可不可以对这个新功能选择性实施 即需要这个功能的用户选择采用 这样会不会解决你们的顾虑～希望可以采纳 谢谢🙏\n开发者回复\n2021/02/07\n感谢您的支持！现在操作支出收入转账，对应的账户余额都能实现自动更新。账户里的修改余额是类似重置的操作，如果支出或收入选择的时间在修改余额操作前，将不影响账户余额。建议您先操作账单的记录，再修改账户余额（如果有需要的话）。任何问题都可以发送邮件给我们，我们的邮箱是gostraight_tech@outlook.com。\n个人非常喜欢\n2020/02/22\n我们一起来讲道理\n首先是没有广告，良心。第二，是简单，逻辑足够简单，但非常清晰，不增加学习研究的成本，作为大多数人用，首先就是让大家顺手就记账了，而不是觉得好麻烦啊算了不打开了！我花了几十块买的国外一款就是这样，躺在那里几年了也没有去用，因为花了钱还舍不得删掉\n开发者回复\n谢谢支持～\n个人非常喜欢\n2020/02/22\n我们一起来讲道理\n首先是没有广告，良心。第二，是简单，逻辑足够简单，但非常清晰，不增加学习研究的成本，作为大多数人用，首先就是让大家顺手就记账了，而不是觉得好麻烦啊算了不打开了！我花了几十块买的国外一款就是这样，躺在那里几年了也没有去用，因为花了钱还舍不得删掉\n开发者回复\n2020/05/14\n谢谢支持～\n都很棒啦但有些小细节希望可以完善\n2021/03/01\nLandy Safair\n界面很简洁，账户管理方式也很不错，但是希望可以加入调整每月开始日期的选项来解决发薪日不同的问题\n开发者回复\n感谢支持，下版就会支持这个功能啦～\n都很棒啦但有些小细节希望可以完善\n2021/03/01\nLandy Safair\n界面很简洁，账户管理方式也很不错，但是希望可以加入调整每月开始日期的选项来解决发薪日不同的问题\n开发者回复\n2021/03/02\n感谢支持，下版就会支持这个功能啦～\n新功能\n版本历史记录\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n修复：\n\n1. 修复修改退款/报销账单后，账单的汇率会发生变动的问题；\n2. 修复迁移分类后，关联的退款账单分类偶现无法同步更新的问题；\n3. 修复在帮助与反馈中清除账单数据时，部分转账账单无法正确删除的问题；\n4. 修复语音快记识别图片时，文字阅读顺序偶现异常导致识别错误的问题；\n5. 修复在记账页面使用 Apple Pencil 手写输入时间时偶现无法识别的问题；\n6. 修复在 iOS 26 下存钱详情页导航栏及部分页面布局异常的问题；\n7. 修复在部分系统版本下，开启粗体后账本名称显示不全的问题；\n8. 修复在备份与恢复页面中，部分新设备的设备名称显示异常的问题；\n9. 修复连续点击头像时，设置页面重复打开的问题；\n10. 修复在部分系统版本下，账单导出偶现无法选择文件储存位置的问题。\n4.7.2\n11月19日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n优化：\n1. 分类支持批量编辑；\n2. 存钱项目图标支持自定义上传图片；\n3. 周期管理页面支持长按拖动排序。\n\n修复：\n1. 修复已报销统计未扣除退款金额的计算问题；\n2. 修复在记账页面，切换账户后记录账单偶现汇率错误的问题；\n3. 修复头像上传后偶现清晰度不足的问题；\n4. 修复修改金额的键盘偶现异常错位的问题；\n5. 修复搜索页面的账单搜索条数偶现统计错误的问题；\n6. 修复存钱计划的进度条进度偶现计算错误的问题。\n4.7.1\n10月3日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n优化：\n\n1. 分类统计图标颜色支持跟随饼图或自定义配色；\n2. 支持使用微信或邮箱登录。\n\n修复：\n\n1. 修复在复制转账账单时，手续费和优惠的不计收支属性未保留的问题；\n2. 修复小组件结余偶现显示异常的问题；\n3. 修复分类修改时，输入自定义颜色值偶现无法生效的问题；\n4. 修复在账户详情页，批量修改账单的账户属性时偶现修改错误的问题；\n5. 修复在备份列表页面，右上角的更多按钮在部分系统上偶现无法点击的问题。\n4.7.0\n8月16日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n修复：\n1. 修复模板记账长按偶现无法唤起的问题；\n2. 修复资产详情页面侧滑之后，复制或删除账单时偶现崩溃的问题。\n4.6.3\n6月21日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n优化：\n\n1. 在个性化中增加「保留搜索筛选条件」的选项，开启后可缓存搜索条件；\n2. 支持更多分类图标；\n3. 支持更多银行和货币。\n\n修复：\n\n1. 修复预算结转中多次修改默认预算后偶现金额异常的问题；\n2. 修复「不计入预算」的二级分类金额仍被计入一级分类支出的问题；\n3. 修复多币种账本下待报销总额、批量金额计算偶现不准的问题；\n4. 修复取消报销时偶现未正确恢复原始退款记录的问题；\n5. 修复存钱计划\"重新存入\"时偶现丢失转账信息的问题；\n6. 修复记账模板中手续费标签显示异常的问题；\n7. 修复账单导入时因字段变化导致的兼容问题；\n8. 修复批量编辑过程中的统计金额，没有根据货币信息实时换算的问题；\n9. 修复在 iPadOS26.4 上，选择时间时无法直接使用键盘输入的问题。\n4.6.2\n6月5日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n优化：\n1. 账户支持归属到多个账本；\n2. 语音快记功能优化语音输入的准确度；\n3. 支持支付宝小荷包账单导入；\n4. 支持更多货币。\n\n修复：\n1. 修复预算结转金额偶现计算错误的问题；\n2. 修复预算可用金额为零时偶现显示为超支的问题；\n3. 修复删除账户时关联的转账账单偶现未正确清理的问题；\n4. 修复分类查看账单时出现报销收入的问题；\n5. 修复删除含已归档二级分类的一级分类时偶现异常的问题。\n4.6.1\n4月11日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 支持语音快记功能（需要在设置页面开启）;\n2. 支持分类图标分享和导入。\n\n优化：\n1. 批量选择状态下，补充账单的支出和收入金额统计；\n2. 支持更多货币。\n\n修复：\n1. 修复在iPad上偶现数字键盘无法弹出的问题；\n2. 修复账本首页高度计算偶现异常的问题；\n3. 修复设置预算结转后小组件金额计算偶现错误的问题。\n4.6.0\n2月15日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 支持预算结转；\n2. 支持分类图标分享和导入。\n\n优化：\n1. 智能截图记账支持识别优惠金额；\n2. 智能截图记账支持仅识别二级分类；\n3. 智能截图记账支持在没识别到账户时指定默认账户；\n4. 增加更多导入来源和分类图标。\n\n修复：\n1. 修复快捷指令记录转账账单时时间异常的问题；\n2. 修复云闪付更新导致的截图导入偶现失败的问题。\n4.5.1\n1月27日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 支持预算结转；\n2. 支持分类图标分享和导入。\n\n优化：\n1. 智能截图记账支持识别优惠金额；\n2. 智能截图记账支持仅识别二级分类；\n3. 智能截图记账支持在没识别到账户时指定默认账户；\n4. 增加更多导入来源和分类图标。\n\n修复：\n1. 修复快捷指令记录转账账单时时间异常的问题；\n2. 修复云闪付更新导致的截图导入偶现失败的问题。\n4.5.0\n1月25日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 新增2025年年度总结。\n\n修复：\n1. 修复支付宝账单导入偶现崩溃的问题；\n2. 修复账单导入偶现金额数字异常的问题；\n3. 修复账本首页批量编辑面板弹出偶现失败的问题；\n4. 修复云闪付更新导致的截图导入失败的问题；\n5. 修复快捷指令记录转账账单修时修改时间偶现失败的问题；\n6. 修复首页tab长按记账按钮偶现无法弹出模板页面的问题。\n4.4.7\n1月2日\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n优化：\n1. 账单导出时支持仅导出报销账单；\n2. 支持分期创建等系统图标的修改。\n\n修复：\n1. 修复记账小票切换时间时界面偶现异常的问题；\n2. 修复标签排序时偶现动画异常的问题；\n3. 修复模板列表界面偶现异常的问题；\n4. 修复快捷指令支出账单选择账户时出现了贷款账户的问题。\n4.4.6\n2025/11/27\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n修复：\n1. 修复收支日历偶现卡顿的问题；\n2. 修复通过快捷指令跳转app时偶现白屏的问题；\n3. 修复资产排序偶现异常的问题。\n\n=== 最近更新 ===\n\n新增：\n1. 适配 iOS26 液态玻璃样式；\n2. 资产支持自定义分组；\n3. 新增记账小票分享;\n4. 在 iOS26 上，首页底栏支持将记账按钮切换为独立按钮模式。\n\n优化：\n1. 优化了切换为橙色支出蓝色收入时饼图的收支颜色；\n2. 智能截图记账支持仅识别支出/收入；\n3. 账单汇总支持显示结余颜色；\n4. 收支日历支持筛选多个账本。\n\n修复：\n1. 修复资产详情页偶现卡顿的问题；\n2. 修复设置页面，切换图片清晰度偶现失败的问题；\n3. 修复报销账单有退款金额时，未出账单没有减去退款金额的问题；\n4. 修复当分类名字设置为货币符号时，偶现显示错误的问题；\n5. 修复在 iOS26 系统设置中开启“降低透明度”时，界面偶现显示异常的问题；\n6. 修复 iOS26.1 上页面跳转过程中偶现异常动画的问题。\n4.4.5\n2025/11/10\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 新增记账小票分享。\n\n优化：\n1. 记账日历支持筛选多个账本。\n\n修复：\n1. 修复 iOS26.1 上页面跳转过程中偶现异常动画的问题。\n\n=== 最近更新 ===\n\n新增：\n1. 适配 iOS26 液态玻璃样式；\n2. 资产支持自定义分组；\n3. 在 iOS26 上，首页底栏支持将记账按钮切换为独立按钮模式。\n\n优化：\n1. 优化了切换为橙色支出蓝色收入时饼图的收支颜色；\n2. 智能截图记账支持仅识别支出/收入；\n3. 账单汇总支持显示结余颜色；\n4. 收支日历支持账本切换；\n5. 支持了更多银行和货币；\n6. 支持了更多分类图标。\n\n修复：\n1. 修复资产详情页偶现卡顿的问题；\n2. 修复设置页面，切换图片清晰度偶现失败的问题；\n3. 修复报销账单有退款金额时，未出账单没有减去退款金额的问题；\n4. 修复当分类名字设置为货币符号时，偶现显示错误的问题；\n5. 修复在 iOS26 系统设置中开启“降低透明度”时，界面偶现显示异常的问题。\n4.4.3\n2025/11/01\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 在 iOS26 上，首页底栏支持将记账按钮切换为独立按钮模式。\n\n修复： \n1. 修复在 iOS26 系统设置中开启“降低透明度”时，界面偶现显示异常的问题。\n\n=== 最近更新 ===\n\n新增：\n1. 适配 iOS26 液态玻璃样式；\n2. 资产支持自定义分组。\n\n优化：\n1. 优化了切换为橙色支出蓝色收入时饼图的收支颜色；\n2. 智能截图记账支持仅识别支出/收入；\n3. 账单汇总支持显示结余颜色；\n4. 收支日历支持账本切换；\n5. 支持了更多银行和货币；\n6. 支持了更多分类图标。\n\n修复：\n1. 修复资产详情页偶现卡顿的问题；\n2. 修复设置页面，切换图片清晰度偶现失败的问题；\n3. 修复报销账单有退款金额时，未出账单没有减去退款金额的问题；\n4. 修复当分类名字设置为货币符号时，偶现显示错误的问题。\n4.4.2\n2025/10/26\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 适配 iOS 26 液态玻璃样式；\n2. 资产支持自定义分组。\n\n优化：\n1. 优化了切换为橙色支出蓝色收入时饼图的收支颜色；\n2. 智能截图记账支持仅识别支出/收入；\n3. 账单汇总支持显示结余颜色；\n4. 收支日历支持账本切换；\n5. 支持了更多银行和货币；\n6. 支持了更多分类图标。\n\n修复：\n1. 修复资产详情页偶现卡顿的问题；\n2. 修复设置页面，切换图片清晰度偶现失败的问题；\n3. 修复报销账单有退款金额时，未出账单没有减去退款金额的问题；\n4. 修复当分类名字设置为货币符号时，偶现显示错误的问题。\n4.4.1\n2025/10/19\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 适配 iOS 26 液态玻璃样式；\n2. 资产支持自定义分组。\n\n优化：\n1. 优化了切换为橙色支出黄色收入时饼图的收支颜色；\n2. 智能截图记账支持仅识别支出/收入；\n3. 账单汇总支持显示结余颜色；\n4. 收支日历支持账本切换；\n5. 支持了更多银行和货币；\n6. 支持了更多分类图标。\n\n修复：\n1. 修复资产详情页偶现卡顿的问题；\n2. 修复设置页面，切换图片清晰度偶现失败的问题；\n3. 修复报销账单有退款金额时，未出账单没有减去退款金额的问题；\n4. 修复当分类名字设置为货币符号时，偶现显示错误的问题。\n4.4.0\n2025/10/18\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n优化：\n1. 支持更多银行和货币；\n2. 支持修改余额调整和账户创建的系统图标。\n\n修复：\n1. 修复存钱模块货币偶现显示问题；\n2. 修复在报销管理里搜索账单偶现失败的问题；\n3. 修复资产详情页面退款账单较多时偶现卡顿的问题；\n4. 修复导入账单时在预览页面标记账单为待报销后偶现导入失败的问题。\n4.3.4\n2025/08/25\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n优化：\n1. 支持更多银行和货币；\n2. 支持修改余额调整和账户创建的系统图标。\n\n修复：\n1. 修复存钱模块货币偶现显示问题；\n2. 修复在报销管理里搜索账单偶现失败的问题；\n3. 修复资产详情页面退款账单较多时偶现卡顿的问题；\n4. 修复导入账单时在预览页面标记账单为待报销后偶现导入失败的问题。\n4.3.3\n2025/08/23\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n修复：\n1. 修复微信导入偶现失败的问题。\n\n=== 近期更新 ===\n\n新增：\n1. 分类支持归档；\n2. 搜索账单时支持金额模糊搜索；\n3. 搜索账单时增加笔数汇总。\n\n优化：\n1. 智能截图记账选择货币时，支持使用账户币种；\n2. 智能截图记账自动识别账户时，如果没有识别到账户支持手动选择；\n3. 智能文本/语音记账支持自动识别收支属性。\n\n修复：\n1. 修复深色模式下，app图标显示异常的问题；\n2. 修复开启秒开模式时，点击模板小组件会重复弹出记账页面的问题；\n3. 修复批量修改账本偶现失败的问题；\n4. 修复在报销管理里搜索账单偶现失败的问题；\n5. 修复在导入预览页面删除账单偶现失败的问题。\n4.3.2\n2025/07/22\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n修复：\n1. 修复批量修改账本偶现失败的问题；\n2. 修复在报销管理里搜索账单偶现失败的问题；\n3. 修复在导入预览页面删除账单偶现失败的问题。\n\n=== 近期更新 ===\n\n新增：\n1. 分类支持归档；\n2. 搜索账单时支持金额模糊搜索；\n3. 搜索账单时增加笔数汇总。\n\n优化：\n1. 智能截图记账选择货币时，支持使用账户币种；\n2. 智能截图记账自动识别账户时，如果没有识别到账户支持手动选择；\n3. 智能文本/语音记账支持自动识别收支属性。\n\n修复：\n1. 修复深色模式下，app图标显示异常的问题；\n2. 修复开启秒开模式时，点击模板小组件会重复弹出记账页面的问题。\n4.3.1\n2025/07/17\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 分类支持归档；\n2. 搜索账单时支持金额模糊搜索；\n3. 搜索账单时增加笔数汇总。\n\n优化：\n1. 智能截图记账选择货币时，支持使用账户币种；\n2. 智能截图记账自动识别账户时，如果没有识别到账户支持手动选择；\n3. 智能文本/语音记账支持自动识别收支属性；\n4. 账单导入预览时，支持批量修改账本属性。\n\n修复：\n1. 修复深色模式下，app图标显示异常的问题；\n2. 修复开启秒开模式时，点击模板小组件会重复弹出记账页面的问题。\n4.3.0\n2025/07/10\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 分类统计支持环比金额显示。\n\n修复：\n1. 修复截图导入从相册分享图片到app时唤起失败的问题；\n2. 修复在记账页长按分类图标查看账单时，偶现账单显示错误的问题；\n3. 修复批量修改账单货币时，部分已报销账单变为待报销状态的问题；\n4. 修复iPad版本，账本首页的资产趋势图偶现金额显示错误的问题;\n5. 修复在iOS 26系统版本下，小组件背景显示异常的问题；\n6. 修复实时活动偶现黄色异常背景的问题。\n4.2.3\n2025/06/16\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n修复：\n1. 修复首页的收支配色显示错误的问题。\n\n=== 最近更新 ===\n\n新增：\n1. 系统类型图标支持修改；\n2. 增加更多分类图标。\n\n修复：\n1. 修复账单报销时偶现崩溃的问题；\n2. 修复部分彩色图标显示异常的问题；\n3. 修复部分本地化英文显示异常的问题；\n4. 修复iOS16以下截图记账分类显示偶现异常的问题。\n4.2.2\n2025/05/24\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 系统类型图标支持修改；\n2. 增加更多分类图标。\n\n修复：\n1. 修复账单报销时偶现崩溃的问题；\n2. 修复部分彩色图标显示异常的问题；\n3. 修复部分本地化英文显示异常的问题；\n4. 修复iOS16以下截图记账分类显示偶现异常的问题。\n4.2.1\n2025/05/23\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n新增：\n1. 账户新增可选择归属账本的选项（在资产设置中可开启）；\n2. 分类新增彩色图标样式。\n\n优化：\n1. 16.1以上智能截图记账支持自动识别收支属性；\n2. iPad 支持智能记账；\n3. 操作报销/退款入账时支持自定义汇率；\n4. 批量修改分类颜色时支持系统配色。\n\n修复：\n1. 修复账本排序偶现不生效的问题；\n2. 修复收支日历小组件偶现无法点击的问题。\n4.2.0\n2025/04/15\n感谢大家一直以来对 iCost 的支持~\n如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。\n\n修复：\n\n1. 修复修改退款/报销账单后，账单的汇率会发生变动的问题；\n2. 修复迁移分类后，关联的退款账单分类偶现无法同步更新的问题；\n3. 修复在帮助与反馈中清除账单数据时，部分转账账单无法正确删除的问题；\n4. 修复语音快记识别图片时，文字阅读顺序偶现异常导致识别错误的问题；\n5. 修复在记账页面使用 Apple Pencil 手写输入时间时偶现无法识别的问题；\n6. 修复在 iOS 26 下存钱详情页导航栏及部分页面布局异常的问题；\n7. 修复在部分系统版本下，开启粗体后账本名称显示不全的问题；\n8. 修复在备份与恢复页面中，部分新设备的设备名称显示异常的问题；\n9. 修复连续点击头像时，设置页面重复打开的问题；\n10. 修复在部分系统版本下，账单导出偶现无法选择文件储存位置的问题。\n更多\n版本 4.7.2\n11月19日\nApp 隐私\nApp 隐私\n开发者“\nGuangzhou Quji Technology Co., Ltd.\n”已表明该 App 的隐私规范可能包括下述数据处理方式。此信息未经 Apple 验证。更多相关信息，请参阅\n开发者隐私政策\n。\n为帮助你进一步理解开发者的回应，请参阅\n隐私定义和示例\n。\n隐私规范可能因你使用的功能或你的年龄等因素而异。\n进一步了解\n未与你关联的数据\n开发者可能会收集以下不会与你的身份关联的数据，并用于以下目的：\nApp 功能\n位置\n精确位置\n用户内容\n照片或视频\n诊断\n崩溃数据\n开发者“\nGuangzhou Quji Technology Co., Ltd.\n”已表明该 App 的隐私规范可能包括下述数据处理方式。更多相关信息，请参阅\n开发者隐私政策\n。\n未与你关联的数据\n开发者可能会收集以下数据，但数据不会关联你的身份：\n位置\n用户内容\n诊断\n隐私规范可能因你使用的功能或你的年龄等因素而异。\n进一步了解\n辅助功能\n开发者尚未表明此 App 支持哪些辅助功能。\n进一步了解\n信息\n大小\n104.6 MB\n类别\n财务\n兼容性\n设备需装有 iOS 13.0 或更高版本。\niPhone\n设备需装有 iOS 13.0 或更高版本。\niPad\n设备需装有 iPadOS 13.0 或更高版本。\niPod touch\n设备需装有 iOS 13.0 或更高版本。\nMac\n设备需装有 macOS 10.15 或更高版本。\nApple Watch\n设备需装有 watchOS 7.1 或更高版本。\n语言\n简体中文和另外2种\n简体中文、繁体中文、英语\n年龄分级\n4+\n4+\n了解更多\nApp内购买\n是\n会员资格（永久）\n¥60.00\n会员资格（永久）\n¥60.00\n高级会员资格（1 年）\n¥30.00\n高级会员资格（1 年）\n¥30.00\n订阅会员升级永久\n¥60.00\n进一步了解\n提供者\nGuangzhou Quji Technology Co., Ltd.\n名称或姓名\nGuangzhou Quji Technology Co., Ltd.\n统一社会信用代码\n91440106MACFP6RA9G\n版权\n©️2019 Guangzhou Quji Technology Co., Ltd.\n隐私政策\n支持\n家人共享\n“家人共享”启用后，部分 App 内购买项目和订阅可与家人共享群组共享。\n进一步了解\n更多来自\"Guangzhou Quji Technology Co., Ltd.\"的 App\n查看\niHabit  - 习惯养成与高效专注助手\n日常打卡，签到，时间管理和目标追踪\n你可能还喜欢\n查看\nCookie 记账\n智能自动记账，轻松记录支出与收入。\n查看\n木木记账-AI自动记账超方便\n为记账而生，让钱、物与资产管理自由又简单\n查看\nEMMO小账本 - 超宝藏安全的记账存金方式\n记账，攒金，精致又简单\n查看\n钱迹记账-无广告 AI 自动记账 & 预算 & 资产管理\n简洁纯粹，随手记账，多人记账，存钱计划\n查看\n小青账记账-无广告存钱记账本购物清单\n记账-无广告财务自由的第一步-存钱记账软件攒钱\n查看\n懒猫存钱 - 智能语音自动记账真便捷\n简洁可爱，富有的生活从存钱记账开始\n查看\n一木记账-智能语音记账\n专注效率无广告记账软件\n查看\n有数 - 个人物品记账与清册\n掌握消费 管理资产 精明记账\n查看\n喵喵记账-超可爱的萌宠记账app\n自动记账方便快捷\n查看\n图图记账-简洁优雅的随手记账工具\n纯净无广告，助你轻松养成记账好习惯丨自动记账、存钱计划、预算\n选择国家或地区\n非洲、中东和印度\n查看全部\nAlgeria\nAngola\nArmenia\nAzerbaijan\nBahrain\nBenin\nBotswana\nBurkina Faso\nCameroun\nCape Verde\nChad\nCôte d’Ivoire\nCongo, The Democratic Republic Of The\nEgypt\nEswatini\nGabon\nGambia\nGhana\nGuinea-Bissau\nIndia\nIraq\nIsrael\nJordan\nKenya\nKuwait\nLebanon\nLiberia\nLibya\nMadagascar\nMalawi\nMali\nMauritania\nMauritius\nMorocco\nMozambique\nNamibia\nNiger (English)\nNigeria\nOman\nQatar\nCongo, Republic of\nRwanda\nSão Tomé and Príncipe\nSaudi Arabia\nSenegal\nSeychelles\nSierra Leone\nSouth Africa\nSri Lanka\nTajikistan\nTanzania, United Republic Of\nTunisia\nTurkmenistan\nUnited Arab Emirates\nUganda\nYemen\nZambia\nZimbabwe\n亚太地区\n查看全部\nAfghanistan\nAustralia\nBhutan\nBrunei Darussalam\nCambodia\n中国大陆\nFiji\n香港\nIndonesia (English)\n日本\nKazakhstan\n대한민국\nKyrgyzstan\nLao People's Democratic Republic\n澳門\nMalaysia (English)\nMaldives\nMicronesia, Federated States of\nMongolia\nMyanmar\nNauru\nNepal\nNew Zealand\nPakistan\nPalau\nPapua New Guinea\nPhilippines\nSingapore\nSolomon Islands\n台灣\nThailand\nTonga\nTurkmenistan\nUzbekistan\nVanuatu\nVietnam\n欧洲\n查看全部\nAlbania\nArmenia\nÖsterreich\nBelarus\nBelgium\nBosnia and Herzegovina\nBulgaria\nCroatia\nCyprus\nCzechia\nDenmark\nEstonia\nFinland\nFrance (Français)\nGeorgia\nDeutschland\nGreece\nHungary\nIceland\nIreland\nItalia\nKosovo\nLatvia\nLithuania\nLuxembourg (English)\nMalta\nMoldova, Republic Of\nMontenegro\nNederland\nNorth Macedonia\nNorway\nPoland\nPortugal (Português)\nRomania\nРоссия\nSerbia\nSlovakia\nSlovenia\nEspaña\nSverige\nSchweiz\nTürkiye (English)\nUkraine\nUnited Kingdom\n拉丁美洲和加勒比海地区\n查看全部\nAnguilla\nAntigua and Barbuda\nArgentina (Español)\nBahamas\nBarbados\nBelize\nBermuda\nBolivia (Español)\nBrasil\nVirgin Islands, British\nCayman Islands\nChile (Español)\nColombia (Español)\nCosta Rica (Español)\nDominica\nRepública Dominicana\nEcuador (Español)\nEl Salvador (Español)\nGrenada\nGuatemala (Español)\nGuyana\nHonduras (Español)\nJamaica\nMéxico\nMontserrat\nNicaragua (Español)\nPanamá\nParaguay (Español)\nPerú\nSt. Kitts and Nevis\nSaint Lucia\nSt. Vincent and The Grenadines\nSuriname\nTrinidad and Tobago\nTurks and Caicos\nUruguay (English)\nVenezuela (Español)\n美国和加拿大\n查看全部\nCanada (English)\nCanada (Français)\nUnited States\nEstados Unidos (Español México)\nالولايات المتحدة\nСША\n美国 (简体中文)\nÉtats-Unis (Français France)\n미국\nEstados Unidos (Português Brasil)\nHoa Kỳ\n美國 (繁體中文台灣)\nCopyright © 2026\nApple Inc.\n保留所有权利。\n互联网服务条款\nApp Store 与隐私\nCookie 警告\n支持",
+    "links": [
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/games"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/apps"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/ipad/today"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/mac/discover"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/vision/apps-and-games"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/watch/apps-and-games"
+      },
+      {
+        "text": "",
+        "href": "#productRatings"
+      },
+      {
+        "text": "",
+        "href": "#information"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/charts/6015?chart=top-free"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/developer/guangzhou-quji-technology-co-ltd/id1484262527?platform=iphone"
+      },
+      {
+        "text": "",
+        "href": "#information"
+      },
+      {
+        "text": "",
+        "href": "#information"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/1484262528?see-all=reviews&platform=iphone"
+      },
+      {
+        "text": "",
+        "href": "#"
+      },
+      {
+        "text": "",
+        "href": "https://help.icostapp.com/guide/law/privacy.html"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1539235847"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1538632801"
+      },
+      {
+        "text": "",
+        "href": "https://help.icostapp.com/guide/law/privacy.html"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1538632801"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/story/id1814164299"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1825160725"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1436214772"
+      },
+      {
+        "text": "",
+        "href": "https://help.icostapp.com/guide/law/privacy.html"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/iphone/story/id1563279606"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/developer/guangzhou-quji-technology-co-ltd/id1484262527"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/ihabit-%E4%B9%A0%E6%83%AF%E5%85%BB%E6%88%90%E4%B8%8E%E9%AB%98%E6%95%88%E4%B8%93%E6%B3%A8%E5%8A%A9%E6%89%8B/id1621686268"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/1484262528?see-all=customers-also-bought-apps&platform=iphone"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/cookie-%E8%AE%B0%E8%B4%A6/id1559943673"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E6%9C%A8%E6%9C%A8%E8%AE%B0%E8%B4%A6-ai%E8%87%AA%E5%8A%A8%E8%AE%B0%E8%B4%A6%E8%B6%85%E6%96%B9%E4%BE%BF/id1575499823"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/emmo%E5%B0%8F%E8%B4%A6%E6%9C%AC-%E8%B6%85%E5%AE%9D%E8%97%8F%E5%AE%89%E5%85%A8%E7%9A%84%E8%AE%B0%E8%B4%A6%E5%AD%98%E9%87%91%E6%96%B9%E5%BC%8F/id1572051209"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E9%92%B1%E8%BF%B9%E8%AE%B0%E8%B4%A6-%E6%97%A0%E5%B9%BF%E5%91%8A-ai-%E8%87%AA%E5%8A%A8%E8%AE%B0%E8%B4%A6-%E9%A2%84%E7%AE%97-%E8%B5%84%E4%BA%A7%E7%AE%A1%E7%90%86/id1473785373"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E5%B0%8F%E9%9D%92%E8%B4%A6%E8%AE%B0%E8%B4%A6-%E6%97%A0%E5%B9%BF%E5%91%8A%E5%AD%98%E9%92%B1%E8%AE%B0%E8%B4%A6%E6%9C%AC%E8%B4%AD%E7%89%A9%E6%B8%85%E5%8D%95/id1565700187"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E6%87%92%E7%8C%AB%E5%AD%98%E9%92%B1-%E6%99%BA%E8%83%BD%E8%AF%AD%E9%9F%B3%E8%87%AA%E5%8A%A8%E8%AE%B0%E8%B4%A6%E7%9C%9F%E4%BE%BF%E6%8D%B7/id1521979672"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E4%B8%80%E6%9C%A8%E8%AE%B0%E8%B4%A6-%E6%99%BA%E8%83%BD%E8%AF%AD%E9%9F%B3%E8%AE%B0%E8%B4%A6/id1572969723"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E6%9C%89%E6%95%B0-%E4%B8%AA%E4%BA%BA%E7%89%A9%E5%93%81%E8%AE%B0%E8%B4%A6%E4%B8%8E%E6%B8%85%E5%86%8C/id6739918572"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E5%96%B5%E5%96%B5%E8%AE%B0%E8%B4%A6-%E8%B6%85%E5%8F%AF%E7%88%B1%E7%9A%84%E8%90%8C%E5%AE%A0%E8%AE%B0%E8%B4%A6app/id1483024444"
+      },
+      {
+        "text": "",
+        "href": "https://apps.apple.com/cn/app/%E5%9B%BE%E5%9B%BE%E8%AE%B0%E8%B4%A6-%E7%AE%80%E6%B4%81%E4%BC%98%E9%9B%85%E7%9A%84%E9%9A%8F%E6%89%8B%E8%AE%B0%E8%B4%A6%E5%B7%A5%E5%85%B7/id1546356856"
+      },
+      {
+        "text": "",
+        "href": "/dz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ao/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/am/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/az/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bh/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bj/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bf/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/td/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ci/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cd/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/eg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ga/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gh/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/in/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/iq/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/il/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/jo/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ke/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ly/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ml/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ma/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/na/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ne/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ng/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/om/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/qa/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/rw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/st/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sa/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/za/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tj/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ae/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ug/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ye/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/zm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/zw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/af/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/au/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kh/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fj/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/id/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/jp/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/la/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mo/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/my/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/nr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/np/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/nz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ph/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tw/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/th/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/to/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/uz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/al/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/am/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/at/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/by/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/be/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ba/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cy/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/dk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ee/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fi/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/fr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ge/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/de/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/is/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ie/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/it/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/xk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lu/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/md/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/me/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/nl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/no/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ro/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ru/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/rs/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sk/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/si/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/es/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/se/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ch/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ua/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ai/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ag/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ar/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bs/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bb/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bz/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/bo/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/br/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vg/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ky/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cl/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/co/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/cr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/dm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/do/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ec/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sv/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gd/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/gy/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/hn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/jm/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/mx/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ms/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ni/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pa/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/py/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/pe/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/kn/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/lc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/vc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/sr/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tt/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/tc/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/uy/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ve/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ca/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/ca/iphone/today?l=fr-CA"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=es-MX"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=ar"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=ru"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=zh-Hans-CN"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=fr-FR"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=ko"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=pt-BR"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=vi"
+      },
+      {
+        "text": "",
+        "href": "/us/iphone/today?l=zh-Hant-TW"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com.cn"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com.cn/legal/internet-services/"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com/legal/privacy/data/zh-cn/app-store/"
+      },
+      {
+        "text": "",
+        "href": "https://www.apple.com/legal/privacy/szh/cookies/"
+      },
+      {
+        "text": "",
+        "href": "https://support.apple.com/zh-cn/billing"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+services:
+  ezbookkeeping:
+    image: mayswind/ezbookkeeping:2.2.0
+    restart: unless-stopped
+    environment:
+      EBK_SECURITY_SECRET_KEY: ${EZ_SECURITY_SECRET_KEY:?Set a random EZ_SECURITY_SECRET_KEY}
+      EBK_USER_ENABLE_REGISTER: ${EZ_ENABLE_REGISTER:-false}
+      EBK_LOG_MODE: console
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ez-data:/ezbookkeeping/data
+      - ez-storage:/ezbookkeeping/storage
+  wisebook:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - ezbookkeeping
+    environment:
+      TOKEN_ENCRYPTION_KEY: ${TOKEN_ENCRYPTION_KEY:?Set a 64-character random hex key}
+      XHS_APP_ID: ${XHS_APP_ID:?Set XHS_APP_ID}
+      XHS_APP_SECRET: ${XHS_APP_SECRET:?Set XHS_APP_SECRET}
+      FEEDBACK_ADMIN_TOKEN: ${FEEDBACK_ADMIN_TOKEN:-}
+      EZBOOKKEEPING_URL: http://ezbookkeeping:8080
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - wisebook-data:/app/server/data
+volumes:
+  ez-data:
+  ez-storage:
+  wisebook-data:
