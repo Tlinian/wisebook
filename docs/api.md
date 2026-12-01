@@ -5,10 +5,10 @@
 | 方法 | 路径 | 用途 |
 |---|---|---|
 | GET | `/health` | 进程健康；不代表账本/平台连接正常 |
-| POST | `/api/auth/xhs` | `{code}` 换智账会话，返回 `{token,expiresAt,userId,ledgerReady,authMethod:"xhs"}`；expiresAt 为 Unix 毫秒，7 天有效 |
+| POST | `/api/auth/xhs` | `{code}` 验证身份并自动准备独立账本，再返回 `{token,expiresAt,userId,ledgerReady:true,authMethod:"xhs"}`；expiresAt 为 Unix 毫秒，7 天有效 |
 | POST | `/api/auth/dev` | 显式启用的非生产开发入口，body `{secret}`；否则路由不存在 |
 | POST | `/api/auth/logout` | 撤销当前会话 |
-| GET | `/api/me` | 返回 `{userId,ledgerReady,authMethod}`，登录方式为 `xhs` / `development` / `unknown` |
+| GET | `/api/me` | 返回 `{userId,ledgerReady,authMethod}`；旧版未绑定的小红书身份会自动补齐账本，已有绑定直接沿用 |
 | GET | `/api/catalog` | 当前用户的可用人民币叶子账户和叶子分类 |
 | GET | `/api/dashboard?month=2026-11` | 指定月份收支、预算、日均可花及最近 50 笔；默认当前中国月份 |
 | PUT | `/api/budget` | `{month, amountCents}`，每用户每月独立保存；0 表示零预算 |
@@ -40,6 +40,8 @@
 `WRITE_UNCERTAIN` 表示应先核对账本；不重新生成编号自动重试。`LEDGER_NOT_BOUND` 表示用户已登录但账本尚未绑定。`KEY_REUSED` 表示同一编号被用于不同内容。预算和数值汇总不使用模型计算。
 
 登录未配置返回 `503 LOGIN_NOT_CONFIGURED`；应用凭证请求或平台连接不可用返回 `503 XHS_LOGIN_UNAVAILABLE`；用户 code 交换失败返回 `401 XHS_LOGIN_FAILED`，需要新的 `xhs.login` code，不重复使用原 code。停用开发登录后，已有开发身份的会话也无法访问接口。前端会话按 AppID 和 API 地址缓存，退出时撤销当前会话并清除界面数据，按用户保存的未确认草稿保留以供再次登录后核对。
+
+首次登录自动准备人民币「零钱」（初始余额 0）及 7 项常用收支叶子分类，不设置虚构预算或消费。注册、分类、账户和长期 API 令牌全部在服务端创建、校验并绑定；应用前端只获得智账会话。开通失败返回 `503 LEDGER_SETUP_FAILED`，同一身份的初始化租约占用时返回 `503 LEDGER_SETUP_BUSY`；失败不签发新的智账会话，重新登录使用新 code 但恢复同一份持久化账本状态。已有会话通过 `/api/me` 重试即可自动恢复，不需要管理员审批。
 
 文字识别草稿字段与创建账目相同，但缺失金额为 `null`，未匹配的账户/分类 ID 为空字符串；必须补全后再确认提交。服务端只保留当前用户可用的人民币账户及收支方向匹配的分类。日期缺失或不受支持时使用当前北京时间日期，并在 `warnings: string[]` 明确提示。异常金额或结构返回 `502 AI_RESULT_INVALID`，模型/识别服务不可用返回 `502 AI_UNAVAILABLE`，转账等不支持的记录返回 `422 UNSUPPORTED_DRAFT`。识别接口不创建提交记录，也不写账本。
 

@@ -16,9 +16,11 @@ import { RecurringExpenses, recurringId, recurringSchema } from './recurring.ts'
 import { MAX_IMAGE_BYTES, receiptImage } from './image.ts';
 import { Imports, importKind, importId, importSelection } from './imports.ts';
 import { FeedbackBox, feedbackSchema, feedbackStatus, authorizeFeedbackAdmin } from './feedback.ts';
+import { LedgerOnboarding } from './onboarding.ts';
 
 export async function buildApp(config: Config, dependencies: {
   store?: Store; ledger?: EzBookkeeping; identity?: XhsIdentity;
+  onboarding?: { ensure(userId: string): Promise<void>; close?(): Promise<void> };
 } = {}) {
   const store = dependencies.store ?? new Store(config.DATABASE_PATH, config.TOKEN_ENCRYPTION_KEY);
   const ledger = dependencies.ledger ?? new EzBookkeeping(config.EZBOOKKEEPING_URL);
@@ -26,11 +28,11 @@ export async function buildApp(config: Config, dependencies: {
   const recurring = new RecurringExpenses(store, ledger);
   const imports = new Imports(store, ledger);
   const feedback = new FeedbackBox(store);
+  const onboarding = dependencies.onboarding ?? new LedgerOnboarding(store, ledger);
   // Access logging is disabled to keep login codes, notes and authorization headers out of logs.
   const app = Fastify({ logger: false, bodyLimit: 32 * 1024, trustProxy: false });
   await app.register(rateLimit, { max: 120, timeWindow: '1 minute' });
   await app.register(multipart, { limits: { fileSize: MAX_IMAGE_BYTES, files: 1, fields: 0, parts: 1 } });
-  app.addHook('onClose', async () => { store.close(); });
   let recurringTimer: ReturnType<typeof setInterval> | undefined;
   const scheduleImports = () => { void imports.run().catch(() => { console.error('Import worker failed; check database availability.'); }); };
   const scheduleRecurring = () => { void recurring.run().catch(() => { console.error('Recurring expense worker failed; check database availability.'); }); scheduleImports(); };
@@ -45,6 +47,8 @@ export async function buildApp(config: Config, dependencies: {
     if (recurringTimer) clearInterval(recurringTimer);
     await recurring.running;
     await imports.running;
+    await onboarding.close?.();
+    store.close();
   });
   app.addHook('onSend', async (_request, reply) => { reply.header('Cache-Control', 'no-store'); });
   app.setErrorHandler((error, _request, reply) => {
@@ -100,6 +104,7 @@ export async function buildApp(config: Config, dependencies: {
   app.post('/api/auth/xhs', { config: { rateLimit: { max: 15, timeWindow: '1 minute' } } }, async req => {
     const { code } = z.object({ code: z.string().min(1).max(512) }).strict().parse(req.body);
     const userId = store.user(await identity.exchange(code));
+    await onboarding.ensure(userId);
     return { ...store.createSession(userId), userId, ledgerReady: !!store.binding(userId), authMethod: 'xhs' };
   });
   if (config.NODE_ENV !== 'production' && config.DEV_LOGIN_SECRET) {
@@ -113,6 +118,7 @@ export async function buildApp(config: Config, dependencies: {
   }
   app.get('/api/me', async req => {
     const userId = identify(req.headers.authorization);
+    if (store.authMethod(userId) === 'xhs') await onboarding.ensure(userId);
     return { userId, ledgerReady: !!store.binding(userId), authMethod: store.authMethod(userId) };
   });
   app.post('/api/auth/logout', async req => {

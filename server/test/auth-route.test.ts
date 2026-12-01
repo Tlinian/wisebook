@@ -23,14 +23,15 @@ test('official code exchange establishes an isolated expiring session; failed co
       openid: code.startsWith('alice') ? 'PRIVATE_ALICE_OPENID' : 'PRIVATE_BOB_OPENID', session_key: 'PRIVATE_SESSION_KEY'
     } });
   });
-  const app = await buildApp(config, { store, identity });
+  const onboarding = { async ensure(userId: string) { store.bind(userId, userId, 'PRIVATE_LEDGER_TOKEN'); } };
+  const app = await buildApp(config, { store, identity, onboarding });
   try {
     const forged = await app.inject({ method: 'POST', url: '/api/auth/xhs', payload: { code: 'alice-1', openid: 'forged' } });
     assert.equal(forged.statusCode, 400); assert.equal(used.size, 0);
     const first = await app.inject({ method: 'POST', url: '/api/auth/xhs', payload: { code: 'alice-1' } });
     assert.equal(first.statusCode, 200);
     const alice = first.json();
-    assert.equal(alice.authMethod, 'xhs'); assert.equal(alice.ledgerReady, false);
+    assert.equal(alice.authMethod, 'xhs'); assert.equal(alice.ledgerReady, true);
     assert.ok(alice.expiresAt > Date.now());
     assert.equal(first.headers['cache-control'], 'no-store'); assert.ok(!first.body.includes('PRIVATE_'));
     const again = (await app.inject({ method: 'POST', url: '/api/auth/xhs', payload: { code: 'alice-2' } })).json();
@@ -38,8 +39,8 @@ test('official code exchange establishes an isolated expiring session; failed co
     const bob = (await app.inject({ method: 'POST', url: '/api/auth/xhs', payload: { code: 'bob-1' } })).json();
     assert.notEqual(bob.userId, alice.userId);
     const me = await app.inject({ url: '/api/me', headers: { authorization: 'Bearer ' + alice.token } });
-    assert.deepEqual(me.json(), { userId: alice.userId, authMethod: 'xhs', ledgerReady: false });
-    assert.equal((await app.inject({ url: '/api/catalog', headers: { authorization: 'Bearer ' + alice.token } })).statusCode, 409);
+    assert.deepEqual(me.json(), { userId: alice.userId, authMethod: 'xhs', ledgerReady: true });
+    assert.equal((await app.inject({ method:'PUT',url:'/api/budget',headers:{authorization:'Bearer '+alice.token},payload:{month:'2026-11',amountCents:10000} })).statusCode,200);
     for (const code of ['bad-code', 'alice-1']) {
       const denied = await app.inject({ method: 'POST', url: '/api/auth/xhs', payload: { code } });
       assert.equal(denied.statusCode, 401); assert.ok(!denied.body.includes('PRIVATE_'));

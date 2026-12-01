@@ -80,13 +80,14 @@ test('a successful save followed by dashboard failure keeps the committed outcom
   assert.match(String(controller.data.error), /已保存/);
 });
 
-test('official login without a bound ledger shows onboarding and never reads another ledger', async () => {
+test('incomplete ledger setup gives a retryable error and never shows an admin approval gate or another ledger', async () => {
   const paths: unknown[] = [];
   const controller = page(async (...args) => {
     paths.push(args[0]); return { userId: 'xhs-user', ledgerReady: false, authMethod: 'xhs' };
   }, new Map());
   await controller.load();
-  assert.deepEqual(paths, ['/api/me']); assert.equal(controller.data.authState, 'unbound');
+  assert.deepEqual(paths, ['/api/me']); assert.equal(controller.data.authState, 'loadFailed');
+  assert.match(String(controller.data.error), /准备暂未完成/);
   assert.equal(controller.data.userId, 'xhs-user'); assert.equal(controller.data.authMethod, 'xhs');
   assert.equal(controller.data.remaining, '—'); assert.equal(controller.data.loading, false);
 });

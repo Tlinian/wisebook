@@ -51,7 +51,7 @@ catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw er
 const ezPid = await start(path.join(ezRoot, 'ezbookkeeping.exe'), ['server', 'run'], ezRoot, {
   ...process.env, EBK_SERVER_HTTP_ADDR: '127.0.0.1', EBK_SERVER_HTTP_PORT: String(ezPort),
   EBK_SECURITY_SECRET_KEY: settings.ezSecret, EBK_DATABASE_DB_PATH: path.join(dir, 'ezbookkeeping.db'),
-  EBK_USER_ENABLE_REGISTER: 'true', EBK_LOG_MODE: 'console',
+  EBK_USER_ENABLE_REGISTER: 'true', EBK_SECURITY_ENABLE_API_TOKEN: 'true', EBK_LOG_MODE: 'console',
   ...savedLedgerEnv,
 }, 'ezbookkeeping');
 await waitFor(ezUrl);

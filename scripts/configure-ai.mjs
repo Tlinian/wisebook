@@ -21,6 +21,7 @@ const env = {
   EBK_SECURITY_SECRET_KEY: settings.ezSecret,
   EBK_DATABASE_DB_PATH: path.join(root, '.local/device-test/ezbookkeeping.db').replaceAll('\\', '/'),
   EBK_USER_ENABLE_REGISTER: 'true', EBK_LOG_MODE: 'console', EBK_LOG_LEVEL: 'warn', EBK_SERVER_LOG_REQUEST: 'false',
+  EBK_SECURITY_ENABLE_API_TOKEN: 'true',
   EBK_AI_TRANSACTION_FROM_AI_TEXT_RECOGNITION: 'true',
   EBK_LLM_TEXT_RECOGNITION_LLM_PROVIDER: 'openai_compatible',
   EBK_LLM_TEXT_RECOGNITION_OPENAI_COMPATIBLE_BASE_URL: base.href,

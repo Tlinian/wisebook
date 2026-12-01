@@ -11,17 +11,11 @@
     <text class="hint">使用小红书身份登录，记录和查看你的收支。</text>
     <button class="primary save" bindtap="signIn" loading="{{authState === 'authenticating'}}" disabled="{{loading || signingOut}}">小红书登录</button>
   </view>
-  <view xhs:if="{{authState === 'unbound'}}" class="card login-card">
-    <text class="login-title">登录成功，账本待开通</text>
-    <text class="hint">请联系管理员开通账本，完成后点击下方刷新。</text>
-    <text class="hint account-id">账户编号：{{userId}}</text>
-    <button class="secondary save" bindtap="load" disabled="{{loading || signingOut}}">刷新账本状态</button>
-  </view>
   <view xhs:if="{{authState === 'loadFailed'}}" class="card login-card">
     <text class="login-title">暂时无法加载账本</text>
     <button class="secondary save" bindtap="load" disabled="{{loading || signingOut}}">重新加载</button>
   </view>
-  <view xhs:if="{{loading}}" class="empty">{{authState === 'authenticating' ? '正在登录…' : '正在整理你的账本…'}}</view>
+  <view xhs:if="{{loading}}" class="empty">{{authState === 'authenticating' ? '正在登录并准备账本…' : '正在整理你的账本…'}}</view>
   <view xhs:if="{{authState === 'ready'}}">
   <view class="hero">
     <text class="label">本月还能花 · 元</text><text class="balance">{{remaining}}</text>
@@ -190,7 +184,7 @@
     <view xhs:for="{{transactions}}" xhs:key="id" class="transaction"><view class="transaction-info"><text>{{item.note || item.categoryName}}</text><text class="hint">{{item.date}} · {{item.categoryName}}</text></view><text class="transaction-amount {{item.type}}">{{item.sign}}{{item.amount}}</text></view>
   </view>
   </view>
-  <view xhs:if="{{authState === 'ready' || authState === 'unbound'}}" class="card feedback-card">
+  <view xhs:if="{{authState === 'ready' || (authState === 'loadFailed' && userId)}}" class="card feedback-card">
     <view class="section-heading"><text class="section-title">意见反馈箱</text><button class="text-button" bindtap="toggleFeedback" disabled="{{feedbackBusy}}">{{feedbackOpen ? '收起' : '提个建议'}}</button></view>
     <text xhs:if="{{!feedbackOpen}}" class="hint">哪里不好用，或希望增加什么功能，都可以告诉我们。</text>
     <view xhs:if="{{feedbackOpen}}">

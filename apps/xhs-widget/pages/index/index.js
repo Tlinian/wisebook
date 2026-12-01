@@ -93,9 +93,7 @@ Page({
       if (me.userId !== this.data.userId) this.resetLedger();
       this.setData({ userId: me.userId, authMethod: me.authMethod || '' });
       if (me.ledgerReady === false) {
-        this.resetLedger();
-        this.setData({ authState: 'unbound' });
-        return;
+        throw new Error('账本准备暂未完成，请稍后重试');
       }
       this.storageKey = PENDING_STORAGE + '.' + me.userId;
       this.pendingSubmission = xhs.getStorageSync(this.storageKey) || null;

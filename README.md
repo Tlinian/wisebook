@@ -10,7 +10,7 @@
 
 小红书单页小组件 + 智账服务端 + ezBookkeeping v2.2.0。
 
-当前实现手工收支录入、单笔 AI 文字识别、消费统计、月预算、用户隔离与重复提交保护。当前授权 AppID 的小红书真实登录、会话恢复及退出撤销已完成手机预览联调，手工记账及预算刷新也已通过；本机 AI 已接入真实兼容模型，HTTP 草稿及手机识别、核对后保存验证通过。服务仍为本地测试环境，未发布，首次用户的账本绑定暂由管理员完成。
+当前实现手工收支录入、单笔 AI 文字识别、消费统计、月预算、用户隔离与重复提交保护。小红书真实登录、会话恢复及退出撤销已完成手机预览联调，手工记账及预算刷新也已通过；本机 AI 已接入真实兼容模型。首次小红书登录自动创建并绑定独立账本，初始化人民币「零钱」和常用收支分类；预算由用户设置，已有账本继续沿用。当前仍为本地服务加服务器穿透的测试环境，未正式发布。
 
 - `apps/xhs-widget/`：原生单页源码。
 - `server/`：Node.js 24.12+ / TypeScript / Fastify / SQLite。
@@ -59,7 +59,7 @@ Remove-Item Env:EZ_BIND_TOKEN
 
 当前 HTTP 穿透方案的上传目录、开发者工具上传与后台提审／发布步骤见 [发布操作说明](docs/publishing.md)。导出目录不代表平台已接受该网络配置，也不代表版本已上传。
 
-正式登录使用 `xhs.login` 获取一次性 code，服务端向小红书换取用户身份，并签发有效期 7 天的智账会话。小组件显示登录入口，重新打开时恢复会话，服务端失效时重新登录；退出会撤销当前服务端会话。未绑定账本时显示“登录成功，账本待开通”及内部账户编号，不显示开发测试账本。应用凭证、openid 和 session_key 不下发到小组件。
+正式登录使用 `xhs.login` 获取一次性 code，服务端向小红书换取用户身份，自动准备该身份的独立账本后签发有效期 7 天的智账会话。小组件显示登录入口，重新打开时恢复会话，服务端失效时重新登录；退出会撤销当前服务端会话。旧版尚未绑定的登录会话会在加载时自动补齐账本，不再要求联系管理员。开通失败返回可重试错误，不返回虚假的就绪状态。应用凭证、openid、session_key 和账本令牌不下发到小组件。
 
 本机预览接入步骤：
 
@@ -67,7 +67,7 @@ Remove-Item Env:EZ_BIND_TOKEN
 2. 执行 `npm run xhs:check` 验证应用凭证。通过仅表示应用调用凭证可用，不代表手机用户登录成功。
 3. 执行 `npm run xhs:configure -- .local/device-test/server.env` 配置当前隔离测试服务，或不加路径来配置 `server/.env`。该命令先验证凭证，再写入服务端并清空 `DEV_LOGIN_SECRET`，随后需要重启对应服务。原开发会话在新配置下将被拒绝。
 4. 执行 `npm run widget:xhs` 生成 `.local/widget-xhs-login`，导入官方 IDE，用“预览”进行手机登录。API 地址默认沿用本机真机测试记录，也可用 `WISEBOOK_XHS_API_URL` 指定；前端导出物不包含开发会话或 AppSecret。
-5. 首次真实登录创建独立用户，不会继承本地测试身份的账本、预算和草稿。按页面内部账户编号，使用连接同一数据库的管理员 CLI 完成账本绑定，再刷新账本状态。`.local/device-test/server.env` 可通过 Node `--env-file` 指定后运行 `server/src/admin.ts users` / `bind <userId>`，绑定令牌仍通过服务端环境变量 `EZ_BIND_TOKEN` 提供。
+5. ezBookkeeping 内网服务需启用注册和 API 令牌：`EBK_USER_ENABLE_REGISTER=true`、`EBK_SECURITY_ENABLE_API_TOKEN=true`。首次真实登录自动创建独立账本，不会继承其他身份的账本、预算和草稿。服务器生成的随机密码和令牌加密保存，初始化状态持久化；失败或重启后沿用同一账号恢复，已完成的账户和分类不重复创建。管理员 CLI 仍可维护已有绑定，无需向前端提供绑定入口。
 
 正式部署时，在服务端配置 `XHS_APP_ID`、`XHS_APP_SECRET`，将 `NODE_ENV` 设为 `production`，清空 `DEV_LOGIN_SECRET`。配置具有受信任证书的 HTTPS API 地址；小组件官方文档当前对服务器域名配置不做限制，纯 IP HTTPS 的客户端兼容性及提审仍需实际验证。局域网开发预览通过不代表正式环境网络配置完成。
 
@@ -85,7 +85,7 @@ npm run widget:release
 
 Docker 引擎运行后，可复制 `.env.compose.example` 为根目录 `.env`，填入独立随机密钥及真实平台凭证，执行 `docker compose up -d --build`。两个端口默认只绑定本机；正式入口由 HTTPS 反向代理提供。
 
-默认关闭 ezBookkeeping 自助注册。仅在本地创建测试账本时临时启用 `EZ_ENABLE_REGISTER=true`，创建完成后关闭。管理后台不要直接暴露到公网。
+自动建账需要私有 ezBookkeeping 服务允许注册，Compose 默认启用 `EZ_ENABLE_REGISTER=true` 和 API 令牌。ezBookkeeping 端口只绑定本机，通过容器内网供智账访问；公网反向代理只转发到智账，不开放 ezBookkeeping 注册和管理入口。
 
 文字识别在 ezBookkeeping 的 **`[ai] transaction_from_ai_text_recognition`** 中启用，并配置 `[llm_text_recognition]` 的提供方、模型和密钥；具体配置见 [官方文档](https://ezbookkeeping.mayswind.net/zh_Hans/)。模型调用费用遵循服务商规则，未配置或调用失败时返回真实错误，不伪造识别结果。
 
@@ -104,7 +104,7 @@ npm test
 
 检查包括 TypeScript 类型、小组件 JS/JSON 与单页/源码体积约束，以及金额日期、用户隔离、上游字段映射、预算、幂等持久化和平台登录协议测试。实际服务验证与尚未完成的外部联调会记录在 `docs/validation.md`。
 
-当前为开发基础：首次开户自动化、修改/删除账目、语音、退款关联、自动对账尚待实现。预算统计以服务器确定性计算为准。
+当前为开发基础：修改/删除账目、语音、退款关联、自动对账尚待实现。预算统计以服务器确定性计算为准。
 
 ## 图片与文件导入
 
