@@ -1,6 +1,6 @@
 # 本机运行、服务器转发
 
-2026-11-30 配置的开发联调入口：`http://YOUR_SERVER_HOST/wisebook`。
+2026-11-30 配置的开发联调入口：`http://YOUR_SERVER_IP/wisebook`。
 
 请求路径：小红书预览 → 服务器 Nginx 的 `/wisebook/` → 服务器回环端口 13300 → 加密 SSH 反向隧道 → 本机 127.0.0.1:3000 → 本机 ezBookkeeping。数据库和模型密钥保留在本机，没有迁移账目到服务器。
 
@@ -9,6 +9,7 @@
 - 本机 API 与 ezBookkeeping 沿用 `.local/device-test/processes.json` 记录的服务。
 - Windows 任务计划程序 `WisebookReverseTunnel` 在当前用户登录时启动隧道，连接断开后每 10 秒重试；SSH keepalive 为 20 秒、连续 3 次无响应后重连。
 - 运行脚本为 `deploy/windows/start-tunnel.ps1`；日志位于 `.local/tunnel/ssh.log`。使用本机已有 SSH 私钥，私钥不上传。
+- SSH 主机名通过被 Git 忽略的 `.local/tunnel/server.txt` 配置，也可在启动脚本前设置 `WISEBOOK_TUNNEL_HOST`；不要把个人服务器地址写入已跟踪文件。
 - SSH 远端监听仅绑定 `127.0.0.1:13300`，不将转发端口直接开放公网。
 - Nginx 在原站点中增加 `include /etc/nginx/wisebook-tunnel-location.conf;`，仅处理 `/wisebook/` 路径。原网站根路径及 443 业务保留；没有安装 Docker 或替换服务器的 Node.js。
 - 修改前的 Nginx 配置保存在服务器 `/var/backups/wisebook/`。
@@ -32,7 +33,7 @@ Stop-ScheduledTask -TaskName WisebookReverseTunnel
 ## 小组件开发预览
 
 ```powershell
-$env:WISEBOOK_TUNNEL_API_URL = 'http://YOUR_SERVER_HOST/wisebook'
+$env:WISEBOOK_TUNNEL_API_URL = 'http://YOUR_SERVER_IP/wisebook'
 npm run widget:tunnel
 Remove-Item Env:WISEBOOK_TUNNEL_API_URL
 ```

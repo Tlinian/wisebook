@@ -10,7 +10,7 @@
 
 - 路径：`D:\AI-project\wisebook\.local\widget-release`。
 - AppID：`6b0c01b0b0598000019f0a3d`。服务端应用凭证已同步，新 AppID 手机登录已通过；人工开通测试账本后手机记录 0.01 元、剩余 99.99 元已通过。后续新增首次登录自动建账，独立真实账本服务验证已通过。
-- API：`http://YOUR_SERVER_HOST/wisebook`。
+- API：`http://YOUR_SERVER_IP/wisebook`。
 - `project.config.json` 开启 `urlCheck`，不沿用开发隧道目录的关闭校验设置。
 - 导出物无 AppSecret、模型密钥或开发会话；静态检查及公网健康检查通过，官方 IDE 已导入并编译，模拟器显示智账登录页，控制台 0 条消息。24.37 KB 普通预览码已生成，0.1.0 已上传、设置为扫码体验版并提交审核。
 

@@ -12,15 +12,15 @@
 
 ## 当前结果
 
-- `http://YOUR_SERVER_HOST/wisebook/health`：200，`{"status":"ok"}`。
-- `https://YOUR_SERVER_HOST/wisebook/health`：8 秒超时，没有通过 HTTPS 检查。未关闭证书验证。
+- `http://YOUR_SERVER_IP/wisebook/health`：200，`{"status":"ok"}`。
+- `https://YOUR_SERVER_IP/wisebook/health`：8 秒超时，没有通过 HTTPS 检查。未关闭证书验证。
 - 服务器 443 端口原有其他业务，智账尚未配置该 HTTPS 入口；不能直接将现有地址的 http 改成 https 即宣称通过。
 - `.local/widget-tunnel-preview` 是关闭 IDE URL 检查的开发预览，不是严格网络验证结果。
 
 ## 验收方法
 
 1. 给智账配置 HTTPS 入口。使用域名时，证书需覆盖该域名；保持纯 IP 时，需要受信任 CA 签发、SAN 明确包含该 IP 的证书。证书须在有效期内、证书链完整。
-2. 在电脑和手机浏览器打开 HTTPS 健康检查地址，不允许忽略证书警告。电脑也可用 `curl.exe -v --connect-timeout 5 --max-time 15 https://YOUR_SERVER_HOST/wisebook/health` 检查，不使用 `-k`。
+2. 在电脑和手机浏览器打开 HTTPS 健康检查地址，不允许忽略证书警告。电脑也可用 `curl.exe -v --connect-timeout 5 --max-time 15 https://YOUR_SERVER_IP/wisebook/health` 检查，不使用 `-k`。
 3. 开发者工具开启 URL／TLS／HTTPS 证书校验，取消「不校验」选项，再编译对应 AppID 的预览；不能沿用关闭校验的隧道配置作为通过依据。
 4. 手机使用移动网络验证登录、查询账本、文字识别、图片上传和文件上传；逐项检查 HTTP 状态、证书、超时及接口错误。
 5. 最终以对应小组件的上传、提审及审核结果确认发布可用性。
